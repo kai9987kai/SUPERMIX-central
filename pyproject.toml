@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supermix-central"
+version = "0.1.0"
+description = "SUPERMIX-CENTRAL: Machine learning architectures, MoE routing, specialist grafting, distillation, and failure-guided learning."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "nexus-research>=0.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
