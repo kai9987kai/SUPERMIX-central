@@ -1,6 +1,7 @@
 # SUPERMIX-CENTRAL Research Index
 
-- **Canonical Truth Summary:** `data/archive/canonical_truth.json`
+- **Canonical Truth Summary:** `research/canonical_truth.json`
+- **OMNIS-PRIME Mechanism Matrix:** `research/mechanism_selection_matrix.md`
 - **Repository Completion Ledger:** `research/completion_ledger.csv`
 - **Mechanism Catalogue:** `research/mechanisms.json`
 - **Architecture Catalogue:** `research/architectures.json`

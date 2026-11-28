@@ -10,8 +10,8 @@ from nexus_research.storage import NexusStore
 
 SUPERMIX_MECHANISMS: List[MechanismRecord] = [
     MechanismRecord(
-        mechanism_id="mech_supermix_moe_routing",
-        name="Specialist Mixture-of-Experts Routing",
+        mechanism_id="mech_moe_routing",
+        name="Mixture-of-Experts (MoE) Routing",
         programme=Programme.SUPERMIX,
         description="Softmax-gated specialist sub-networks with router entropy monitoring to detect routing collapse.",
         originating_projects=["Supermix", "Supermix-Expanse-v2", "Supermix-Aether"],
@@ -21,17 +21,17 @@ SUPERMIX_MECHANISMS: List[MechanismRecord] = [
         candidate_improvements=["Test homeostatic router regularisation from SONAPSE."],
     ),
     MechanismRecord(
-        mechanism_id="mech_supermix_tether_graft",
-        name="Model Grafting & Tethered Continuation",
+        mechanism_id="mech_model_distillation",
+        name="Knowledge Distillation & Grafting",
         programme=Programme.SUPERMIX,
-        description="Attaching and fine-tuning specialist modules onto existing checkpoints without overwriting validated weights.",
+        description="Transferring representations or attaching specialist modules onto existing checkpoints without overwriting validated weights.",
         originating_projects=["Supermix-Tether", "NEUROGRAFT", "Graft-brain"],
         compatibility_constraints=["Requires compatible hidden representations and safe weights_only checkpoint loading."],
         scientific_confidence="preliminary",
     ),
     MechanismRecord(
-        mechanism_id="mech_supermix_antipode_failure",
-        name="Antipode Failure-Guided Diagnostics",
+        mechanism_id="mech_failure_guided",
+        name="Failure-Guided / Antipode Learning",
         programme=Programme.SUPERMIX,
         description="Systematic preservation and diagnostic analysis of failed training runs, correlated specialist errors, and regressions.",
         originating_projects=["SUPERMIX-ANTIPODE", "FAULTLINE", "CROSSWIRE"],

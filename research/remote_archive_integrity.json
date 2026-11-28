@@ -3,7 +3,7 @@
     "repo_id": "Kai9987kai/SONAPSE-EVIDENCE",
     "repo_type": "dataset",
     "file_count": 664,
-    "total_bytes": 71099058,
+    "total_bytes": 71335168,
     "sample_paths": [
       "archive/historical_experiments/historical_experiments.json",
       "archive/negative_results/negative_findings.jsonl",
@@ -15,7 +15,7 @@
     "repo_id": "Kai9987kai/SUPERMIX-EVIDENCE",
     "repo_type": "dataset",
     "file_count": 566,
-    "total_bytes": 105570480,
+    "total_bytes": 105806590,
     "sample_paths": [
       "archive/historical_experiments/historical_experiments.json",
       "archive/negative_results/negative_findings.jsonl",
@@ -50,20 +50,20 @@
   {
     "repo_id": "Kai9987kai/NEXUS-CROSSRESEARCH",
     "repo_type": "dataset",
-    "file_count": 13,
-    "total_bytes": 938048,
+    "file_count": 16,
+    "total_bytes": 1087057,
     "sample_paths": [
       "connectome_lineage/sonapse_lineage.json",
-      "model_lineage/supermix_lineage.json",
-      "negative_results/negative_findings.jsonl"
+      "cross_project_comparisons/knowledge_graph.json",
+      "model_lineage/supermix_lineage.json"
     ],
     "spot_retrieval_ok": true
   },
   {
     "repo_id": "Kai9987kai/NEXUS-RESEARCH-PAPERS",
     "repo_type": "dataset",
-    "file_count": 702,
-    "total_bytes": 16534848,
+    "file_count": 717,
+    "total_bytes": 16622452,
     "sample_paths": [
       "extracted_paper_text/shared/AR-Fire-Lab/README.txt",
       "extracted_paper_text/shared/AUX-Generator/README.txt",
@@ -74,12 +74,12 @@
   {
     "repo_id": "Kai9987kai/NEXUS-REGISTRY",
     "repo_type": "dataset",
-    "file_count": 16,
-    "total_bytes": 1477163,
+    "file_count": 17,
+    "total_bytes": 1489794,
     "sample_paths": [
       "architecture_catalogue/architectures.json",
-      "checkpoint_manifests/checkpoints.json",
-      "mechanism_catalogue/mechanisms.json"
+      "canonical_truth.json",
+      "checkpoint_manifests/checkpoints.json"
     ],
     "spot_retrieval_ok": true
   },
