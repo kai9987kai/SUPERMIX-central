@@ -1,0 +1,57 @@
+[
+  {
+    "generation": 1,
+    "model": "Supermix",
+    "status": "foundational_multimodel_ensemble",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 2,
+    "model": "Supermix-Poseidon",
+    "parent": "Supermix",
+    "status": "executable_variant",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 3,
+    "model": "Supermix-Aether",
+    "parent": "Supermix-Poseidon",
+    "status": "executable_variant",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 4,
+    "model": "Supermix-Tether",
+    "parent": "Supermix-Aether",
+    "status": "tethered_grafting_variant",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 5,
+    "model": "Supermix-expanse",
+    "parent": "Supermix-Tether",
+    "status": "expanded_specialist_variant",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 6,
+    "model": "Supermix-Expanse-v2",
+    "parent": "Supermix-expanse",
+    "status": "v2_expansion",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 7,
+    "model": "supermix-archimedes",
+    "parent": "Supermix-Expanse-v2",
+    "status": "reasoning_mathematical_variant",
+    "evidence": "confirmed_repo"
+  },
+  {
+    "generation": 8,
+    "model": "SUPERMIX-ANTIPODE",
+    "parent": "supermix-archimedes",
+    "status": "failure_guided_adversarial_diagnostics",
+    "evidence": "confirmed_repo"
+  }
+]

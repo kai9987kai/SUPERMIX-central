@@ -1,0 +1,5488 @@
+[
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_StepRequest",
+    "name": "StepRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_ControlRequest",
+    "name": "ControlRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_LesionRequest",
+    "name": "LesionRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_RunExperimentRequest",
+    "name": "RunExperimentRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_ChannelGainsRequest",
+    "name": "ChannelGainsRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_ModulateRequest",
+    "name": "ModulateRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-CONNECTOME_CognitiveTaskRequest",
+    "name": "CognitiveTaskRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "SONAPSE-CONNECTOME",
+    "source_path": "sonapse_connectome/api/schemas.py",
+    "revision": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_Sonapse-LAB_LearnableTimeConstants",
+    "name": "LearnableTimeConstants",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "Sonapse-LAB",
+    "source_path": "synapse/adaptive_compute.py",
+    "revision": "363681de1942d3fd86bfe1d6bc4d35144b8a3a83",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Sonapse-LAB_AetherGraftBridge",
+    "name": "AetherGraftBridge",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "Sonapse-LAB",
+    "source_path": "synapse/aether_graft_bridge.py",
+    "revision": "363681de1942d3fd86bfe1d6bc4d35144b8a3a83",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Sonapse-LAB_ApicalAmplificationEngine",
+    "name": "ApicalAmplificationEngine",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "Sonapse-LAB",
+    "source_path": "synapse/apical_amplification.py",
+    "revision": "363681de1942d3fd86bfe1d6bc4d35144b8a3a83",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Sonapse-LAB_ArchimedesBuoyancyEngine",
+    "name": "ArchimedesBuoyancyEngine",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "Sonapse-LAB",
+    "source_path": "synapse/archimedes_buoyancy.py",
+    "revision": "363681de1942d3fd86bfe1d6bc4d35144b8a3a83",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_Sonapse-LAB_AstrocyteNetwork",
+    "name": "AstrocyteNetwork",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "Sonapse-LAB",
+    "source_path": "synapse/astrocyte.py",
+    "revision": "363681de1942d3fd86bfe1d6bc4d35144b8a3a83",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_metabolic_constraint"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-MORPHOGENESIS_LearnableTimeConstants",
+    "name": "LearnableTimeConstants",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "SONAPSE-MORPHOGENESIS",
+    "source_path": "synapse/adaptive_compute.py",
+    "revision": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_SONAPSE-MORPHOGENESIS_AetherGraftBridge",
+    "name": "AetherGraftBridge",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "SONAPSE-MORPHOGENESIS",
+    "source_path": "synapse/aether_graft_bridge.py",
+    "revision": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-MORPHOGENESIS_ApicalAmplificationEngine",
+    "name": "ApicalAmplificationEngine",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "SONAPSE-MORPHOGENESIS",
+    "source_path": "synapse/apical_amplification.py",
+    "revision": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-MORPHOGENESIS_ArchimedesBuoyancyEngine",
+    "name": "ArchimedesBuoyancyEngine",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "SONAPSE-MORPHOGENESIS",
+    "source_path": "synapse/archimedes_buoyancy.py",
+    "revision": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-MORPHOGENESIS_AstrocyteNetwork",
+    "name": "AstrocyteNetwork",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "SONAPSE-MORPHOGENESIS",
+    "source_path": "synapse/astrocyte.py",
+    "revision": "3c1975baac0b2dc44a40d5be3e561885cb518bf2",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_metabolic_constraint"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-ONEIRIS_MemoryGraft",
+    "name": "MemoryGraft",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-ONEIRIS",
+    "source_path": "sonapse_oneiris/model.py",
+    "revision": "941675510fc2b5bec17d763f97f879a3acdd1736",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_computational_imagination",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-ONEIRIS_Pixels",
+    "name": "Pixels",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-ONEIRIS",
+    "source_path": "sonapse_oneiris/model.py",
+    "revision": "941675510fc2b5bec17d763f97f879a3acdd1736",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_computational_imagination",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-ONEIRIS_Oneiris",
+    "name": "Oneiris",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-ONEIRIS",
+    "source_path": "sonapse_oneiris/model.py",
+    "revision": "941675510fc2b5bec17d763f97f879a3acdd1736",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_computational_imagination",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-ONEIRIS_VisualEncoder",
+    "name": "VisualEncoder",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE",
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-ONEIRIS",
+    "source_path": "sonapse_oneiris/perception.py",
+    "revision": "941675510fc2b5bec17d763f97f879a3acdd1736",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SCX_UnsupportedModelError",
+    "name": "UnsupportedModelError",
+    "base_classes": "SCXError",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SCX",
+    "source_path": "src/sonapse_scx/errors.py",
+    "revision": "2c836e2b4fd18bf5999039e5376dbf1b841b054a",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix__Model",
+    "name": "_Model",
+    "base_classes": "torch.nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix",
+    "source_path": "test_champion_web_knowledge.py",
+    "revision": "09fbca973d83a404550fbb85d61ab7b5ad4fc061",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Supermix__Model",
+    "name": "_Model",
+    "base_classes": "torch.nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix",
+    "source_path": "test_champion_web_prompt_understanding.py",
+    "revision": "09fbca973d83a404550fbb85d61ab7b5ad4fc061",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Supermix__ScriptedCycleDecoder",
+    "name": "_ScriptedCycleDecoder",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix",
+    "source_path": "test_cognitive_leap_ultra_expert.py",
+    "revision": "09fbca973d83a404550fbb85d61ab7b5ad4fc061",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_RMSNorm",
+    "name": "RMSNorm",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_RotaryEmbedding",
+    "name": "RotaryEmbedding",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_LoRALinear",
+    "name": "LoRALinear",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_HybridSinkAttention",
+    "name": "HybridSinkAttention",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_SparseMoEFeedForward",
+    "name": "SparseMoEFeedForward",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_MiMoMixBlock",
+    "name": "MiMoMixBlock",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_EpistemicCalibrationHead",
+    "name": "EpistemicCalibrationHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SUPERMIX-ANTIPODE_MiMoMixAntipodeModel",
+    "name": "MiMoMixAntipodeModel",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "SUPERMIX-ANTIPODE",
+    "source_path": "src/supermix_antipode/models/mimomix_antipode.py",
+    "revision": "6199ad9ff06b3a7591839365b9546403fa05a634",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_FlyCore",
+    "name": "FlyCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/archimedes_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_OmniCore",
+    "name": "OmniCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/archimedes_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ArchimedesModel",
+    "name": "ArchimedesModel",
+    "base_classes": "MiMoMixModel",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/archimedes_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_RMSNorm",
+    "name": "RMSNorm",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_RotaryEmbedding",
+    "name": "RotaryEmbedding",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_AttentionOutputGate",
+    "name": "AttentionOutputGate",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_HybridAttention",
+    "name": "HybridAttention",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_DifferentialHybridAttention",
+    "name": "DifferentialHybridAttention",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MultiLatentAttention",
+    "name": "MultiLatentAttention",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_DenseFeedForward",
+    "name": "DenseFeedForward",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_SparseMoEFeedForward",
+    "name": "SparseMoEFeedForward",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MixtureOfDepthsRouter",
+    "name": "MixtureOfDepthsRouter",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MiMoMixBlock",
+    "name": "MiMoMixBlock",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MultiTokenPredictionModule",
+    "name": "MultiTokenPredictionModule",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_RecursiveThinkingCore",
+    "name": "RecursiveThinkingCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ConnectomeCore",
+    "name": "ConnectomeCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MultimodalProjectionHead",
+    "name": "MultimodalProjectionHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MiMoMixModel",
+    "name": "MiMoMixModel",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/mimomix_core.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_NativeImageExtraLiteDecoder",
+    "name": "NativeImageExtraLiteDecoder",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_native_image_xlite_v38.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetUltraExpertNativeImageExtraLite",
+    "name": "ChampionNetUltraExpertNativeImageExtraLite",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_native_image_xlite_v38.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpandedClassifierHead",
+    "name": "ExpandedClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpandedClassifierHeadXL",
+    "name": "ExpandedClassifierHeadXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpandedClassifierHeadXXL",
+    "name": "ExpandedClassifierHeadXXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpandedClassifierHeadXXXL",
+    "name": "ExpandedClassifierHeadXXXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpandedClassifierHeadUltra",
+    "name": "ExpandedClassifierHeadUltra",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_CrossAttentionFusion",
+    "name": "CrossAttentionFusion",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpandedClassifierHeadMega",
+    "name": "ExpandedClassifierHeadMega",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_GatedExpertClassifierHead",
+    "name": "GatedExpertClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_HierarchicalMoEClassifierHead",
+    "name": "HierarchicalMoEClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_DeepExpertClassifierHead",
+    "name": "DeepExpertClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpertChoiceClassifierHead",
+    "name": "ExpertChoiceClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_SmarterExpertClassifierHead",
+    "name": "SmarterExpertClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_CrossAttentionFusion",
+    "name": "CrossAttentionFusion",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ReasoningCell",
+    "name": "ReasoningCell",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ThoughtExpertClassifierHead",
+    "name": "ThoughtExpertClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_RecursiveThoughtExpertHead",
+    "name": "RecursiveThoughtExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetRecursiveExpert",
+    "name": "ChampionNetRecursiveExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ReflexiveThoughtExpertHead",
+    "name": "ReflexiveThoughtExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetReflexiveExpert",
+    "name": "ChampionNetReflexiveExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MetaCognitiveExpertHead",
+    "name": "MetaCognitiveExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetMetaCognitiveExpert",
+    "name": "ChampionNetMetaCognitiveExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_TreeOfThoughtExpertHead",
+    "name": "TreeOfThoughtExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetTreeOfThoughtExpert",
+    "name": "ChampionNetTreeOfThoughtExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ConsensusExpertHead",
+    "name": "ConsensusExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetConsensusExpert",
+    "name": "ChampionNetConsensusExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_DeliberativeAlignmentExpertHead",
+    "name": "DeliberativeAlignmentExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetDeliberativeExpert",
+    "name": "ChampionNetDeliberativeExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_OmniscientSynergyExpertHead",
+    "name": "OmniscientSynergyExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetOmniscientExpert",
+    "name": "ChampionNetOmniscientExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_NeurogenesisExpertHead",
+    "name": "NeurogenesisExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetNeurogenesisExpert",
+    "name": "ChampionNetNeurogenesisExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_CognitiveSingularityExpertHead",
+    "name": "CognitiveSingularityExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetCognitiveExpert",
+    "name": "ChampionNetCognitiveExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_TranscendentArchitectExpertHead",
+    "name": "TranscendentArchitectExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetTranscendentExpert",
+    "name": "ChampionNetTranscendentExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ODEFunc",
+    "name": "ODEFunc",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_OmniversalQuantumExpertHead",
+    "name": "OmniversalQuantumExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetOmniversalExpert",
+    "name": "ChampionNetOmniversalExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_CellularAutomataGrid",
+    "name": "CellularAutomataGrid",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_FractalGenesisExpertHead",
+    "name": "FractalGenesisExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetFractalExpert",
+    "name": "ChampionNetFractalExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_LIFNeuron",
+    "name": "LIFNeuron",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_LiquidSynapseMPS",
+    "name": "LiquidSynapseMPS",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_LiquidSpikingTensorExpertHead",
+    "name": "LiquidSpikingTensorExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetLiquidSpikingExpert",
+    "name": "ChampionNetLiquidSpikingExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ActiveInferenceExpertHead",
+    "name": "ActiveInferenceExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetActiveInferenceExpert",
+    "name": "ChampionNetActiveInferenceExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_StateSpaceExpert",
+    "name": "StateSpaceExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_HolographicStateSpaceExpertHead",
+    "name": "HolographicStateSpaceExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetHolographicStateSpaceExpert",
+    "name": "ChampionNetHolographicStateSpaceExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_TemporalSSMAdapter",
+    "name": "TemporalSSMAdapter",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MixtureOfRouters",
+    "name": "MixtureOfRouters",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_PaperFusionExpertHead",
+    "name": "PaperFusionExpertHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetPaperFusionExpert",
+    "name": "ChampionNetPaperFusionExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetHierarchicalExpert",
+    "name": "ChampionNetHierarchicalExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetDeepExpert",
+    "name": "ChampionNetDeepExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetExpertChoice",
+    "name": "ChampionNetExpertChoice",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetSmarterExpert",
+    "name": "ChampionNetSmarterExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetThoughtExpert",
+    "name": "ChampionNetThoughtExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetUltraExpert",
+    "name": "ChampionNetUltraExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetLarge",
+    "name": "ChampionNetLarge",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetXL",
+    "name": "ChampionNetXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetXXL",
+    "name": "ChampionNetXXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetXXXL",
+    "name": "ChampionNetXXXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetUltra",
+    "name": "ChampionNetUltra",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNetMega",
+    "name": "ChampionNetMega",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/model_variants.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis",
+      "mech_moe_routing",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_LayerNormNoBias",
+    "name": "LayerNormNoBias",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_LayerScale",
+    "name": "LayerScale",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_AdditiveBias",
+    "name": "AdditiveBias",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MHLA",
+    "name": "MHLA",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MambaSSM",
+    "name": "MambaSSM",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MambaConvBlock",
+    "name": "MambaConvBlock",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_TopKSparse",
+    "name": "TopKSparse",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_SaliencyPrune",
+    "name": "SaliencyPrune",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_RevRes",
+    "name": "RevRes",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ExpertSelfAttn",
+    "name": "ExpertSelfAttn",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_MoA",
+    "name": "MoA",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_BitNetLinear",
+    "name": "BitNetLinear",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_GatedFFN",
+    "name": "GatedFFN",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_SmarterClassifierHead",
+    "name": "SmarterClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_supermix-archimedes_ChampionNet",
+    "name": "ChampionNet",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "supermix-archimedes",
+    "source_path": "archimedes/src/champion/run.py",
+    "revision": "1952cf1c92cb506fff60f9ee0c055c2365988e5e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_FullConnectomeCore",
+    "name": "FullConnectomeCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/connectome_full.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_SwiGLULatentExpert",
+    "name": "SwiGLULatentExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_causal_trace",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_NativeLatentBlock",
+    "name": "NativeLatentBlock",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_causal_trace",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_NativeConsolidationStack",
+    "name": "NativeConsolidationStack",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_causal_trace",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_SourceProjector",
+    "name": "SourceProjector",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_causal_trace",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_TeacherFusionBank",
+    "name": "TeacherFusionBank",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_causal_trace",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_ExpanseSparseMoE",
+    "name": "ExpanseSparseMoE",
+    "base_classes": "SparseMoEFeedForward",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/expanse_core.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_ExpanseModel",
+    "name": "ExpanseModel",
+    "base_classes": "ArchimedesModel",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/expanse_core.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_axonal_graft",
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse__ConstantImageEncoder",
+    "name": "_ConstantImageEncoder",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/omni_v7_branch.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_OmniV7Branch",
+    "name": "OmniV7Branch",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/src/omni_v7_branch.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_model_distillation",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_TupleLayer",
+    "name": "TupleLayer",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/tests/test_consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_Dummy",
+    "name": "Dummy",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/tests/test_consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_DenseExpert",
+    "name": "DenseExpert",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/tests/test_consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_DummyMLP",
+    "name": "DummyMLP",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/tests/test_consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_DonorLayer",
+    "name": "DonorLayer",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/tests/test_consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-expanse_DonorModel",
+    "name": "DonorModel",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-expanse",
+    "source_path": "expanse/tests/test_consolidation_v2.py",
+    "revision": "3fd091e9cc3387b2c17da5ce7514831d77e2af44",
+    "docstring": "",
+    "mechanisms": [
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-Expanse-v2_FullConnectomeCore",
+    "name": "FullConnectomeCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Expanse-v2",
+    "source_path": "expanse/src/connectome_full.py",
+    "revision": "33e38a279c86bccdb1e5680f15f193d61a3f71cb",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neuromodulation",
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-Poseidon_ResidualPolicyAdapter",
+    "name": "ResidualPolicyAdapter",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Poseidon",
+    "source_path": "poseidon/adapt.py",
+    "revision": "b92654eec10ed54598bc48e21394875e055aba38",
+    "docstring": "",
+    "mechanisms": [
+      "mech_continual_replay"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-Poseidon_ConnectomeRecurrentCell",
+    "name": "ConnectomeRecurrentCell",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Poseidon",
+    "source_path": "poseidon/connectome.py",
+    "revision": "b92654eec10ed54598bc48e21394875e055aba38",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-Poseidon_TidalCore",
+    "name": "TidalCore",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Poseidon",
+    "source_path": "poseidon/core.py",
+    "revision": "b92654eec10ed54598bc48e21394875e055aba38",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Supermix-Tether_FirstPosterior",
+    "name": "FirstPosterior",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Tether",
+    "source_path": "tests/test_model.py",
+    "revision": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_moe_routing",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-Tether_DonorBank",
+    "name": "DonorBank",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Tether",
+    "source_path": "tether/data.py",
+    "revision": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Supermix-Tether__ReceiverWrapper",
+    "name": "_ReceiverWrapper",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Tether",
+    "source_path": "tether/export.py",
+    "revision": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Supermix-Tether_TetherReceiver",
+    "name": "TetherReceiver",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Supermix-Tether",
+    "source_path": "tether/model.py",
+    "revision": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft"
+    ]
+  },
+  {
+    "architecture_id": "arch_GenesisEngine_LabTests",
+    "name": "LabTests",
+    "base_classes": "unittest.TestCase",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "GenesisEngine",
+    "source_path": "tests/test_lab.py",
+    "revision": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_GenesisEngine_SimulationTests",
+    "name": "SimulationTests",
+    "base_classes": "unittest.TestCase",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "GenesisEngine",
+    "source_path": "tests/test_simulation.py",
+    "revision": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+    "docstring": "",
+    "mechanisms": [
+      "mech_stdp_hebbian",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_GenesisEngine_LabServer",
+    "name": "LabServer",
+    "base_classes": "ThreadingHTTPServer",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "GenesisEngine",
+    "source_path": "build/lib/genesis/server.py",
+    "revision": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_GenesisEngine_LabServer",
+    "name": "LabServer",
+    "base_classes": "ThreadingHTTPServer",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "GenesisEngine",
+    "source_path": "src/genesis/server.py",
+    "revision": "a43099ef21e91b75b812e3eb883cb4f3813ab7c7",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NEURO-VIRTUAL_DifferentiableAttentionVM",
+    "name": "DifferentiableAttentionVM",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "NEURO-VIRTUAL",
+    "source_path": "scripts/run_confirmation_n20.py",
+    "revision": "02d32196504b97a2ea6b32007d2b16e24d14de4a",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEURO-VIRTUAL_ObservatoryHandler",
+    "name": "ObservatoryHandler",
+    "base_classes": "http.server.SimpleHTTPRequestHandler",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "NEURO-VIRTUAL",
+    "source_path": "scripts/serve_observatory.py",
+    "revision": "02d32196504b97a2ea6b32007d2b16e24d14de4a",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NEURO-VIRTUAL__GRUTransitionModule",
+    "name": "_GRUTransitionModule",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [],
+    "project": "NEURO-VIRTUAL",
+    "source_path": "src/neuro_virtual/emulation.py",
+    "revision": "02d32196504b97a2ea6b32007d2b16e24d14de4a",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ExpandedClassifierHead",
+    "name": "ExpandedClassifierHead",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "model_variants.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ExpandedClassifierHeadXL",
+    "name": "ExpandedClassifierHeadXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "model_variants.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ExpandedClassifierHeadXXL",
+    "name": "ExpandedClassifierHeadXXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "model_variants.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ChampionNetLarge",
+    "name": "ChampionNetLarge",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "model_variants.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ChampionNetXL",
+    "name": "ChampionNetXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "model_variants.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ChampionNetXXL",
+    "name": "ChampionNetXXL",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "model_variants.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_LayerNormNoBias",
+    "name": "LayerNormNoBias",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_LayerScale",
+    "name": "LayerScale",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_AdditiveBias",
+    "name": "AdditiveBias",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_MHLA",
+    "name": "MHLA",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_MambaSSM",
+    "name": "MambaSSM",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_MambaConvBlock",
+    "name": "MambaConvBlock",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_TopKSparse",
+    "name": "TopKSparse",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_SaliencyPrune",
+    "name": "SaliencyPrune",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_RevRes",
+    "name": "RevRes",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ExpertSelfAttn",
+    "name": "ExpertSelfAttn",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_MoA",
+    "name": "MoA",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_BitNetLinear",
+    "name": "BitNetLinear",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Omega-Chat_ChampionNet",
+    "name": "ChampionNet",
+    "base_classes": "nn.Module",
+    "programme": "supermix",
+    "discipline_tags": [],
+    "project": "Omega-Chat",
+    "source_path": "run.py",
+    "revision": "03f2ba0f21e2a255c1de5cf5b4a373ed9c414e82",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR__TorchConnectomeActorCritic",
+    "name": "_TorchConnectomeActorCritic",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/bptt.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR__TorchANNActorCritic",
+    "name": "_TorchANNActorCritic",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/bptt.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR_StepRequest",
+    "name": "StepRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/gui_server.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_connectome_scx",
+      "mech_continual_replay",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR_ResetRequest",
+    "name": "ResetRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/gui_server.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_connectome_scx",
+      "mech_continual_replay",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR_BrainSelectRequest",
+    "name": "BrainSelectRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/gui_server.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_connectome_scx",
+      "mech_continual_replay",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR_InterveneRequest",
+    "name": "InterveneRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/gui_server.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_connectome_scx",
+      "mech_continual_replay",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR_MiniEvolutionRequest",
+    "name": "MiniEvolutionRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/gui_server.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_connectome_scx",
+      "mech_continual_replay",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_CORTEX-ECCNR_ExperimentLaunchRequest",
+    "name": "ExperimentLaunchRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "CORTEX-ECCNR",
+    "source_path": "src/eccnr/gui_server.py",
+    "revision": "d7170adb2170b572d40168aa2b6a0f7fc0794b8e",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_connectome_scx",
+      "mech_continual_replay",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_CROSSWIRE__TableEngine",
+    "name": "_TableEngine",
+    "base_classes": "_Engine",
+    "programme": "shared",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "CROSSWIRE",
+    "source_path": "crosswire/fixtures.py",
+    "revision": "91e7ac87c4e40dcd785ca87ced04f04468e4bc55",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_CROSSWIRE__ProceduralEngine",
+    "name": "_ProceduralEngine",
+    "base_classes": "_Engine",
+    "programme": "shared",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "CROSSWIRE",
+    "source_path": "crosswire/fixtures.py",
+    "revision": "91e7ac87c4e40dcd785ca87ced04f04468e4bc55",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Graft-brain_GraftedBrain",
+    "name": "GraftedBrain",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "Graft-brain",
+    "source_path": "graftbrain/brain.py",
+    "revision": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_homeostatic_scaling",
+      "mech_axonal_graft",
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_Graft-brain_NeuralInterface",
+    "name": "NeuralInterface",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "Graft-brain",
+    "source_path": "graftbrain/brain.py",
+    "revision": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_homeostatic_scaling",
+      "mech_axonal_graft",
+      "mech_neuromodulation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_Graft-brain_CentralComplexCompass",
+    "name": "CentralComplexCompass",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "Graft-brain",
+    "source_path": "graftbrain/neuro_modules.py",
+    "revision": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Graft-brain_MushroomBody",
+    "name": "MushroomBody",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "Graft-brain",
+    "source_path": "graftbrain/neuro_modules.py",
+    "revision": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Graft-brain_CuriosityRND",
+    "name": "CuriosityRND",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "Graft-brain",
+    "source_path": "graftbrain/neuro_modules.py",
+    "revision": "0c00b3c08f8389a4073a28238c4beaf4bca39e3c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_model_distillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroEvolution-Simulation_SimulationTests",
+    "name": "SimulationTests",
+    "base_classes": "unittest.TestCase",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "NeuroEvolution-Simulation",
+    "source_path": "tests/test_neuroevolution.py",
+    "revision": "1e640d23e401e9199f244c7ceb9dfcfd030bb4c8",
+    "docstring": "",
+    "mechanisms": [
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_SparseGapJunctionDiffuser",
+    "name": "SparseGapJunctionDiffuser",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/bioelectric.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_homeostatic_scaling",
+      "mech_computational_imagination",
+      "mech_morphogenesis",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_BioelectricMorphogeneticSubstrate",
+    "name": "BioelectricMorphogeneticSubstrate",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/bioelectric.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_homeostatic_scaling",
+      "mech_computational_imagination",
+      "mech_morphogenesis",
+      "mech_evolutionary_search",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_ConnectomeByteBridge",
+    "name": "ConnectomeByteBridge",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/byte_bridge.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_SwiGLULatentExpert",
+    "name": "SwiGLULatentExpert",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/consolidation.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_LatentAssociativeMemory",
+    "name": "LatentAssociativeMemory",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/consolidation.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_NativeConsolidationBlock",
+    "name": "NativeConsolidationBlock",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/consolidation.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_ConnectomeConsolidationStack",
+    "name": "ConnectomeConsolidationStack",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/consolidation.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_TeacherConsolidationFusion",
+    "name": "TeacherConsolidationFusion",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/consolidation.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_connectome_scx",
+      "mech_moe_routing",
+      "mech_model_distillation",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_SparseRelation",
+    "name": "SparseRelation",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/dynamics.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT__SourceEncoder",
+    "name": "_SourceEncoder",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/dynamics.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_GraphCircuit",
+    "name": "GraphCircuit",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/dynamics.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_FrozenLanguageGraft",
+    "name": "FrozenLanguageGraft",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/llm.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft"
+    ]
+  },
+  {
+    "architecture_id": "arch_NEUROGRAFT_NeurograftLanguageModel",
+    "name": "NeurograftLanguageModel",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "NEUROGRAFT",
+    "source_path": "neurograft/llm.py",
+    "revision": "8c2444bc037e9c7eecd8c5177605bd0f70ca0edd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft"
+    ]
+  },
+  {
+    "architecture_id": "arch_OMNIS-COGNITIVE_OmnisEvent",
+    "name": "OmnisEvent",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "OMNIS-COGNITIVE",
+    "source_path": "core/schemas.py",
+    "revision": "65a3334442878633fb99472eb4cd3a2f696829ba",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_OMNIS-COGNITIVE_CognitiveStateSnapshot",
+    "name": "CognitiveStateSnapshot",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "OMNIS-COGNITIVE",
+    "source_path": "core/schemas.py",
+    "revision": "65a3334442878633fb99472eb4cd3a2f696829ba",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_OMNIS-COGNITIVE_ResourceQuota",
+    "name": "ResourceQuota",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "OMNIS-COGNITIVE",
+    "source_path": "core/schemas.py",
+    "revision": "65a3334442878633fb99472eb4cd3a2f696829ba",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_OMNIS-COGNITIVE_SystemConfig",
+    "name": "SystemConfig",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "OMNIS-COGNITIVE",
+    "source_path": "core/schemas.py",
+    "revision": "65a3334442878633fb99472eb4cd3a2f696829ba",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_OMNIS-COGNITIVE_DeepQNetwork",
+    "name": "DeepQNetwork",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "OMNIS-COGNITIVE",
+    "source_path": "diamond/deep_rl.py",
+    "revision": "65a3334442878633fb99472eb4cd3a2f696829ba",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_continual_replay"
+    ]
+  },
+  {
+    "architecture_id": "arch_OMNIS-COGNITIVE_WorldModelProtocol",
+    "name": "WorldModelProtocol",
+    "base_classes": "Protocol",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "OMNIS-COGNITIVE",
+    "source_path": "diamond/interfaces.py",
+    "revision": "65a3334442878633fb99472eb4cd3a2f696829ba",
+    "docstring": "",
+    "mechanisms": [
+      "mech_continual_replay"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_WholeConnectomeSignallingModel",
+    "name": "WholeConnectomeSignallingModel",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/benchmarks/connectome_bio.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_ConventionalGRUBaseline",
+    "name": "ConventionalGRUBaseline",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/benchmarks/connectome_bio.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_ConventionalMPNNBaseline",
+    "name": "ConventionalMPNNBaseline",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/benchmarks/connectome_bio.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_GraphSignallingPredictor",
+    "name": "GraphSignallingPredictor",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/benchmarks/nontoy_modalities.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_MultiGraftSeparatorModel",
+    "name": "MultiGraftSeparatorModel",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/benchmarks/signal_separation.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation",
+      "mech_connectome_scx"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_NeuromodulatoryPulseGate",
+    "name": "NeuromodulatoryPulseGate",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/mixers/signal_mixer.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_SpectralConnectomeMixer",
+    "name": "SpectralConnectomeMixer",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/mixers/signal_mixer.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SPECTRA_InterConnectomeAdapter",
+    "name": "InterConnectomeAdapter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SONAPSE-SPECTRA",
+    "source_path": "src/sonapse_spectra/mixers/signal_mixer.py",
+    "revision": "e8ff99a7609a09672b93a8bbe21266356b53cb35",
+    "docstring": "",
+    "mechanisms": [
+      "mech_dual_soma_dendrite",
+      "mech_neuromodulation",
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_ObservatoryHandler",
+    "name": "ObservatoryHandler",
+    "base_classes": "SimpleHTTPRequestHandler",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "scripts/serve_dashboard.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_LearnedLatentAdapter",
+    "name": "LearnedLatentAdapter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/adapters/bridges.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_StructuredMessageAdapter",
+    "name": "StructuredMessageAdapter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/adapters/bridges.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_DiscreteTokenAdapter",
+    "name": "DiscreteTokenAdapter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/adapters/bridges.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_SpikeEventAdapter",
+    "name": "SpikeEventAdapter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/adapters/bridges.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_ModalLaplacianBridge",
+    "name": "ModalLaplacianBridge",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/adapters/bridges.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_ModuleFamily",
+    "name": "ModuleFamily",
+    "base_classes": "str, Enum",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/core/types.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation",
+      "mech_computational_imagination",
+      "mech_connectome_scx",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_TriSpecialistCommHub",
+    "name": "TriSpecialistCommHub",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/experiments/runner.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_axonal_graft",
+      "mech_neural_oscillation",
+      "mech_connectome_scx",
+      "mech_model_distillation",
+      "mech_continual_replay",
+      "mech_failure_guided",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SONAPSE-SYMBIOSIS_LearnedUncertaintyArbitrator",
+    "name": "LearnedUncertaintyArbitrator",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "BIOS-EVIDENCE"
+    ],
+    "project": "SONAPSE-SYMBIOSIS",
+    "source_path": "src/sonapse_symbiosis/hallucination/benchmark.py",
+    "revision": "973c541d8349d719298033cda248cb954c4fea32",
+    "docstring": "",
+    "mechanisms": [
+      "mech_failure_guided"
+    ]
+  },
+  {
+    "architecture_id": "arch_SYNAPSE-X_SimulateRequest",
+    "name": "SimulateRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE",
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SYNAPSE-X",
+    "source_path": "src/synapse_x/api/server.py",
+    "revision": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination",
+      "mech_evolutionary_search",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SYNAPSE-X_EvolveRequest",
+    "name": "EvolveRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE",
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SYNAPSE-X",
+    "source_path": "src/synapse_x/api/server.py",
+    "revision": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination",
+      "mech_evolutionary_search",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SYNAPSE-X_RegenerateRequest",
+    "name": "RegenerateRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SYNAPSE-X",
+    "source_path": "src/synapse_x/api/server.py",
+    "revision": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination",
+      "mech_evolutionary_search",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SYNAPSE-X_CounterfactualRequest",
+    "name": "CounterfactualRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE"
+    ],
+    "project": "SYNAPSE-X",
+    "source_path": "src/synapse_x/api/server.py",
+    "revision": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination",
+      "mech_evolutionary_search",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_SYNAPSE-X_HardwareRequest",
+    "name": "HardwareRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE",
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "SYNAPSE-X",
+    "source_path": "src/synapse_x/api/server.py",
+    "revision": "8d508069aab2cb3475f8420d2b4baa61385a638b",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination",
+      "mech_evolutionary_search",
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_Agent",
+    "name": "Agent",
+    "base_classes": "ABC",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/agents.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_GeneratorAgent",
+    "name": "GeneratorAgent",
+    "base_classes": "Agent",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/agents.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_CriticAgent",
+    "name": "CriticAgent",
+    "base_classes": "Agent",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/agents.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_SkepticAgent",
+    "name": "SkepticAgent",
+    "base_classes": "Agent",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/agents.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ArchivistAgent",
+    "name": "ArchivistAgent",
+    "base_classes": "Agent",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/agents.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_AnomalyHunterAgent",
+    "name": "AnomalyHunterAgent",
+    "base_classes": "Agent",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/agents.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_Message",
+    "name": "Message",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/api.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ThinkRequest",
+    "name": "ThinkRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/api.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ThinkResponse",
+    "name": "ThinkResponse",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/api.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_FeedbackRequest",
+    "name": "FeedbackRequest",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/api.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_RotaryEmbedding",
+    "name": "RotaryEmbedding",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/attention.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_SlidingWindowAttention",
+    "name": "SlidingWindowAttention",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/attention.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_GlobalAttention",
+    "name": "GlobalAttention",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/attention.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_HybridAttention",
+    "name": "HybridAttention",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/attention.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_causal_trace"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_NexusConfig",
+    "name": "NexusConfig",
+    "base_classes": "BaseModel",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/config.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ExpertFFN",
+    "name": "ExpertFFN",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/core.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MoELayer",
+    "name": "MoELayer",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/core.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_NexusMindBlock",
+    "name": "NexusMindBlock",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/core.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_NexusMind",
+    "name": "NexusMind",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/core.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing",
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_WorkingMemoryBank",
+    "name": "WorkingMemoryBank",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/memory.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_EpisodicMemory",
+    "name": "EpisodicMemory",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/memory.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_LatentKnowledgeCore",
+    "name": "LatentKnowledgeCore",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/memory.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine__AbstractionLevel",
+    "name": "_AbstractionLevel",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/memory.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_HierarchicalAbstractionPyramid",
+    "name": "HierarchicalAbstractionPyramid",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/memory.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_UnifiedMemory",
+    "name": "UnifiedMemory",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "MNEMOS-EVIDENCE"
+    ],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/memory.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MTPHead",
+    "name": "MTPHead",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/mtp.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MultiTokenPredictionHead",
+    "name": "MultiTokenPredictionHead",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/mtp.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MTPLoss",
+    "name": "MTPLoss",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/mtp.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_NoisyTopKRouter",
+    "name": "NoisyTopKRouter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/routing.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_HierarchicalRouter",
+    "name": "HierarchicalRouter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/routing.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_DynamicBiasRouter",
+    "name": "DynamicBiasRouter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/routing.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ExpertChoiceRouter",
+    "name": "ExpertChoiceRouter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/routing.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_SigmaRouter",
+    "name": "SigmaRouter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/routing.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MultiHeadSigmaRouter",
+    "name": "MultiHeadSigmaRouter",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/routing.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_RMSNorm",
+    "name": "RMSNorm",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ReasoningCell",
+    "name": "ReasoningCell",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_AdaptiveComputationExit",
+    "name": "AdaptiveComputationExit",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_CrossDraftAttention",
+    "name": "CrossDraftAttention",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ConsistencyNetwork",
+    "name": "ConsistencyNetwork",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MultiDraftDeliberation",
+    "name": "MultiDraftDeliberation",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_GraphAttentionLayer",
+    "name": "GraphAttentionLayer",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_MetaCognitiveCritique",
+    "name": "MetaCognitiveCritique",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_GraphOfThought",
+    "name": "GraphOfThought",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_AdversarialDebate",
+    "name": "AdversarialDebate",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_DiffusionRefiner",
+    "name": "DiffusionRefiner",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_UnifiedThinkingEngine_ThinkingEngine",
+    "name": "ThinkingEngine",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "UnifiedThinkingEngine",
+    "source_path": "nexusmind/thinking.py",
+    "revision": "1dbf4bfd89e09a62454bfee43282cee5594b2dab",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_Causeway_CausewayHandler",
+    "name": "CausewayHandler",
+    "base_classes": "SimpleHTTPRequestHandler",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "Causeway",
+    "source_path": "tools/serve.py",
+    "revision": "e25ea9e6a5a70f60f5a6ee36756aceb3c6c9baac",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_COUNTERFORM_StudyConfig",
+    "name": "StudyConfig",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "COUNTERFORM",
+    "source_path": "counterform/server.py",
+    "revision": "4849880e528e4318a57f2f51ec968e6eeeb74ea6",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_COUNTERFORM_CompareRequest",
+    "name": "CompareRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "COUNTERFORM",
+    "source_path": "counterform/server.py",
+    "revision": "4849880e528e4318a57f2f51ec968e6eeeb74ea6",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_ControlRequest",
+    "name": "ControlRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_ResetRequest",
+    "name": "ResetRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_ConfigPatchRequest",
+    "name": "ConfigPatchRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_LesionRequest",
+    "name": "LesionRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_SentinelSurveyRequest",
+    "name": "SentinelSurveyRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE",
+      "AEGIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_EcologyInterventionRequest",
+    "name": "EcologyInterventionRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_DisturbanceRequest",
+    "name": "DisturbanceRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_SnapshotSaveRequest",
+    "name": "SnapshotSaveRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_SnapshotLoadRequest",
+    "name": "SnapshotLoadRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_SnapshotUploadRequest",
+    "name": "SnapshotUploadRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_SelectOrganismRequest",
+    "name": "SelectOrganismRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "api/schemas.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": [
+      "mech_morphogenesis",
+      "mech_continual_replay",
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_Evo-OMEGA_TorchPolicyNet",
+    "name": "TorchPolicyNet",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "Evo-OMEGA",
+    "source_path": "cognition/neural_network.py",
+    "revision": "c343e7be2eeaff50e634966549d51cd34af3c54c",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_RMSNorm",
+    "name": "RMSNorm",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_LayerScaleInit",
+    "name": "LayerScaleInit",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_SwiGLU",
+    "name": "SwiGLU",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_RotaryEmbedding",
+    "name": "RotaryEmbedding",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_SOTAAttention",
+    "name": "SOTAAttention",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_TransformerBlock",
+    "name": "TransformerBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_StochasticDepth",
+    "name": "StochasticDepth",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_FractalBlock",
+    "name": "FractalBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_morphogenesis"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_MoELayer",
+    "name": "MoELayer",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation",
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_GQAAttention",
+    "name": "GQAAttention",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_DropoutBlock",
+    "name": "DropoutBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_ResidualBlock",
+    "name": "ResidualBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_Conv1DBlock",
+    "name": "Conv1DBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_LSTMBlock",
+    "name": "LSTMBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio_ModernMLP",
+    "name": "ModernMLP",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio",
+    "source_path": "network.py",
+    "revision": "43eb41cda450942ff9149c969fb79b452dfdf9e1",
+    "docstring": "",
+    "mechanisms": [
+      "mech_neural_oscillation"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_DSLRequest",
+    "name": "DSLRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "agentic_service.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_TrainRequest",
+    "name": "TrainRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "agentic_service.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_VisualRequest",
+    "name": "VisualRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE",
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "agentic_service.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_KnowledgeRequest",
+    "name": "KnowledgeRequest",
+    "base_classes": "BaseModel",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "agentic_service.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_ChronoFoldingLayer",
+    "name": "ChronoFoldingLayer",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "chrono_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_ImagineLayer",
+    "name": "ImagineLayer",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "dream_engine.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_computational_imagination",
+      "mech_continual_replay"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_ResidualConvBlock",
+    "name": "ResidualConvBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "experimental_models.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_ImageAutoencoder",
+    "name": "ImageAutoencoder",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "experimental_models.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_CrossGatedFusion",
+    "name": "CrossGatedFusion",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "experimental_models.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_MultiModalFusionModel",
+    "name": "MultiModalFusionModel",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE",
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "experimental_models.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_NeuralFluidLayer",
+    "name": "NeuralFluidLayer",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "SIGNAL-EVIDENCE",
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "fluid_dynamics.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_FractalBlock",
+    "name": "FractalBlock",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "fractal_compression.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_structural_pruning",
+      "mech_morphogenesis"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_XFusionLayer",
+    "name": "XFusionLayer",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "fusion_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_multimodal_fusion"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_MultiModelHighway",
+    "name": "MultiModelHighway",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "highway_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_EnsembleLayer",
+    "name": "EnsembleLayer",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "highway_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": [
+      "mech_moe_routing"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_HolographicLinear",
+    "name": "HolographicLinear",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "holographic_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_ModReLU",
+    "name": "ModReLU",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "holographic_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NeuroDSL-Infinity-Studio2_HolographicDual",
+    "name": "HolographicDual",
+    "base_classes": "nn.Module",
+    "programme": "sonapse",
+    "discipline_tags": [
+      "MECHANICA-EVIDENCE"
+    ],
+    "project": "NeuroDSL-Infinity-Studio2",
+    "source_path": "holographic_core.py",
+    "revision": "2984f3e2edf538e966bcc06a5187d398b0fb95cd",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_fluid-dynamics-bot-evolution_SimulationTests",
+    "name": "SimulationTests",
+    "base_classes": "unittest.TestCase",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "fluid-dynamics-bot-evolution",
+    "source_path": "tests/test_simulation.py",
+    "revision": "1c6589416a69c17e7f3a3cb482d956f6e4227a29",
+    "docstring": "",
+    "mechanisms": [
+      "mech_evolutionary_search"
+    ]
+  },
+  {
+    "architecture_id": "arch_NeuroBoxingSimulator_Agent",
+    "name": "Agent",
+    "base_classes": "Protocol",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "NeuroBoxingSimulator",
+    "source_path": "neuroboxing.py",
+    "revision": "50fb1468a70c94e7e25ed35614c783f74631a0ae",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_NeuroBoxingSimulator_ActorCritic",
+    "name": "ActorCritic",
+    "base_classes": "nn.Module",
+    "programme": "shared",
+    "discipline_tags": [
+      "GENESIS-EVIDENCE"
+    ],
+    "project": "NeuroBoxingSimulator",
+    "source_path": "neuroboxing.py",
+    "revision": "50fb1468a70c94e7e25ed35614c783f74631a0ae",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Octo-browse_OctoRequestInterceptor",
+    "name": "OctoRequestInterceptor",
+    "base_classes": "QWebEngineUrlRequestInterceptor",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "Octo-browse",
+    "source_path": "main.py",
+    "revision": "e81e226b8636659fb87cbaa0addd03e154b68e41",
+    "docstring": "",
+    "mechanisms": []
+  },
+  {
+    "architecture_id": "arch_Octo-browse_OctoWebPage",
+    "name": "OctoWebPage",
+    "base_classes": "QWebEnginePage",
+    "programme": "shared",
+    "discipline_tags": [],
+    "project": "Octo-browse",
+    "source_path": "main.py",
+    "revision": "e81e226b8636659fb87cbaa0addd03e154b68e41",
+    "docstring": "",
+    "mechanisms": []
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "repo_id": "Kai9987kai/SONAPSE-EVIDENCE",
+    "repo_type": "dataset",
+    "file_count": 664,
+    "total_bytes": 71099058,
+    "sample_paths": [
+      "archive/historical_experiments/historical_experiments.json",
+      "archive/negative_results/negative_findings.jsonl",
+      "archive/new_experiments/new_experiments.json"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/SUPERMIX-EVIDENCE",
+    "repo_type": "dataset",
+    "file_count": 566,
+    "total_bytes": 105570480,
+    "sample_paths": [
+      "archive/historical_experiments/historical_experiments.json",
+      "archive/negative_results/negative_findings.jsonl",
+      "archive/new_experiments/new_experiments.json"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/SONAPSE-RESEARCH",
+    "repo_type": "dataset",
+    "file_count": 353,
+    "total_bytes": 11346946,
+    "sample_paths": [
+      "research/architecture_catalogue/architectures.json",
+      "research/connectome_lineage/sonapse_lineage.json",
+      "research/extracted_paper_text/3d-animal-simulator-Hybrid-Agent/README.txt"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/SUPERMIX-RESEARCH",
+    "repo_type": "dataset",
+    "file_count": 94,
+    "total_bytes": 2280558,
+    "sample_paths": [
+      "research/architecture_catalogue/architectures.json",
+      "research/extracted_paper_text/AI-Dem-Lab/README.txt",
+      "research/extracted_paper_text/Bot-research-lab/README.txt"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/NEXUS-CROSSRESEARCH",
+    "repo_type": "dataset",
+    "file_count": 13,
+    "total_bytes": 938048,
+    "sample_paths": [
+      "connectome_lineage/sonapse_lineage.json",
+      "model_lineage/supermix_lineage.json",
+      "negative_results/negative_findings.jsonl"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/NEXUS-RESEARCH-PAPERS",
+    "repo_type": "dataset",
+    "file_count": 702,
+    "total_bytes": 16534848,
+    "sample_paths": [
+      "extracted_paper_text/shared/AR-Fire-Lab/README.txt",
+      "extracted_paper_text/shared/AUX-Generator/README.txt",
+      "extracted_paper_text/shared/CORTEX-ECCNR/PAPER.txt"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/NEXUS-REGISTRY",
+    "repo_type": "dataset",
+    "file_count": 16,
+    "total_bytes": 1477163,
+    "sample_paths": [
+      "architecture_catalogue/architectures.json",
+      "checkpoint_manifests/checkpoints.json",
+      "mechanism_catalogue/mechanisms.json"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/SONAPSE-CHECKPOINTS",
+    "repo_type": "model",
+    "file_count": 28,
+    "total_bytes": 4364323,
+    "sample_paths": [
+      "checkpoints/08fefbd600465bc4_recursive_parent.scx",
+      "checkpoints/17ddcd9aaa98ebfa_fractal_lazy.scx",
+      "checkpoints/338b11203746b09b_checkpoint_plus10.delta.scx"
+    ],
+    "spot_retrieval_ok": true
+  },
+  {
+    "repo_id": "Kai9987kai/SUPERMIX-CHECKPOINTS",
+    "repo_type": "model",
+    "file_count": 32,
+    "total_bytes": 4678756,
+    "sample_paths": [
+      "checkpoints/0ff7f4079ab30329_malecns_hemispheres_256.npz",
+      "checkpoints/10397de474e741c4_malecns_modules_512.pre_stratify.npz",
+      "checkpoints/2bb1ac5219deebf6_phase-11.pt"
+    ],
+    "spot_retrieval_ok": true
+  }
+]
