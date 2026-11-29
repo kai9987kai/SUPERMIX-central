@@ -1,0 +1,125 @@
+{
+  "study": "SONAPSE_Memory_Degradation_and_Repair_8Seed_Factorial",
+  "rows": [
+    {
+      "arm": "01_conventional_single_soma_fixed",
+      "n_seeds": 8,
+      "retention_mean": 0.79438,
+      "retention_std": 0.13892,
+      "noisy_mse_mean": 0.12716,
+      "sparsity_mean": 0.0,
+      "hedges_g_vs_naive_sonapse": 1.2428,
+      "paired_p_vs_naive_sonapse": 0.002017,
+      "fdr_q_vs_naive_sonapse": 0.004043,
+      "paired_p_vs_conventional_fixed": 1.0
+    },
+    {
+      "arm": "02_dual_soma_only",
+      "n_seeds": 8,
+      "retention_mean": 0.75529,
+      "retention_std": 0.13909,
+      "noisy_mse_mean": 0.14772,
+      "sparsity_mean": 0.0,
+      "hedges_g_vs_naive_sonapse": 1.0164,
+      "paired_p_vs_naive_sonapse": 0.004052,
+      "fdr_q_vs_naive_sonapse": 0.004725,
+      "paired_p_vs_conventional_fixed": 3.7e-05
+    },
+    {
+      "arm": "03_magnitude_prune_only",
+      "n_seeds": 8,
+      "retention_mean": 0.79835,
+      "retention_std": 0.13859,
+      "noisy_mse_mean": 0.12494,
+      "sparsity_mean": 0.2009,
+      "hedges_g_vs_naive_sonapse": 1.2669,
+      "paired_p_vs_naive_sonapse": 0.002055,
+      "fdr_q_vs_naive_sonapse": 0.004043,
+      "paired_p_vs_conventional_fixed": 0.031993
+    },
+    {
+      "arm": "04_global_homeostasis_only",
+      "n_seeds": 8,
+      "retention_mean": 0.60516,
+      "retention_std": 0.17982,
+      "noisy_mse_mean": 0.23021,
+      "sparsity_mean": 0.0,
+      "hedges_g_vs_naive_sonapse": 0.1333,
+      "paired_p_vs_naive_sonapse": 0.001507,
+      "fdr_q_vs_naive_sonapse": 0.004043,
+      "paired_p_vs_conventional_fixed": 0.002699
+    },
+    {
+      "arm": "05_naive_full_sonapse",
+      "n_seeds": 8,
+      "retention_mean": 0.57946,
+      "retention_std": 0.18483,
+      "noisy_mse_mean": 0.24758,
+      "sparsity_mean": 0.2003,
+      "hedges_g_vs_naive_sonapse": 0.0,
+      "paired_p_vs_naive_sonapse": 1.0,
+      "fdr_q_vs_naive_sonapse": 1.0,
+      "paired_p_vs_conventional_fixed": 0.002017
+    },
+    {
+      "arm": "06_repair_importance_consolidation",
+      "n_seeds": 8,
+      "retention_mean": 0.76326,
+      "retention_std": 0.1373,
+      "noisy_mse_mean": 0.14347,
+      "sparsity_mean": 0.2001,
+      "hedges_g_vs_naive_sonapse": 1.0674,
+      "paired_p_vs_naive_sonapse": 0.003242,
+      "fdr_q_vs_naive_sonapse": 0.004631,
+      "paired_p_vs_conventional_fixed": 0.000133
+    },
+    {
+      "arm": "07_repair_importance_weighted_prune",
+      "n_seeds": 8,
+      "retention_mean": 0.74698,
+      "retention_std": 0.13472,
+      "noisy_mse_mean": 0.15263,
+      "sparsity_mean": 0.2413,
+      "hedges_g_vs_naive_sonapse": 0.9793,
+      "paired_p_vs_naive_sonapse": 0.004253,
+      "fdr_q_vs_naive_sonapse": 0.004725,
+      "paired_p_vs_conventional_fixed": 0.001042
+    },
+    {
+      "arm": "08_repair_memory_protected_subgraph",
+      "n_seeds": 8,
+      "retention_mean": 0.8806,
+      "retention_std": 0.10308,
+      "noisy_mse_mean": 0.08094,
+      "sparsity_mean": 0.2007,
+      "hedges_g_vs_naive_sonapse": 1.9026,
+      "paired_p_vs_naive_sonapse": 0.000641,
+      "fdr_q_vs_naive_sonapse": 0.004043,
+      "paired_p_vs_conventional_fixed": 0.001603
+    },
+    {
+      "arm": "09_repair_local_homeostasis",
+      "n_seeds": 8,
+      "retention_mean": 0.80566,
+      "retention_std": 0.11433,
+      "noisy_mse_mean": 0.13047,
+      "sparsity_mean": 0.0,
+      "hedges_g_vs_naive_sonapse": 1.3917,
+      "paired_p_vs_naive_sonapse": 0.002426,
+      "fdr_q_vs_naive_sonapse": 0.004043,
+      "paired_p_vs_conventional_fixed": 0.404081
+    },
+    {
+      "arm": "10_repair_combined_consolidated_sonapse",
+      "n_seeds": 8,
+      "retention_mean": 0.77209,
+      "retention_std": 0.11241,
+      "noisy_mse_mean": 0.1452,
+      "sparsity_mean": 0.3353,
+      "hedges_g_vs_naive_sonapse": 1.1907,
+      "paired_p_vs_naive_sonapse": 0.002324,
+      "fdr_q_vs_naive_sonapse": 0.004043,
+      "paired_p_vs_conventional_fixed": 0.200734
+    }
+  ]
+}

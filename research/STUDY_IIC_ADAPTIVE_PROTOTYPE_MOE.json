@@ -1,0 +1,28 @@
+[
+  {
+    "arm": "07_prototype_routed_soft_moe_replay",
+    "n_seeds": 8,
+    "all_domain_acc_mean": 0.4406,
+    "all_domain_acc_std": 0.0292,
+    "domain01_retention_mean": 0.282,
+    "corrupt_acc_mean": 0.3922,
+    "ece_mean": 0.4695,
+    "router_domain_mi_bits": 1.3353,
+    "active_param_fraction": 1.0,
+    "hedges_g_vs_dense_replay": 1.0938,
+    "paired_p_vs_dense_replay": 0.067882
+  },
+  {
+    "arm": "08_prototype_routed_top1_sparse_moe_replay",
+    "n_seeds": 8,
+    "all_domain_acc_mean": 0.4777,
+    "all_domain_acc_std": 0.0372,
+    "domain01_retention_mean": 0.3195,
+    "corrupt_acc_mean": 0.4137,
+    "ece_mean": 0.4199,
+    "router_domain_mi_bits": 1.3353,
+    "active_param_fraction": 0.25,
+    "hedges_g_vs_dense_replay": 2.0774,
+    "paired_p_vs_dense_replay": 0.002522
+  }
+]

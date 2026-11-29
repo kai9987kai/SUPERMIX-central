@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:39:30.447440+00:00",
+  "generated_at": "2026-11-29T10:32:41.665733+00:00",
   "repositories_discovered": 266,
   "repositories_relevant": 134,
   "repositories_inspected": 134,
@@ -9,10 +9,13 @@
     "technical_report": 187,
     "original_paper": 54
   },
-  "experiments_total_records": 1694,
+  "experiments_total_records": 1851,
   "experiments_by_protocol": {
+    "original_repo_scientific": 30,
+    "campaign2_supermix_adaptive_followup": 16,
+    "campaign2_supermix_specialist": 48,
+    "campaign2_sonapse_factorial": 80,
     "original_repo_longitudinal": 12,
-    "original_repo_scientific": 17,
     "controlled_ablation": 40,
     "nexus_reference_baseline": 12,
     "original_html_lab": 12,
@@ -24,13 +27,12 @@
     "adapter:sonapse_connectome_plasticity": 2
   },
   "experiments_by_status": {
-    "queued": 12,
-    "completed": 1629,
-    "failed": 53
+    "completed": 1793,
+    "failed": 58
   },
-  "failure_diagnostics_records": 40,
-  "checkpoints_unique_sha256": 521,
+  "failure_diagnostics_records": 45,
+  "checkpoints_unique_sha256": 532,
   "mechanisms_registered": 18,
-  "total_training_steps": 33328,
-  "total_compute_seconds": 1976.284
+  "total_training_steps": 150020,
+  "total_compute_seconds": 4159.337
 }
