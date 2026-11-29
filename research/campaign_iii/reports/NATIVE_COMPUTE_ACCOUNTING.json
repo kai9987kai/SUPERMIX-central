@@ -1,0 +1,84 @@
+{
+ "campaign": "III",
+ "study_accounting": {
+  "subgraph": {
+   "jobs": 8,
+   "completed": 8,
+   "failed": 0,
+   "native_units": 28800,
+   "seconds": 91.936,
+   "unit": "plasticity_updates"
+  },
+  "router": {
+   "jobs": 8,
+   "completed": 8,
+   "failed": 0,
+   "native_units": 12800,
+   "seconds": 253.068,
+   "unit": "optimizer_updates"
+  },
+  "protect": {
+   "jobs": 8,
+   "completed": 8,
+   "failed": 0,
+   "native_units": 256000,
+   "seconds": 124.76200000000001,
+   "unit": "plasticity_updates"
+  },
+  "specialise": {
+   "jobs": 12,
+   "completed": 12,
+   "failed": 0,
+   "native_units": 76800,
+   "seconds": 527.642,
+   "unit": "optimizer_updates"
+  },
+  "oneiris": {
+   "jobs": 8,
+   "completed": 8,
+   "failed": 0,
+   "native_units": 9600,
+   "seconds": 844.858,
+   "unit": "optimizer_updates"
+  },
+  "poseidon": {
+   "jobs": 4,
+   "completed": 4,
+   "failed": 0,
+   "native_units": 24451,
+   "seconds": 187.19,
+   "unit": "environment_steps"
+  },
+  "tether": {
+   "jobs": 2,
+   "completed": 2,
+   "failed": 0,
+   "native_units": 11040,
+   "seconds": 1163.583,
+   "unit": "optimizer_updates(receiver+donor)"
+  },
+  "genesis": {
+   "jobs": 9,
+   "completed": 8,
+   "failed": 1,
+   "native_units": 38400,
+   "seconds": 7740.1539999999995,
+   "unit": "simulation_ticks"
+  },
+  "repair": {
+   "jobs": 3,
+   "completed": 3,
+   "failed": 0,
+   "native_units": 0,
+   "seconds": 791.7479999999999,
+   "unit": "native_counter_absent"
+  }
+ },
+ "total_measured_seconds": 11724.9,
+ "standby_inflated_seconds_excluded": 6401,
+ "useful_compute_seconds": 5323.9,
+ "note": "Units are NOT summed across studies. Repairs (SPECTRA/SYMBIOSIS) emit no native step counter; recorded 0 with flag. c3_genesis_89002 wall time included ~6,400 s of Modern Standby; superseded by an identical rerun.",
+ "daily_budget_hours": 8.0,
+ "earlier_today_seconds": 4666.91,
+ "remaining_budget_hours_today": 5.22
+}

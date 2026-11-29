@@ -1,0 +1,3147 @@
+{
+  "summary": {
+    "repo": "Kai9987kai/NEXUS-CROSSRESEARCH",
+    "remote_path": "campaign_iii",
+    "commit": "f9560389d64a6c503290311be9538e9bcb879d9f",
+    "compared": 193,
+    "matched": 193,
+    "mismatched": [],
+    "local_only": [
+      "genesis/standby_artefact_89002.json.bak",
+      "repair/spectra_pilot_repo/.gitignore",
+      "repair/spectra_pilot_repo/CODE_OF_CONDUCT.md",
+      "repair/spectra_pilot_repo/LICENSE",
+      "repair/spectra_pilot_repo/README.md",
+      "repair/spectra_pilot_repo/SECURITY.md",
+      "repair/spectra_pilot_repo/checkpoints/lineage_journal.jsonl",
+      "repair/spectra_pilot_repo/checkpoints/pilot_c6_seed101_base.pt",
+      "repair/spectra_pilot_repo/checkpoints/pilot_c6_seed101_post_ai_review.pt",
+      "repair/spectra_pilot_repo/checkpoints/primary_c5_adaptive_seed101.pt",
+      "repair/spectra_pilot_repo/configs/experiment_manifest.json",
+      "repair/spectra_pilot_repo/dashboard/app.js",
+      "repair/spectra_pilot_repo/dashboard/index.html",
+      "repair/spectra_pilot_repo/dashboard/measured_data.js",
+      "repair/spectra_pilot_repo/dashboard/styles.css",
+      "repair/spectra_pilot_repo/data/external/larva_drosophila/README-linked.md",
+      "repair/spectra_pilot_repo/data/external/larva_drosophila/larva-LICENSE.txt",
+      "repair/spectra_pilot_repo/data/external/provenance_manifest.json",
+      "repair/spectra_pilot_repo/data/fixtures/README.md",
+      "repair/spectra_pilot_repo/pyproject.toml",
+      "repair/spectra_pilot_repo/requirements.lock.txt",
+      "repair/spectra_pilot_repo/research/LEDGER.md",
+      "repair/spectra_pilot_repo/research/LIMITATIONS.md",
+      "repair/spectra_pilot_repo/research/MODEL_CARDS.md",
+      "repair/spectra_pilot_repo/research/PAPER.md",
+      "repair/spectra_pilot_repo/research/PROTOCOL.md",
+      "repair/spectra_pilot_repo/research/PROVENANCE.md",
+      "repair/spectra_pilot_repo/research/RESULTS.md",
+      "repair/spectra_pilot_repo/scripts/acquire_external_data.py",
+      "repair/spectra_pilot_repo/scripts/generate_figures.py",
+      "repair/spectra_pilot_repo/scripts/run_pilot.py",
+      "repair/spectra_pilot_repo/scripts/run_primary.py",
+      "repair/spectra_pilot_repo/scripts/run_resume.py",
+      "repair/spectra_pilot_repo/scripts/run_smoke.py",
+      "repair/spectra_pilot_repo/scripts/serve_dashboard.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/adapters/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/adapters/cross_graft.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/connectome_bio.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/nontoy_modalities.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/signal_separation.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/cli.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/core/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/core/runtime.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/experiments/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/experiments/runner.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/experiments/stats.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/mixers/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/mixers/signal_mixer.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/perception/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/perception/benchmark_4d.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/protocol/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/protocol/packet.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/spectral/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/spectral/magnetic_laplacian.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/supervision/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/supervision/event_batch.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/topology/__init__.py",
+      "repair/spectra_pilot_repo/src/sonapse_spectra/topology/adaptive_causal.py",
+      "repair/spectra_pilot_repo/tests/test_perception_topology_and_checkpoints.py",
+      "repair/spectra_pilot_repo/tests/test_protocol_and_adapters.py",
+      "repair/spectra_pilot_repo/tests/test_spectral_and_mixers.py",
+      "repair/spectra_primary_repo/.gitignore",
+      "repair/spectra_primary_repo/CODE_OF_CONDUCT.md",
+      "repair/spectra_primary_repo/LICENSE",
+      "repair/spectra_primary_repo/README.md",
+      "repair/spectra_primary_repo/SECURITY.md",
+      "repair/spectra_primary_repo/checkpoints/lineage_journal.jsonl",
+      "repair/spectra_primary_repo/checkpoints/pilot_c6_seed101_base.pt",
+      "repair/spectra_primary_repo/checkpoints/pilot_c6_seed101_post_ai_review.pt",
+      "repair/spectra_primary_repo/checkpoints/primary_c5_adaptive_seed101.pt",
+      "repair/spectra_primary_repo/configs/experiment_manifest.json",
+      "repair/spectra_primary_repo/dashboard/app.js",
+      "repair/spectra_primary_repo/dashboard/index.html",
+      "repair/spectra_primary_repo/dashboard/measured_data.js",
+      "repair/spectra_primary_repo/dashboard/styles.css",
+      "repair/spectra_primary_repo/data/external/larva_drosophila/README-linked.md",
+      "repair/spectra_primary_repo/data/external/larva_drosophila/larva-LICENSE.txt",
+      "repair/spectra_primary_repo/data/external/provenance_manifest.json",
+      "repair/spectra_primary_repo/data/fixtures/README.md",
+      "repair/spectra_primary_repo/pyproject.toml",
+      "repair/spectra_primary_repo/requirements.lock.txt",
+      "repair/spectra_primary_repo/research/LEDGER.md",
+      "repair/spectra_primary_repo/research/LIMITATIONS.md",
+      "repair/spectra_primary_repo/research/MODEL_CARDS.md",
+      "repair/spectra_primary_repo/research/PAPER.md",
+      "repair/spectra_primary_repo/research/PROTOCOL.md",
+      "repair/spectra_primary_repo/research/PROVENANCE.md",
+      "repair/spectra_primary_repo/research/RESULTS.md",
+      "repair/spectra_primary_repo/scripts/acquire_external_data.py",
+      "repair/spectra_primary_repo/scripts/generate_figures.py",
+      "repair/spectra_primary_repo/scripts/run_pilot.py",
+      "repair/spectra_primary_repo/scripts/run_primary.py",
+      "repair/spectra_primary_repo/scripts/run_resume.py",
+      "repair/spectra_primary_repo/scripts/run_smoke.py",
+      "repair/spectra_primary_repo/scripts/serve_dashboard.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/adapters/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/adapters/cross_graft.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/connectome_bio.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/nontoy_modalities.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/signal_separation.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/cli.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/core/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/core/runtime.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/experiments/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/experiments/runner.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/experiments/stats.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/mixers/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/mixers/signal_mixer.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/perception/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/perception/benchmark_4d.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/protocol/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/protocol/packet.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/spectral/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/spectral/magnetic_laplacian.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/supervision/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/supervision/event_batch.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/topology/__init__.py",
+      "repair/spectra_primary_repo/src/sonapse_spectra/topology/adaptive_causal.py",
+      "repair/spectra_primary_repo/tests/test_perception_topology_and_checkpoints.py",
+      "repair/spectra_primary_repo/tests/test_protocol_and_adapters.py",
+      "repair/spectra_primary_repo/tests/test_spectral_and_mixers.py",
+      "repair/symbiosis_pilot_repo/.gitignore",
+      "repair/symbiosis_pilot_repo/CODE_OF_CONDUCT.md",
+      "repair/symbiosis_pilot_repo/LICENSE",
+      "repair/symbiosis_pilot_repo/README.md",
+      "repair/symbiosis_pilot_repo/SECURITY.md",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s11.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s11.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s29.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s29.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s11.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s11.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s29.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s29.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s11.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s11.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s29.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s29.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s11.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s11.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s29.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s29.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s101.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s101.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s202.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s202.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s303.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s303.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s404.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s404.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s505.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s505.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s101.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s101.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s202.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s202.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s303.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s303.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s404.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s404.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s505.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s505.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c5_s7.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c5_s7.pt.json",
+      "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c7_s7.pt",
+      "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c7_s7.pt.json",
+      "repair/symbiosis_pilot_repo/configs/experiment_budgets.json",
+      "repair/symbiosis_pilot_repo/dashboard/data_bundle.js",
+      "repair/symbiosis_pilot_repo/dashboard/index.html",
+      "repair/symbiosis_pilot_repo/data/cached/uniprot_reviewed_cc_by_4.json",
+      "repair/symbiosis_pilot_repo/pyproject.toml",
+      "repair/symbiosis_pilot_repo/requirements-lock.txt",
+      "repair/symbiosis_pilot_repo/research/LEDGER.md",
+      "repair/symbiosis_pilot_repo/research/LIMITATIONS.md",
+      "repair/symbiosis_pilot_repo/research/PAPER.md",
+      "repair/symbiosis_pilot_repo/research/PROTOCOL.md",
+      "repair/symbiosis_pilot_repo/research/PROVENANCE.md",
+      "repair/symbiosis_pilot_repo/research/RESULTS.md",
+      "repair/symbiosis_pilot_repo/scripts/generate_report_and_plots.py",
+      "repair/symbiosis_pilot_repo/scripts/review_events.py",
+      "repair/symbiosis_pilot_repo/scripts/run_pilot.py",
+      "repair/symbiosis_pilot_repo/scripts/run_primary.py",
+      "repair/symbiosis_pilot_repo/scripts/run_resume.py",
+      "repair/symbiosis_pilot_repo/scripts/run_smoke.py",
+      "repair/symbiosis_pilot_repo/scripts/serve_dashboard.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/adapters/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/adapters/bridges.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/antipode/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/antipode/records.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/core/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/core/checkpoint.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/core/types.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/experiments/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/experiments/runner.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/experiments/statistics.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/hallucination/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/hallucination/benchmark.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/lifecycle/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/lifecycle/session.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/minibrains/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/minibrains/society.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/modules/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/modules/architectures.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/protocols/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/protocols/spectra.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/supervision/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/supervision/review.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/tasks/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/tasks/datasets.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/transfer/__init__.py",
+      "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/transfer/engine.py",
+      "repair/symbiosis_pilot_repo/tests/test_lifecycle_and_security.py",
+      "repair/symbiosis_pilot_repo/tests/test_protocols_and_adapters.py",
+      "repair/symbiosis_pilot_repo/tests/test_transfer_grafting_and_hallucination.py"
+    ],
+    "remote_only": []
+  },
+  "files": [
+    {
+      "path": "BEST_SUPPORTED_MECHANISMS.md",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3bb185f29ba3319b6b8263e4da9da69fdb220e22599dcc576ddcec259c55bd9a",
+      "method": "git_blob_sha1",
+      "local_blob": "598ff285a210d2821a22824c7728a000d12e6ef6",
+      "remote": "598ff285a210d2821a22824c7728a000d12e6ef6",
+      "match": true
+    },
+    {
+      "path": "CAMPAIGN_III_SCIENTIFIC_RESULTS.md",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0d308cb83bd2d623f0a6a55d467c740658441ef2e3bea57360ec784f90c7a6f7",
+      "method": "git_blob_sha1",
+      "local_blob": "fe8acaafc62cab06277737ade95f91548c5404b1",
+      "remote": "fe8acaafc62cab06277737ade95f91548c5404b1",
+      "match": true
+    },
+    {
+      "path": "FULL_PORTFOLIO_SCIENTIFIC_COVERAGE.md",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1d3e7ed4d728bfb56d4b6c024b096ac4f4d7a25b8e726200a872cf42a4d7f71a",
+      "method": "git_blob_sha1",
+      "local_blob": "f0a48afd2efef9713d50dd90f975ccd8bf9f7d23",
+      "remote": "f0a48afd2efef9713d50dd90f975ccd8bf9f7d23",
+      "match": true
+    },
+    {
+      "path": "NATIVE_COMPUTE_ACCOUNTING.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "5b1923d2c13ccfc32cb26c8951010e5641895f983a5e6acfe3b3eb175481ba4d",
+      "method": "git_blob_sha1",
+      "local_blob": "6d378f3e5dcc2b27366e3b3695db493375d48b08",
+      "remote": "6d378f3e5dcc2b27366e3b3695db493375d48b08",
+      "match": true
+    },
+    {
+      "path": "NEXT_GENERATION_RESEARCH_HYPOTHESES.md",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "cecbdc637c076dae25818afbae382fb948a781bef445b46d19cbb52d641f6313",
+      "method": "git_blob_sha1",
+      "local_blob": "38be87ef7f43c0ab17d64cf2f9d183d7a43451b8",
+      "remote": "38be87ef7f43c0ab17d64cf2f9d183d7a43451b8",
+      "match": true
+    },
+    {
+      "path": "effects.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1366d19d860a98852d7b2e18435952547568c580af78707d3e3478e31f70cb2c",
+      "method": "git_blob_sha1",
+      "local_blob": "e75fdafc04c214dcbc12813576841a2620095169",
+      "remote": "e75fdafc04c214dcbc12813576841a2620095169",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89001.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "80d4203190b7da9c12ca540cba209fe7a851ef55f646e4c2a30e97db6fa4a1ca",
+      "method": "git_blob_sha1",
+      "local_blob": "663fe358da5d01e0f6c1ec5d5b9814e7f1fa1f29",
+      "remote": "663fe358da5d01e0f6c1ec5d5b9814e7f1fa1f29",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89002_rerun.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "779e4009286a60551c83a6a1c66ec87d2a27faa571a847bf963eec07da094c9f",
+      "method": "git_blob_sha1",
+      "local_blob": "215adf3b3585ddec498f3c755d553d8863d90cd5",
+      "remote": "215adf3b3585ddec498f3c755d553d8863d90cd5",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89003.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "58ae81d687f2ed078b6f2df6a4015d36bff2dd20a1d8528fc577824e8055c68e",
+      "method": "git_blob_sha1",
+      "local_blob": "4a504a6332e48f611514ef529080864955814879",
+      "remote": "4a504a6332e48f611514ef529080864955814879",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89004.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "aa3814dbf81aeb1ba9f5197f77e94712364aa5f39ce2d24c4b9346b89f178724",
+      "method": "git_blob_sha1",
+      "local_blob": "ae75a78b0cc6f550cda752e2048f0b5abb307b69",
+      "remote": "ae75a78b0cc6f550cda752e2048f0b5abb307b69",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89005.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "24113c00f5bf84eb48e65ec8e23b8b64af4fbbdc15b6c4afd650e51d887f5d6c",
+      "method": "git_blob_sha1",
+      "local_blob": "3b39d4c33bb9ad68200ee1ed2d66af71cef3d17d",
+      "remote": "3b39d4c33bb9ad68200ee1ed2d66af71cef3d17d",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89006.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "575d39d8da28c98c38143564e94cedcbe8635f4296dcb029f151daa3ae79c88c",
+      "method": "git_blob_sha1",
+      "local_blob": "8314a53644330bd16b4059e0c77e3166f8dee2ca",
+      "remote": "8314a53644330bd16b4059e0c77e3166f8dee2ca",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89007.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "10a7cec2a554219c054e88c2a5ffe5c8023b6981bafa252e77c104149f84293b",
+      "method": "git_blob_sha1",
+      "local_blob": "147a5879504b1677b7dde603f8aff8174666e72e",
+      "remote": "147a5879504b1677b7dde603f8aff8174666e72e",
+      "match": true
+    },
+    {
+      "path": "genesis/c3_genesis_89008.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "6f160458c808d0b437eae4d731384ac8a7dc3e4e8d28d66da9cfa9b174a9fd92",
+      "method": "git_blob_sha1",
+      "local_blob": "197e0de29a2240b5cd6faa2397a11d89c50a7747",
+      "remote": "197e0de29a2240b5cd6faa2397a11d89c50a7747",
+      "match": true
+    },
+    {
+      "path": "genesis/standby_artefact_89002.json.bak",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "hf-verification-campaign_ii.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "605833f039de24ea5af4beafa82b6f9fc1d6b65fc612ed22d2db6f6ba3ba207d",
+      "method": "git_blob_sha1",
+      "local_blob": "1da64c4758fa87fcc9d8d0ed1ffc438cc178c3b1",
+      "remote": "1da64c4758fa87fcc9d8d0ed1ffc438cc178c3b1",
+      "match": true
+    },
+    {
+      "path": "native-step-accounting-pre-campaign-iii.csv",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "92539df35e3ccf9b642c553c1ac597597284814ef4a85502ab96b59aabbc55bb",
+      "method": "git_blob_sha1",
+      "local_blob": "cbd7bb6ff76ea61cdeb81b850642ad611ea99147",
+      "remote": "cbd7bb6ff76ea61cdeb81b850642ad611ea99147",
+      "match": true
+    },
+    {
+      "path": "native-step-accounting-pre-campaign-iii.summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "67950e64b3d430cf0d04e4217a2e2455afecb738187be88a0ca7186ff9a9d92a",
+      "method": "git_blob_sha1",
+      "local_blob": "a4a2a7b765c4f681a5ab0d67457d5b9b3fc6f69a",
+      "remote": "a4a2a7b765c4f681a5ab0d67457d5b9b3fc6f69a",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86001.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e4eb498fda8841b4b6c3b7b1cf1a5939a490a080ea068b3772aa3ad5f304af21",
+      "method": "git_blob_sha1",
+      "local_blob": "8822a6ffd621525a097c6e9519fe08fde18bdbe1",
+      "remote": "8822a6ffd621525a097c6e9519fe08fde18bdbe1",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86002.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0fd4f91bd0022299760b5a8f133fc96008672d7f3afd9aec16fb6d97f50852af",
+      "method": "git_blob_sha1",
+      "local_blob": "96f816d864df7508ea012cf8991d91e30524069e",
+      "remote": "96f816d864df7508ea012cf8991d91e30524069e",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86003.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f5ba3d30ef62ed7f4ae75e49728be090c423669aa110e8e2202e38ce4b8e47f3",
+      "method": "git_blob_sha1",
+      "local_blob": "c2f563e215f09864c2d47855d5abdebf2fbf1786",
+      "remote": "c2f563e215f09864c2d47855d5abdebf2fbf1786",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86004.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0a1be21022e6a3d813f1bf3095dc83e5f3f7e5d6d5390ac9290f7d464202f145",
+      "method": "git_blob_sha1",
+      "local_blob": "f6daa7400abf2902e0babdcbec7d65d9f7548e36",
+      "remote": "f6daa7400abf2902e0babdcbec7d65d9f7548e36",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86005.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "5e1a07f71095ee08c5c7ee60527cac4a48ea0f7173b22e0f87104a398aa9a92c",
+      "method": "git_blob_sha1",
+      "local_blob": "1d4e1b0905960dfd9b6bd5946768d1b19e8377ba",
+      "remote": "1d4e1b0905960dfd9b6bd5946768d1b19e8377ba",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86006.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c0e690e8ca140c4f5a70a045f3678bf742aacebcdaa7da0a99c93bfb988dafef",
+      "method": "git_blob_sha1",
+      "local_blob": "743ba57f7f806e7e26dc05eb215812c2095f851d",
+      "remote": "743ba57f7f806e7e26dc05eb215812c2095f851d",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86007.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b358de9216a6ea557b697c6790c64c1ecd28b42becc689fef53c677c6f27b3e9",
+      "method": "git_blob_sha1",
+      "local_blob": "2a2037ad2e8419cd565990f4ecd117919d7a17c9",
+      "remote": "2a2037ad2e8419cd565990f4ecd117919d7a17c9",
+      "match": true
+    },
+    {
+      "path": "oneiris/c3_oneiris_86008.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f2920bdde6a511a0ed2ec58313bff0d7f60521f1f5ba20c5dc1ddbc765f2e7cc",
+      "method": "git_blob_sha1",
+      "local_blob": "d58377d7da6a8607ef64eb23ad3c6dcc4bfa4595",
+      "remote": "d58377d7da6a8607ef64eb23ad3c6dcc4bfa4595",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "16129953a1b7b74a7b2c4305f2517d3ea5da6aa1c5c121a015f9d098dc9b83c0",
+      "method": "lfs_sha256",
+      "remote": "16129953a1b7b74a7b2c4305f2517d3ea5da6aa1c5c121a015f9d098dc9b83c0",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9fd1b0b4da7baacdfb80f5e0996f81424a17bce88407b315745971db9b6c9761",
+      "method": "lfs_sha256",
+      "remote": "9fd1b0b4da7baacdfb80f5e0996f81424a17bce88407b315745971db9b6c9761",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "6c4e291227746833cbd3f395e1c202e0af073cbe9447aad497f297eeed26ac61",
+      "method": "lfs_sha256",
+      "remote": "6c4e291227746833cbd3f395e1c202e0af073cbe9447aad497f297eeed26ac61",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "16129953a1b7b74a7b2c4305f2517d3ea5da6aa1c5c121a015f9d098dc9b83c0",
+      "method": "lfs_sha256",
+      "remote": "16129953a1b7b74a7b2c4305f2517d3ea5da6aa1c5c121a015f9d098dc9b83c0",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "60074686b92e884ee80313034d4a3145466f219a18bec756680ad07b021e1220",
+      "method": "lfs_sha256",
+      "remote": "60074686b92e884ee80313034d4a3145466f219a18bec756680ad07b021e1220",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a3450f89ac6f770609da0c0304c22254858bea7f52ff0f3f2d8408d426dd34d9",
+      "method": "lfs_sha256",
+      "remote": "a3450f89ac6f770609da0c0304c22254858bea7f52ff0f3f2d8408d426dd34d9",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b9441d7fe073cd7530bec97551a3ae2b1fbede14bfed58d4c6f23fcdc695a97f",
+      "method": "lfs_sha256",
+      "remote": "b9441d7fe073cd7530bec97551a3ae2b1fbede14bfed58d4c6f23fcdc695a97f",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86001_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "60074686b92e884ee80313034d4a3145466f219a18bec756680ad07b021e1220",
+      "method": "lfs_sha256",
+      "remote": "60074686b92e884ee80313034d4a3145466f219a18bec756680ad07b021e1220",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "841f1c18e37a2e89639f13eec76281d1ce5c08929dff3ca7b50176e766cae561",
+      "method": "lfs_sha256",
+      "remote": "841f1c18e37a2e89639f13eec76281d1ce5c08929dff3ca7b50176e766cae561",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e46bc608bf9bebc1099cb943a1a2a1468ae34228f7933b872118589b4cd81824",
+      "method": "lfs_sha256",
+      "remote": "e46bc608bf9bebc1099cb943a1a2a1468ae34228f7933b872118589b4cd81824",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bb0642fd3990b1117657a7b770e481d9b7a6c0127392a37a396839e9ec0d5014",
+      "method": "lfs_sha256",
+      "remote": "bb0642fd3990b1117657a7b770e481d9b7a6c0127392a37a396839e9ec0d5014",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "841f1c18e37a2e89639f13eec76281d1ce5c08929dff3ca7b50176e766cae561",
+      "method": "lfs_sha256",
+      "remote": "841f1c18e37a2e89639f13eec76281d1ce5c08929dff3ca7b50176e766cae561",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "696a4d88901b856e66ecc8fd04f60c2be80e9b17623cac928897bfed96d6ca79",
+      "method": "lfs_sha256",
+      "remote": "696a4d88901b856e66ecc8fd04f60c2be80e9b17623cac928897bfed96d6ca79",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "86081b754e4ea236a99758c0c09fc7180516ba29704685b801ab885c1506313a",
+      "method": "lfs_sha256",
+      "remote": "86081b754e4ea236a99758c0c09fc7180516ba29704685b801ab885c1506313a",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c9ebb5f840c8e435deddd095ea3de9516c50695ba8a417fab183e8b6056d7abd",
+      "method": "lfs_sha256",
+      "remote": "c9ebb5f840c8e435deddd095ea3de9516c50695ba8a417fab183e8b6056d7abd",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86002_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "696a4d88901b856e66ecc8fd04f60c2be80e9b17623cac928897bfed96d6ca79",
+      "method": "lfs_sha256",
+      "remote": "696a4d88901b856e66ecc8fd04f60c2be80e9b17623cac928897bfed96d6ca79",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7237b35d59a57d6de2c6b49988da1ab9361da0ee60ba002f7991e7077b6305b7",
+      "method": "lfs_sha256",
+      "remote": "7237b35d59a57d6de2c6b49988da1ab9361da0ee60ba002f7991e7077b6305b7",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9a549c6aabfaa4bb1303aec4ed2e99ba885ddfa3f69d80fa5cc4628298e39c31",
+      "method": "lfs_sha256",
+      "remote": "9a549c6aabfaa4bb1303aec4ed2e99ba885ddfa3f69d80fa5cc4628298e39c31",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bb91902483490142f80ff2d3c627a0386153a0b5bc7b95ccb84290528fbed812",
+      "method": "lfs_sha256",
+      "remote": "bb91902483490142f80ff2d3c627a0386153a0b5bc7b95ccb84290528fbed812",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7237b35d59a57d6de2c6b49988da1ab9361da0ee60ba002f7991e7077b6305b7",
+      "method": "lfs_sha256",
+      "remote": "7237b35d59a57d6de2c6b49988da1ab9361da0ee60ba002f7991e7077b6305b7",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e089620e35b4ecdda28322908992f7e17409085264bc02fd4f8c6252d468e6f1",
+      "method": "lfs_sha256",
+      "remote": "e089620e35b4ecdda28322908992f7e17409085264bc02fd4f8c6252d468e6f1",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "53f01284178ad7dfc7cb601466fd51cfd90480811e64f9bdf6601f2aafc28806",
+      "method": "lfs_sha256",
+      "remote": "53f01284178ad7dfc7cb601466fd51cfd90480811e64f9bdf6601f2aafc28806",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a89587c1846ce5656d162570c6c1e7c7f6c3ade69b662ff5498833f635c6a582",
+      "method": "lfs_sha256",
+      "remote": "a89587c1846ce5656d162570c6c1e7c7f6c3ade69b662ff5498833f635c6a582",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86003_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e089620e35b4ecdda28322908992f7e17409085264bc02fd4f8c6252d468e6f1",
+      "method": "lfs_sha256",
+      "remote": "e089620e35b4ecdda28322908992f7e17409085264bc02fd4f8c6252d468e6f1",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "484e011303eadd848b8f85d3f903dbd1a42a317ec629abc06b09192bbda2aa1a",
+      "method": "lfs_sha256",
+      "remote": "484e011303eadd848b8f85d3f903dbd1a42a317ec629abc06b09192bbda2aa1a",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "81d11f7fd72eb26c7200f512408037195e6f8559c4f27f31b9631db526f24a17",
+      "method": "lfs_sha256",
+      "remote": "81d11f7fd72eb26c7200f512408037195e6f8559c4f27f31b9631db526f24a17",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a722fac64235f365434898ecdfd4b53f248c11b9a67ad2f790220a724a66c140",
+      "method": "lfs_sha256",
+      "remote": "a722fac64235f365434898ecdfd4b53f248c11b9a67ad2f790220a724a66c140",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "484e011303eadd848b8f85d3f903dbd1a42a317ec629abc06b09192bbda2aa1a",
+      "method": "lfs_sha256",
+      "remote": "484e011303eadd848b8f85d3f903dbd1a42a317ec629abc06b09192bbda2aa1a",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ec9b0cf72e9ada8b029f1677ee2eb744f628cd67205ec6d16c0d7f44475f5d1d",
+      "method": "lfs_sha256",
+      "remote": "ec9b0cf72e9ada8b029f1677ee2eb744f628cd67205ec6d16c0d7f44475f5d1d",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9edee48f8d7888eeebcd91a56e92bf3fadb7a3e76ac7e60db1a78c082396fc8a",
+      "method": "lfs_sha256",
+      "remote": "9edee48f8d7888eeebcd91a56e92bf3fadb7a3e76ac7e60db1a78c082396fc8a",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "fd27da7094909ce421eda41db62a7b8d0fc2ebcbbb04f3a669c30ee0cdc736fe",
+      "method": "lfs_sha256",
+      "remote": "fd27da7094909ce421eda41db62a7b8d0fc2ebcbbb04f3a669c30ee0cdc736fe",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86004_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ec9b0cf72e9ada8b029f1677ee2eb744f628cd67205ec6d16c0d7f44475f5d1d",
+      "method": "lfs_sha256",
+      "remote": "ec9b0cf72e9ada8b029f1677ee2eb744f628cd67205ec6d16c0d7f44475f5d1d",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2d90ce080f806ed6fa67f62c132fdc89bc08de16f0f6b429b02eac259a56baf4",
+      "method": "lfs_sha256",
+      "remote": "2d90ce080f806ed6fa67f62c132fdc89bc08de16f0f6b429b02eac259a56baf4",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a5f81daceeb3b78fb53b5cd5c319a499ebb30ee24d33f3d4151751ae86fa0262",
+      "method": "lfs_sha256",
+      "remote": "a5f81daceeb3b78fb53b5cd5c319a499ebb30ee24d33f3d4151751ae86fa0262",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4706774ce1829b575e3a843c963af487ee6aebe534ca9e5045d501d7dc99eb0e",
+      "method": "lfs_sha256",
+      "remote": "4706774ce1829b575e3a843c963af487ee6aebe534ca9e5045d501d7dc99eb0e",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2d90ce080f806ed6fa67f62c132fdc89bc08de16f0f6b429b02eac259a56baf4",
+      "method": "lfs_sha256",
+      "remote": "2d90ce080f806ed6fa67f62c132fdc89bc08de16f0f6b429b02eac259a56baf4",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "54c89f0acfa5cfc917e80797fe36b9463a558d68237854817c6422ea4163cb60",
+      "method": "lfs_sha256",
+      "remote": "54c89f0acfa5cfc917e80797fe36b9463a558d68237854817c6422ea4163cb60",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8f6c3aa8081ddba3e511bd83690a093c13b7763c630a1fcaba7e162a276e3f08",
+      "method": "lfs_sha256",
+      "remote": "8f6c3aa8081ddba3e511bd83690a093c13b7763c630a1fcaba7e162a276e3f08",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "37dfbf7f0d61df0d6a6ff9f91ebdc1e0f60d9024d61659b37da19d31c9b8b24d",
+      "method": "lfs_sha256",
+      "remote": "37dfbf7f0d61df0d6a6ff9f91ebdc1e0f60d9024d61659b37da19d31c9b8b24d",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86005_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "54c89f0acfa5cfc917e80797fe36b9463a558d68237854817c6422ea4163cb60",
+      "method": "lfs_sha256",
+      "remote": "54c89f0acfa5cfc917e80797fe36b9463a558d68237854817c6422ea4163cb60",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0cb6cd3dc4c369890466a8ff4dc456ae4b5b9903aebac85627b6b85a901a48cc",
+      "method": "lfs_sha256",
+      "remote": "0cb6cd3dc4c369890466a8ff4dc456ae4b5b9903aebac85627b6b85a901a48cc",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8d25fea3938431a9355e25b9f346fe9873caabbb99b359ff8731dd9386ef0f05",
+      "method": "lfs_sha256",
+      "remote": "8d25fea3938431a9355e25b9f346fe9873caabbb99b359ff8731dd9386ef0f05",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bbb986762a692a3bd77b0e895927e4374fe6337325192e1a424756ee75884329",
+      "method": "lfs_sha256",
+      "remote": "bbb986762a692a3bd77b0e895927e4374fe6337325192e1a424756ee75884329",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0cb6cd3dc4c369890466a8ff4dc456ae4b5b9903aebac85627b6b85a901a48cc",
+      "method": "lfs_sha256",
+      "remote": "0cb6cd3dc4c369890466a8ff4dc456ae4b5b9903aebac85627b6b85a901a48cc",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f369f458398433067c82dcd55894efbbe3f2665b18b47f692ba2f9ca35dcd3cb",
+      "method": "lfs_sha256",
+      "remote": "f369f458398433067c82dcd55894efbbe3f2665b18b47f692ba2f9ca35dcd3cb",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a48f19f7fceb975885a64b4c2b5b84c658d17725fad05c0879b4d68d780cd524",
+      "method": "lfs_sha256",
+      "remote": "a48f19f7fceb975885a64b4c2b5b84c658d17725fad05c0879b4d68d780cd524",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bedf346f8f372febd8e45831a96c8ce9fe51d79c74f89fece0000e74c184ad14",
+      "method": "lfs_sha256",
+      "remote": "bedf346f8f372febd8e45831a96c8ce9fe51d79c74f89fece0000e74c184ad14",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86006_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f369f458398433067c82dcd55894efbbe3f2665b18b47f692ba2f9ca35dcd3cb",
+      "method": "lfs_sha256",
+      "remote": "f369f458398433067c82dcd55894efbbe3f2665b18b47f692ba2f9ca35dcd3cb",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d2a92fc79d9c461ebca80cf4a89be74d89566e4d7fda6e677071e53fb661da8b",
+      "method": "lfs_sha256",
+      "remote": "d2a92fc79d9c461ebca80cf4a89be74d89566e4d7fda6e677071e53fb661da8b",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "cd5cf16b187338d75c29050ec7072c15336404508b66c63f20f6f4f502eaa2c2",
+      "method": "lfs_sha256",
+      "remote": "cd5cf16b187338d75c29050ec7072c15336404508b66c63f20f6f4f502eaa2c2",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8e311f9f2a5cfce5c2fd1aec63c34d6986307a64662808b0daf224fee378d984",
+      "method": "lfs_sha256",
+      "remote": "8e311f9f2a5cfce5c2fd1aec63c34d6986307a64662808b0daf224fee378d984",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d2a92fc79d9c461ebca80cf4a89be74d89566e4d7fda6e677071e53fb661da8b",
+      "method": "lfs_sha256",
+      "remote": "d2a92fc79d9c461ebca80cf4a89be74d89566e4d7fda6e677071e53fb661da8b",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1d90bc546d20d8df986100bb24adfded4a292f41bc61541496fa0a148351f3b7",
+      "method": "lfs_sha256",
+      "remote": "1d90bc546d20d8df986100bb24adfded4a292f41bc61541496fa0a148351f3b7",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b6156775cbebc539234a7a29096756d234d8ccefea4cbf66977287054cfa1625",
+      "method": "lfs_sha256",
+      "remote": "b6156775cbebc539234a7a29096756d234d8ccefea4cbf66977287054cfa1625",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0dd147450b461ef6a45f114ceb9fd99047b8e9da578f7a31ad9b9695cb19f90f",
+      "method": "lfs_sha256",
+      "remote": "0dd147450b461ef6a45f114ceb9fd99047b8e9da578f7a31ad9b9695cb19f90f",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86007_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1d90bc546d20d8df986100bb24adfded4a292f41bc61541496fa0a148351f3b7",
+      "method": "lfs_sha256",
+      "remote": "1d90bc546d20d8df986100bb24adfded4a292f41bc61541496fa0a148351f3b7",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/R.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8856a3cb25f4651241312d0eda646af49436288c54efb23f81ba626cbd4da14f",
+      "method": "lfs_sha256",
+      "remote": "8856a3cb25f4651241312d0eda646af49436288c54efb23f81ba626cbd4da14f",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/R_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c2779192d669ca04c48e65d69489ae130c6819cd8b27b8e27341aec9288d59b6",
+      "method": "lfs_sha256",
+      "remote": "c2779192d669ca04c48e65d69489ae130c6819cd8b27b8e27341aec9288d59b6",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/R_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3dc4885158148b142655d74d9e7f686c57bc15d22674202f3f8848c0d991045d",
+      "method": "lfs_sha256",
+      "remote": "3dc4885158148b142655d74d9e7f686c57bc15d22674202f3f8848c0d991045d",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/R_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8856a3cb25f4651241312d0eda646af49436288c54efb23f81ba626cbd4da14f",
+      "method": "lfs_sha256",
+      "remote": "8856a3cb25f4651241312d0eda646af49436288c54efb23f81ba626cbd4da14f",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/U.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "45e78887f57051564819779f720dcd6c9eb781a9a14a24dbf5aba2991ef59bc3",
+      "method": "lfs_sha256",
+      "remote": "45e78887f57051564819779f720dcd6c9eb781a9a14a24dbf5aba2991ef59bc3",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/U_180.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a98daffaa23f19f04741dce56f9b84f51d759c155bc73b93d7f85a2090ca5a6e",
+      "method": "lfs_sha256",
+      "remote": "a98daffaa23f19f04741dce56f9b84f51d759c155bc73b93d7f85a2090ca5a6e",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/U_300.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "14972efa0835afb9752f4e0e0fdab9ed21fee098062c3cd5f1b2aabaaa984a0a",
+      "method": "lfs_sha256",
+      "remote": "14972efa0835afb9752f4e0e0fdab9ed21fee098062c3cd5f1b2aabaaa984a0a",
+      "match": true
+    },
+    {
+      "path": "oneiris/oneiris_86008_work/U_600.scx",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "45e78887f57051564819779f720dcd6c9eb781a9a14a24dbf5aba2991ef59bc3",
+      "method": "lfs_sha256",
+      "remote": "45e78887f57051564819779f720dcd6c9eb781a9a14a24dbf5aba2991ef59bc3",
+      "match": true
+    },
+    {
+      "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.csv",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b97b6f02c2cae73d1f476074ba6628d4c01b3f09701e2493521acb6a10a63fa6",
+      "method": "git_blob_sha1",
+      "local_blob": "bc166324e1f55c6d4e3482748b34a4ac27d76d2b",
+      "remote": "bc166324e1f55c6d4e3482748b34a4ac27d76d2b",
+      "match": true
+    },
+    {
+      "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "23737904426f36da1dff117a7b1b56a984f7cf8d72c50e3e78fb17934f234441",
+      "method": "git_blob_sha1",
+      "local_blob": "642292ffb1bf2644c537ac60ebe294ccff798f2c",
+      "remote": "642292ffb1bf2644c537ac60ebe294ccff798f2c",
+      "match": true
+    },
+    {
+      "path": "portfolio/coverage-summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "dbcf8d8dd74276b0c19fe2b1bce310160fea74080aa68d4d85e12475ec3e0c08",
+      "method": "git_blob_sha1",
+      "local_blob": "d6e3c751e7b4a0172ab13093e307daff5bf6cf97",
+      "remote": "d6e3c751e7b4a0172ab13093e307daff5bf6cf97",
+      "match": true
+    },
+    {
+      "path": "poseidon/c3_poseidon_s1.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2bdf238abbeba27755accf221cec023413661fe719fc411cc69d33d738e00834",
+      "method": "git_blob_sha1",
+      "local_blob": "0a6b1f54661d833d3f4d00db4950786cd7e8f0f0",
+      "remote": "0a6b1f54661d833d3f4d00db4950786cd7e8f0f0",
+      "match": true
+    },
+    {
+      "path": "poseidon/c3_poseidon_s2.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "84081586a234f6926dc67d7afff1916eb1c316f8fe43505c64efa5509f41f33e",
+      "method": "git_blob_sha1",
+      "local_blob": "086063f115e7f6d7d422957a396063e9078734d0",
+      "remote": "086063f115e7f6d7d422957a396063e9078734d0",
+      "match": true
+    },
+    {
+      "path": "poseidon/c3_poseidon_s3.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c4b7111bd2f6e4df69a6ec04d9ffa5b7ae71bf6488158382b2468406f8d4e8c1",
+      "method": "git_blob_sha1",
+      "local_blob": "8be911d0b0a492d57fceadb7a5d78b7a71bbeda9",
+      "remote": "8be911d0b0a492d57fceadb7a5d78b7a71bbeda9",
+      "match": true
+    },
+    {
+      "path": "poseidon/c3_poseidon_s4.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9d8346c859b4b536d76b9cfdbb1d126a63e2c764ca2b64e1ee02eb13f91e9287",
+      "method": "git_blob_sha1",
+      "local_blob": "6ff1c9b0ffa8a4b5dab65e0e79e86ee57ef5832d",
+      "remote": "6ff1c9b0ffa8a4b5dab65e0e79e86ee57ef5832d",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90001.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "74af1a21dfe7bff57fca72e5f63f1d03a99f43df802cd15a10bf3ef88e27e95a",
+      "method": "git_blob_sha1",
+      "local_blob": "da57787f5c4df5fa5836dba6b7460574100617df",
+      "remote": "da57787f5c4df5fa5836dba6b7460574100617df",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90002.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f73ccf6f161b4ce0573f6c8a28ad1f7a0601386c74f061479c6c29eaf8746553",
+      "method": "git_blob_sha1",
+      "local_blob": "e693634696260ce6081142bd221e7250986eb456",
+      "remote": "e693634696260ce6081142bd221e7250986eb456",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90003.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "53f32013d7a068f0eee843d1d80733bb5241d02c103ed1d1516eb8fdbe8b74bd",
+      "method": "git_blob_sha1",
+      "local_blob": "861520af0da790f5ffecf1a4f4dcb7dad3f46fd8",
+      "remote": "861520af0da790f5ffecf1a4f4dcb7dad3f46fd8",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90004.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8511d2f5eb5bd77db66002381729bdfc5a30a47a4548f13f2e6fb571783adf61",
+      "method": "git_blob_sha1",
+      "local_blob": "f2c04124c507bbc1fe8824dbe290cd3a95b79214",
+      "remote": "f2c04124c507bbc1fe8824dbe290cd3a95b79214",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90005.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bbaaf23d496b823aeaed53c858b9bd62f96810b4838ede9338790f831fe8755b",
+      "method": "git_blob_sha1",
+      "local_blob": "1c936d6ab4b8307410ce0b2263b23a2568f88ee6",
+      "remote": "1c936d6ab4b8307410ce0b2263b23a2568f88ee6",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90006.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "14ceae5634c7cc266cd9178cf96f3e5cd250cd89dc9f510624b7a5c90d7b64c2",
+      "method": "git_blob_sha1",
+      "local_blob": "4fb6ee707c1db4ed5e3be2ff3441de40883c0ba7",
+      "remote": "4fb6ee707c1db4ed5e3be2ff3441de40883c0ba7",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90007.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2ed07ad166702a698202274c34a98d304b299aae5507aa62b8ceec2df9075259",
+      "method": "git_blob_sha1",
+      "local_blob": "4456ec018600fb92d5217116659d9497db932d27",
+      "remote": "4456ec018600fb92d5217116659d9497db932d27",
+      "match": true
+    },
+    {
+      "path": "protection/c3_protect_90008.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "72bb05211a273987ecda16cd77e6a4656573dd89079396cab002eeec80173e3b",
+      "method": "git_blob_sha1",
+      "local_blob": "824f234b9a7b0a35d53ad9fea6f4c130c13fc000",
+      "remote": "824f234b9a7b0a35d53ad9fea6f4c130c13fc000",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_pilot.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ef73151d9186256198601b91f86dd9bdee78d46e0bb14852402512a07f368087",
+      "method": "git_blob_sha1",
+      "local_blob": "740963ee7907d5209c401f320031c1cc6373d770",
+      "remote": "740963ee7907d5209c401f320031c1cc6373d770",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/checkpoints/lineage_journal.jsonl",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/checkpoints/pilot_c6_seed101_base.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/checkpoints/pilot_c6_seed101_post_ai_review.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/checkpoints/primary_c5_adaptive_seed101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/configs/experiment_manifest.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/dashboard/app.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/dashboard/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/dashboard/measured_data.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/dashboard/styles.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/data/external/larva_drosophila/README-linked.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/data/external/larva_drosophila/larva-LICENSE.txt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/data/external/provenance_manifest.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/data/fixtures/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/pyproject.toml",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/requirements.lock.txt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/LEDGER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/MODEL_CARDS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/PAPER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/PROTOCOL.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/PROVENANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/research/RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/results/pilot_summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "68d131fb1250d611252baa1486af3ee74db80685bd32437a7164eafefaa6b17c",
+      "method": "git_blob_sha1",
+      "local_blob": "cdd0c01fee4ef06e391286a3421c6807badca340",
+      "remote": "cdd0c01fee4ef06e391286a3421c6807badca340",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/results/raw/pilot_runs.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "10604edc1be31e60aded9756b95431d1719a59284cfeedcfc30a29739bf7f80d",
+      "method": "git_blob_sha1",
+      "local_blob": "4f415f1e192de0019ee0cf52a6e602e2084fc69d",
+      "remote": "4f415f1e192de0019ee0cf52a6e602e2084fc69d",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/results/supervision/pilot_batch_01_pending.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d36381a71c120d3928a872c3bf9a271c3d23b07dc611d8b37efeb597912bfa82",
+      "method": "git_blob_sha1",
+      "local_blob": "9ad524683da627aa2adbe1ec25d1727511ec378b",
+      "remote": "9ad524683da627aa2adbe1ec25d1727511ec378b",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/acquire_external_data.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/generate_figures.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/run_pilot.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/run_primary.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/run_resume.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/run_smoke.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/scripts/serve_dashboard.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/adapters/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/adapters/cross_graft.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/connectome_bio.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/nontoy_modalities.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/benchmarks/signal_separation.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/cli.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/core/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/core/runtime.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/experiments/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/experiments/runner.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/experiments/stats.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/mixers/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/mixers/signal_mixer.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/perception/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/perception/benchmark_4d.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/protocol/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/protocol/packet.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/spectral/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/spectral/magnetic_laplacian.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/supervision/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/supervision/event_batch.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/topology/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/src/sonapse_spectra/topology/adaptive_causal.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/tests/test_perception_topology_and_checkpoints.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/tests/test_protocol_and_adapters.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_pilot_repo/tests/test_spectral_and_mixers.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "004a4c7a28914a4b9dfc2fb1dc9ad90d9bdc6adefc1f879f6c8a64bdc759b3ba",
+      "method": "git_blob_sha1",
+      "local_blob": "d34948811d71b9fe9fa01cabd764186df5fd1eb4",
+      "remote": "d34948811d71b9fe9fa01cabd764186df5fd1eb4",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/checkpoints/lineage_journal.jsonl",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/checkpoints/pilot_c6_seed101_base.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/checkpoints/pilot_c6_seed101_post_ai_review.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/checkpoints/primary_c5_adaptive_seed101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/configs/experiment_manifest.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/dashboard/app.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/dashboard/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/dashboard/measured_data.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/dashboard/styles.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/data/external/larva_drosophila/README-linked.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/data/external/larva_drosophila/larva-LICENSE.txt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/data/external/provenance_manifest.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/data/fixtures/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/pyproject.toml",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/requirements.lock.txt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/LEDGER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/MODEL_CARDS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/PAPER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/PROTOCOL.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/PROVENANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/research/RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/results/primary_summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3150322f4439975e05b5f10aa1ae0f0e8d7a01cf8496f51fd0117e93cdc6072b",
+      "method": "git_blob_sha1",
+      "local_blob": "6bd31d9676355256c54e0526aa88db6525556c76",
+      "remote": "6bd31d9676355256c54e0526aa88db6525556c76",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/results/raw/primary_runs.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4b9d7e2f698af5028d5d30b941f3fcfb70bd989cb5b86201a2bdee3d6ef83f87",
+      "method": "git_blob_sha1",
+      "local_blob": "97ba35bf3545ba0d1866e79bb81777839ca498d8",
+      "remote": "97ba35bf3545ba0d1866e79bb81777839ca498d8",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/results/telemetry/live_traces.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0b40e15aeae6f0aff2784ef404c0ebd43e3700f919942f829e9afc19eaa9dbbb",
+      "method": "git_blob_sha1",
+      "local_blob": "31e5f9c3ed2746cd9b2696bff19f576a77a24466",
+      "remote": "31e5f9c3ed2746cd9b2696bff19f576a77a24466",
+      "match": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/acquire_external_data.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/generate_figures.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/run_pilot.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/run_primary.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/run_resume.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/run_smoke.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/scripts/serve_dashboard.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/adapters/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/adapters/cross_graft.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/connectome_bio.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/nontoy_modalities.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/benchmarks/signal_separation.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/cli.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/core/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/core/runtime.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/experiments/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/experiments/runner.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/experiments/stats.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/mixers/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/mixers/signal_mixer.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/perception/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/perception/benchmark_4d.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/protocol/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/protocol/packet.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/spectral/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/spectral/magnetic_laplacian.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/supervision/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/supervision/event_batch.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/topology/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/src/sonapse_spectra/topology/adaptive_causal.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/tests/test_perception_topology_and_checkpoints.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/tests/test_protocol_and_adapters.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/spectra_primary_repo/tests/test_spectral_and_mixers.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e4bcda2eeea0243af0e8f26d407732df71b41566ba018db8c96502dbb5777900",
+      "method": "git_blob_sha1",
+      "local_blob": "2fbbe79ae0e761e1d6f9c88369aaa4e3c234d275",
+      "remote": "2fbbe79ae0e761e1d6f9c88369aaa4e3c234d275",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s11.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s11.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s29.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c5_s29.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s11.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s11.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s29.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_c7_s29.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s11.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s11.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s29.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_post_review_s29.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s11.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s11.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s29.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/pilot/pilot_society_s29.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s101.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s202.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s303.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s404.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c5_s505.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s101.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s202.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s303.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s404.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/primary/primary_c7_s505.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c5_s7.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c5_s7.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c7_s7.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/checkpoints/smoke/smoke_c7_s7.pt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/configs/experiment_budgets.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/dashboard/data_bundle.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/dashboard/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/data/cached/uniprot_reviewed_cc_by_4.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/pyproject.toml",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/requirements-lock.txt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/research/LEDGER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/research/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/research/PAPER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/research/PROTOCOL.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/research/PROVENANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/research/RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/antipode_negative_s11.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b10b26173f606e09bc4ef5787e8f1526d33fb58f102a55cdd7e8cb7cca8eac4a",
+      "method": "git_blob_sha1",
+      "local_blob": "deea1f6fa5d3d8d6f3063dfb13730819f9a36292",
+      "remote": "deea1f6fa5d3d8d6f3063dfb13730819f9a36292",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/antipode_negative_s29.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ad80882d2cb3c9c5a2e8e361b92ccfdc00a4304f902e9287d11d74cd33c0c808",
+      "method": "git_blob_sha1",
+      "local_blob": "1f32e361b3306669c712ff6bf8a2a068662b0e96",
+      "remote": "1f32e361b3306669c712ff6bf8a2a068662b0e96",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/campaign_summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "5bfd4312f648300479a013662c83fe101d3c5dc7aa72b9ac6676c32093ca83c8",
+      "method": "git_blob_sha1",
+      "local_blob": "c000939aa7ed50b90ba77512886e10d9896edab9",
+      "remote": "c000939aa7ed50b90ba77512886e10d9896edab9",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/journal_c4_s11.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "51f625e6e7d46cea0537d8825e1123b70ac48360d003cd9754e2b368bfd01fa6",
+      "method": "git_blob_sha1",
+      "local_blob": "f0739d4ba8d217eac483bd2b1640617300ee6469",
+      "remote": "f0739d4ba8d217eac483bd2b1640617300ee6469",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/journal_c4_s29.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "caa83baee71abbbd429ff169d0a5ca73261541fe0d0968eb819becb296de719e",
+      "method": "git_blob_sha1",
+      "local_blob": "8072eec00df17c92f02c916d46617d42526cd5a6",
+      "remote": "8072eec00df17c92f02c916d46617d42526cd5a6",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/pending_ai_review_batches.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3795edcf0901853303b34ad6447ce252a6363b8703f6bbb86658acf657486986",
+      "method": "git_blob_sha1",
+      "local_blob": "6438fe108b3361f11a99d7ffcda43d2d29caac28",
+      "remote": "6438fe108b3361f11a99d7ffcda43d2d29caac28",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/seed_11.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "24f79a55fba520ac0647bb5d0799e9c5dfae2eb6a9a95ff4418f75620c233527",
+      "method": "git_blob_sha1",
+      "local_blob": "ea6601494d86e15084700f7fb7578cfff893c326",
+      "remote": "ea6601494d86e15084700f7fb7578cfff893c326",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/results/pilot/seed_29.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "44218b7a51c6285c8c7ce4bd9641304494f2ae8263c82bfe5ed881cfa46f1b0e",
+      "method": "git_blob_sha1",
+      "local_blob": "1176d033ae3cef64827b94a030607a7bcc6ae512",
+      "remote": "1176d033ae3cef64827b94a030607a7bcc6ae512",
+      "match": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/generate_report_and_plots.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/review_events.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/run_pilot.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/run_primary.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/run_resume.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/run_smoke.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/scripts/serve_dashboard.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/adapters/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/adapters/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/antipode/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/antipode/records.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/core/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/core/checkpoint.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/core/types.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/experiments/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/experiments/runner.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/experiments/statistics.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/hallucination/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/hallucination/benchmark.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/lifecycle/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/lifecycle/session.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/minibrains/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/minibrains/society.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/modules/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/modules/architectures.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/protocols/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/protocols/spectra.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/supervision/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/supervision/review.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/tasks/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/tasks/datasets.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/transfer/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/transfer/engine.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/tests/test_lifecycle_and_security.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/tests/test_protocols_and_adapters.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "repair/symbiosis_pilot_repo/tests/test_transfer_grafting_and_hallucination.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85001.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "35f5302bfcaf626ac24cec04af03c8b914dc111f126a37002f486df7d2aa375f",
+      "method": "git_blob_sha1",
+      "local_blob": "8b98019b375364e1960fa14203b26372b4dadc39",
+      "remote": "8b98019b375364e1960fa14203b26372b4dadc39",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85002.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "db027efa70741b8a465ce20774ce8080e2b00a286de30cb0cfa71c8517005f48",
+      "method": "git_blob_sha1",
+      "local_blob": "2979192f52072db3fb6a7760a82b79780d33fafe",
+      "remote": "2979192f52072db3fb6a7760a82b79780d33fafe",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85003.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e2587ea4b89fa3d2fa38dc93204010bd59b63884b29d595667fc33d168638148",
+      "method": "git_blob_sha1",
+      "local_blob": "214617d26661c8cc4e27e7d11a080f144b9cc612",
+      "remote": "214617d26661c8cc4e27e7d11a080f144b9cc612",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85004.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0860ae917e6ab9350799a64807520fb53bae349d8d007ed99cd57f360a44d531",
+      "method": "git_blob_sha1",
+      "local_blob": "b5ae287e4d643b7df85f601fa03e56de83909fc8",
+      "remote": "b5ae287e4d643b7df85f601fa03e56de83909fc8",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85005.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "eaf63c70477290474c5d547d840549f95b6f434b9e54b9479fa7948ee7504362",
+      "method": "git_blob_sha1",
+      "local_blob": "306507da4ec28fbc7e88195a52b40d217dcbf5f4",
+      "remote": "306507da4ec28fbc7e88195a52b40d217dcbf5f4",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85006.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "78b99aaffbfcaa91c94a96bff8c43e621fef4242ec9662038467402febd18a53",
+      "method": "git_blob_sha1",
+      "local_blob": "ade1c60b27ea715755b950927c3319a69eb64fbb",
+      "remote": "ade1c60b27ea715755b950927c3319a69eb64fbb",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85007.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "89ec11f3fc098bf7828378b063e6b9ef97374b4b9dbd52fe2a0821da8d4bf3d3",
+      "method": "git_blob_sha1",
+      "local_blob": "dcc3c0ba89fefcccac73e693785bf0fa6c941147",
+      "remote": "dcc3c0ba89fefcccac73e693785bf0fa6c941147",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85008.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a6cd0c154719790d9f7374586cb2842b7fe395a0e09616d7db2f90c986c64a38",
+      "method": "git_blob_sha1",
+      "local_blob": "d0c030962160d54f0fee76ee2747783f1929e8aa",
+      "remote": "d0c030962160d54f0fee76ee2747783f1929e8aa",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85009.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "cf1388fcd376d829739842724ffc0efdb22f8699bada65ede586a904548d3e31",
+      "method": "git_blob_sha1",
+      "local_blob": "b64bae1c0d95798e5fbf197856b94629cae26ea0",
+      "remote": "b64bae1c0d95798e5fbf197856b94629cae26ea0",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85010.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f3412b18458da00607b8d7948cda57e4b4206245f41d997e1bed51956f229158",
+      "method": "git_blob_sha1",
+      "local_blob": "955dd21715932cdbfe0c8bf0cd43a6f698ea2e3b",
+      "remote": "955dd21715932cdbfe0c8bf0cd43a6f698ea2e3b",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85011.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "513df2f97652aaefa1c7141eccd9adf11de4e7ab0a77ab20b6fa1cb0a801ac91",
+      "method": "git_blob_sha1",
+      "local_blob": "4ae69e6792fca16be5d8a08493969fc63c9c996c",
+      "remote": "4ae69e6792fca16be5d8a08493969fc63c9c996c",
+      "match": true
+    },
+    {
+      "path": "specialisation/c3_specialise_85012.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "dff4a48b96970413a5e42bf330dccf20bcdc1bd4b98295298ddee4d8fc168c69",
+      "method": "git_blob_sha1",
+      "local_blob": "15a4b99e05b7e04f64f956497c32ec63ef189651",
+      "remote": "15a4b99e05b7e04f64f956497c32ec63ef189651",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4653c688146a883be7764f0eb57908667009d493dbcd2f6b79be77df68aa27f7",
+      "method": "git_blob_sha1",
+      "local_blob": "6af19ded2eef5ad1519cc6f686d04a099d6cb608",
+      "remote": "6af19ded2eef5ad1519cc6f686d04a099d6cb608",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88001-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f1781a9a316e2687dfbc956219ebc0a10f662eb82bc8f9ef9beabb12fac53add",
+      "method": "lfs_sha256",
+      "remote": "f1781a9a316e2687dfbc956219ebc0a10f662eb82bc8f9ef9beabb12fac53add",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88001-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "665ddab175d5523b8c2222a4d8aef15070bd15ed68d15c58ae8e6223d5d9e6ed",
+      "method": "lfs_sha256",
+      "remote": "665ddab175d5523b8c2222a4d8aef15070bd15ed68d15c58ae8e6223d5d9e6ed",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88001-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "dcbf49390ed1e19c2cb019ab7c843044e68869a8cb8875067fb42b92e5af25a7",
+      "method": "lfs_sha256",
+      "remote": "dcbf49390ed1e19c2cb019ab7c843044e68869a8cb8875067fb42b92e5af25a7",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88002-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ce9c89c236b3ee21e582fbb61d1e251f5d62dcfc868a7ca4b814c042022ab6f9",
+      "method": "lfs_sha256",
+      "remote": "ce9c89c236b3ee21e582fbb61d1e251f5d62dcfc868a7ca4b814c042022ab6f9",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88002-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b88547e035b249c5b4942eeb1808017b58b6b26d4d01b9e070c428ca911f0392",
+      "method": "lfs_sha256",
+      "remote": "b88547e035b249c5b4942eeb1808017b58b6b26d4d01b9e070c428ca911f0392",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88002-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "06f5dd55cbce589e43a37956a3b8b10e06b3cb18dfd86d3fc126403ec6e6e17e",
+      "method": "lfs_sha256",
+      "remote": "06f5dd55cbce589e43a37956a3b8b10e06b3cb18dfd86d3fc126403ec6e6e17e",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88003-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "16d80f4f50948647d33f6eff3847af1beb1db704ff6c3913a1d967a204161025",
+      "method": "lfs_sha256",
+      "remote": "16d80f4f50948647d33f6eff3847af1beb1db704ff6c3913a1d967a204161025",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88003-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8927f15b12f9770d27fb7cf0b9e7205c38a56d6351cb3f9e1e4e12c236a4a646",
+      "method": "lfs_sha256",
+      "remote": "8927f15b12f9770d27fb7cf0b9e7205c38a56d6351cb3f9e1e4e12c236a4a646",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88003-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1cd8422665cef6e194470a0de1a3e38be9e7cd2360ba4503a6e8144290ed7b12",
+      "method": "lfs_sha256",
+      "remote": "1cd8422665cef6e194470a0de1a3e38be9e7cd2360ba4503a6e8144290ed7b12",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88004-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "6ddb78ba3db0924005dbcabd20e9bff286cc26234e96b940c142c6339d76b6dd",
+      "method": "lfs_sha256",
+      "remote": "6ddb78ba3db0924005dbcabd20e9bff286cc26234e96b940c142c6339d76b6dd",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88004-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "fbba0c75ef82d3192575ca2ced52bd83e5931c76455a336b81a3af7eef4486f6",
+      "method": "lfs_sha256",
+      "remote": "fbba0c75ef82d3192575ca2ced52bd83e5931c76455a336b81a3af7eef4486f6",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/checkpoints/seed-88004-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0e18a7bbab2d1012746473a15e6922554b7bb9974a57ab2f4b3feb58ee08b863",
+      "method": "lfs_sha256",
+      "remote": "0e18a7bbab2d1012746473a15e6922554b7bb9974a57ab2f4b3feb58ee08b863",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/progress.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "dc59930ea0a16a8382acf2a4fc4896b79480b6c0aa8e665f1860bfd2de42d60a",
+      "method": "git_blob_sha1",
+      "local_blob": "2528de4704f9093872a4f94a1ebdda6b803e441e",
+      "remote": "2528de4704f9093872a4f94a1ebdda6b803e441e",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "90e3b888bd81f50abe87e1657a41fc1ef007a4970dd473305c1c553119d4b2dd",
+      "method": "git_blob_sha1",
+      "local_blob": "034580d128e2fec3aa78e103d82d0862faa51b6b",
+      "remote": "034580d128e2fec3aa78e103d82d0862faa51b6b",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/split.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "00ca160128f89f1eb77f9cf11d0d788634d231a7f17cfdf048f3b1713dd921a6",
+      "method": "git_blob_sha1",
+      "local_blob": "635c7c9eaba028a22d8089fa1ae02021c24ec402",
+      "remote": "635c7c9eaba028a22d8089fa1ae02021c24ec402",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/status.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d60cf80b11c5675fae44e99d01c5d6fa4c3ab4eb6db1a7034a4e629dc3d95b77",
+      "method": "git_blob_sha1",
+      "local_blob": "0224300873d0f6aaf2afab69d413308e3b8cb699",
+      "remote": "0224300873d0f6aaf2afab69d413308e3b8cb699",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "70d34208b036204e79dbb3a1d9569104ccca4460d78eadf12b9f44564f98381e",
+      "method": "git_blob_sha1",
+      "local_blob": "8b856f6178f316e30c7dcb1bba5a36fb8495dee8",
+      "remote": "8b856f6178f316e30c7dcb1bba5a36fb8495dee8",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88001-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1ff1ab2292842082fa9f878b9d45f6110b48985d956261d14880a2e98dc5ba7d",
+      "method": "lfs_sha256",
+      "remote": "1ff1ab2292842082fa9f878b9d45f6110b48985d956261d14880a2e98dc5ba7d",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88001-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7f9682a9b86a368269dcf6951afb565c8a3e168e65a0f0cfd12cb618476c6856",
+      "method": "lfs_sha256",
+      "remote": "7f9682a9b86a368269dcf6951afb565c8a3e168e65a0f0cfd12cb618476c6856",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88001-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "03c352a6e0264ad6d0c124dde4feeaba043f3f49f6d4e976413d2800f55cdb55",
+      "method": "lfs_sha256",
+      "remote": "03c352a6e0264ad6d0c124dde4feeaba043f3f49f6d4e976413d2800f55cdb55",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88002-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "fb19d29006025c0e8eb67ac09ef3f6c4a39b946a7575349cdb9ca6c69534bd87",
+      "method": "lfs_sha256",
+      "remote": "fb19d29006025c0e8eb67ac09ef3f6c4a39b946a7575349cdb9ca6c69534bd87",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88002-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b89b6d4033a92c4ce680a219cb8929a6c8f52b9c5b1872da89d9101bca6e403a",
+      "method": "lfs_sha256",
+      "remote": "b89b6d4033a92c4ce680a219cb8929a6c8f52b9c5b1872da89d9101bca6e403a",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88002-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "459b81eae46497683b3bc96f36c8777a60e2d6c6fbd912f37ebf44f6ac40af4a",
+      "method": "lfs_sha256",
+      "remote": "459b81eae46497683b3bc96f36c8777a60e2d6c6fbd912f37ebf44f6ac40af4a",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88003-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0b226f2ee5d6d3728a09a5b2c9d750014048ff31fba43b008fe08620028c150d",
+      "method": "lfs_sha256",
+      "remote": "0b226f2ee5d6d3728a09a5b2c9d750014048ff31fba43b008fe08620028c150d",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88003-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2a733ff8aff9738b53ba49a3bc10a9b70088f3d16f4314e21aa32c1ac1bbc746",
+      "method": "lfs_sha256",
+      "remote": "2a733ff8aff9738b53ba49a3bc10a9b70088f3d16f4314e21aa32c1ac1bbc746",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88003-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "77234f72e5505cc7719c0cccb97a4a0c46762475546cd6fdcdd4e5446af66896",
+      "method": "lfs_sha256",
+      "remote": "77234f72e5505cc7719c0cccb97a4a0c46762475546cd6fdcdd4e5446af66896",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88004-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4506aec1758e3645a0eb98a53f427b2e7b59d31d8f8f189be29a906707d76165",
+      "method": "lfs_sha256",
+      "remote": "4506aec1758e3645a0eb98a53f427b2e7b59d31d8f8f189be29a906707d76165",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88004-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c02aedd07427010a8a3c6bf96b019e555d35e3d9418de119e297680740dab774",
+      "method": "lfs_sha256",
+      "remote": "c02aedd07427010a8a3c6bf96b019e555d35e3d9418de119e297680740dab774",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_1_study/traces/seed-88004-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "23b010adc49c8ebfe1d1f508ec615c822666fcd70ba5b14ca31d34db3cb98078",
+      "method": "lfs_sha256",
+      "remote": "23b010adc49c8ebfe1d1f508ec615c822666fcd70ba5b14ca31d34db3cb98078",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "cfcfca4df876ef48f738ec2741f489345e213461c02174fd70e7825a96589bee",
+      "method": "git_blob_sha1",
+      "local_blob": "47b066a514675639c0d3ad7cef935520ee0db849",
+      "remote": "47b066a514675639c0d3ad7cef935520ee0db849",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88005-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "08880b6e2fa8b583db53d7d2d21772d29f0c200d29a4734d2de6ab3b64a3b66e",
+      "method": "lfs_sha256",
+      "remote": "08880b6e2fa8b583db53d7d2d21772d29f0c200d29a4734d2de6ab3b64a3b66e",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88005-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "12367bddcce44f144daa6be6490f0106075802fe0d0e2307f07a44942ab877a4",
+      "method": "lfs_sha256",
+      "remote": "12367bddcce44f144daa6be6490f0106075802fe0d0e2307f07a44942ab877a4",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88005-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e21d5517e95f62f63a24fb5bc89ef0edcaf93b66c2f9e784aefe8fa2f4b925d3",
+      "method": "lfs_sha256",
+      "remote": "e21d5517e95f62f63a24fb5bc89ef0edcaf93b66c2f9e784aefe8fa2f4b925d3",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88006-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "af67b140c74509846608ebeb8f826a2ab9d3a40ff30f16ab13f4ec49cef2beb8",
+      "method": "lfs_sha256",
+      "remote": "af67b140c74509846608ebeb8f826a2ab9d3a40ff30f16ab13f4ec49cef2beb8",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88006-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b27312ce7ab251f3dd6bf2102eab1237899bc4342641669c96493f144934d2bf",
+      "method": "lfs_sha256",
+      "remote": "b27312ce7ab251f3dd6bf2102eab1237899bc4342641669c96493f144934d2bf",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88006-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "37f12c93fb499aa94e44436d5a441debd6d90812040340740ff4be5a5beb5059",
+      "method": "lfs_sha256",
+      "remote": "37f12c93fb499aa94e44436d5a441debd6d90812040340740ff4be5a5beb5059",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88007-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "08588792e50ba5d7444cd4fb08974c550a3ff57abcd12f8952c9cd98db6e0e1d",
+      "method": "lfs_sha256",
+      "remote": "08588792e50ba5d7444cd4fb08974c550a3ff57abcd12f8952c9cd98db6e0e1d",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88007-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "6a3e105b11d224b753a437bd37d9363b3f897ae2cd49bec6b011b8d83dfd0df9",
+      "method": "lfs_sha256",
+      "remote": "6a3e105b11d224b753a437bd37d9363b3f897ae2cd49bec6b011b8d83dfd0df9",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88007-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "dc930c7f585d630864d0328e454e8e5efc976352e46a6fb4499e2f03bcdc269b",
+      "method": "lfs_sha256",
+      "remote": "dc930c7f585d630864d0328e454e8e5efc976352e46a6fb4499e2f03bcdc269b",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88008-iit.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "77513a4d2f42779f244c08c08527f500cebafc446f902f6c558653a587ee96ba",
+      "method": "lfs_sha256",
+      "remote": "77513a4d2f42779f244c08c08527f500cebafc446f902f6c558653a587ee96ba",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88008-passive.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "226dc3beeb939c9a733b303671d8f48281e7573e536867950a5bd58ce3a8ad17",
+      "method": "lfs_sha256",
+      "remote": "226dc3beeb939c9a733b303671d8f48281e7573e536867950a5bd58ce3a8ad17",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/checkpoints/seed-88008-tether.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "32a4bb45b293c9347d1ab82452765036d6a3ca06e6101bb14708cbee56d830ec",
+      "method": "lfs_sha256",
+      "remote": "32a4bb45b293c9347d1ab82452765036d6a3ca06e6101bb14708cbee56d830ec",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/progress.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a02d59e2e5e4e42928dfb97fbfa5b25eeec96d535686e94b0c91ce0156d65c94",
+      "method": "git_blob_sha1",
+      "local_blob": "6dde62df75a2d91037c2ca7c550249187638ada2",
+      "remote": "6dde62df75a2d91037c2ca7c550249187638ada2",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e0e1169c5cd5404f286d4e27070c9f01d5661e993dc10e001b4e439e8107bb1d",
+      "method": "git_blob_sha1",
+      "local_blob": "59fb4ceceed0de1df9b014c12aa8eb6c8658e8a2",
+      "remote": "59fb4ceceed0de1df9b014c12aa8eb6c8658e8a2",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/split.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "00ca160128f89f1eb77f9cf11d0d788634d231a7f17cfdf048f3b1713dd921a6",
+      "method": "git_blob_sha1",
+      "local_blob": "635c7c9eaba028a22d8089fa1ae02021c24ec402",
+      "remote": "635c7c9eaba028a22d8089fa1ae02021c24ec402",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/status.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d60cf80b11c5675fae44e99d01c5d6fa4c3ab4eb6db1a7034a4e629dc3d95b77",
+      "method": "git_blob_sha1",
+      "local_blob": "0224300873d0f6aaf2afab69d413308e3b8cb699",
+      "remote": "0224300873d0f6aaf2afab69d413308e3b8cb699",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "321e44e212b38e29fbe621eb7e59631a24b93dc4f548ca61019b024d7b7e4844",
+      "method": "git_blob_sha1",
+      "local_blob": "829a892e75882f7f7fd6a936ec7f2c51d4102d8b",
+      "remote": "829a892e75882f7f7fd6a936ec7f2c51d4102d8b",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88005-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c41292e7449287424cec4a12b19a0a046a62313f86285b02123656ac3262a99e",
+      "method": "lfs_sha256",
+      "remote": "c41292e7449287424cec4a12b19a0a046a62313f86285b02123656ac3262a99e",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88005-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ecd5804edd3be1bb2e82ee05a4fcff928740be2df94bade31e6d2003377b94ef",
+      "method": "lfs_sha256",
+      "remote": "ecd5804edd3be1bb2e82ee05a4fcff928740be2df94bade31e6d2003377b94ef",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88005-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e74f30a31e8870b8d7b167dbdfffeaffb342e72b83f038a8dc5a48543d817e05",
+      "method": "lfs_sha256",
+      "remote": "e74f30a31e8870b8d7b167dbdfffeaffb342e72b83f038a8dc5a48543d817e05",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88006-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1b6f6f6d873008b8b726de8192ae0dd2546d533434a0c27cb0cf91d14cad59a8",
+      "method": "lfs_sha256",
+      "remote": "1b6f6f6d873008b8b726de8192ae0dd2546d533434a0c27cb0cf91d14cad59a8",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88006-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3943f40248b334fd69bac88772aa94fa78b9d4f66fee1b0fe26c15b1120c859a",
+      "method": "lfs_sha256",
+      "remote": "3943f40248b334fd69bac88772aa94fa78b9d4f66fee1b0fe26c15b1120c859a",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88006-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0be4dc18cc1d59ac3d78fdc36ae47e37ddcf992f2f703893b231aaa3b533efd1",
+      "method": "lfs_sha256",
+      "remote": "0be4dc18cc1d59ac3d78fdc36ae47e37ddcf992f2f703893b231aaa3b533efd1",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88007-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4a2c34dd74362677dd2ff04fcf72204c8b3906f87a154a86ce18b5f674ae911a",
+      "method": "lfs_sha256",
+      "remote": "4a2c34dd74362677dd2ff04fcf72204c8b3906f87a154a86ce18b5f674ae911a",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88007-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e3ecc2eb83ab9e8a294e733ccdedf69953bd54bc41a0c300d46003de3f478300",
+      "method": "lfs_sha256",
+      "remote": "e3ecc2eb83ab9e8a294e733ccdedf69953bd54bc41a0c300d46003de3f478300",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88007-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "81bc0099f6063c96d42c466cbaaaed14ef30a7df8c18f87483a97d0021c6717d",
+      "method": "lfs_sha256",
+      "remote": "81bc0099f6063c96d42c466cbaaaed14ef30a7df8c18f87483a97d0021c6717d",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88008-iit.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7dc8ba671f3cbd8ff6c526ce109f21618f3d511a9d400d7897a3dc8c904681fb",
+      "method": "lfs_sha256",
+      "remote": "7dc8ba671f3cbd8ff6c526ce109f21618f3d511a9d400d7897a3dc8c904681fb",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88008-passive.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4cd69914946adf71090402ee8eac2d3f9208248072ddfcf3763913491f1ccbb7",
+      "method": "lfs_sha256",
+      "remote": "4cd69914946adf71090402ee8eac2d3f9208248072ddfcf3763913491f1ccbb7",
+      "match": true
+    },
+    {
+      "path": "tether/c3_tether_2_study/traces/seed-88008-tether.npz",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "71cef912a69bd7d2b6581ea1952e9e0d7f59342e9f628ecba471af66c09b5b99",
+      "method": "lfs_sha256",
+      "remote": "71cef912a69bd7d2b6581ea1952e9e0d7f59342e9f628ecba471af66c09b5b99",
+      "match": true
+    }
+  ]
+}
