@@ -1,5 +1,7 @@
 # OMNIS-PRIME Evidence-Driven Mechanism Selection Matrix
 
+For measured benefits, fixed-budget comparisons and failure boundaries, use the [Campaign II evidence ranking](campaign_ii/BEST_SUPPORTED_MECHANISMS.md). The counts below describe historical execution coverage.
+
 > Priority is determined by empirical run completion, seed replication, and failure history (never repository count alone).
 
 | Mechanism Family | Programme | Variants | Completed / Failed Runs | Confidence | Priority |

@@ -1,0 +1,25 @@
+# Next-generation research hypotheses
+
+| Study | Frozen comparison, budget and endpoint | Status |
+|---|---|---|
+| Protection specificity and exposure | Seeds 83001–83008; three arms × 400/800 updates, four equal phases. Primary at 800 is first-task MSE, importance minus equal-count random mask. Secondary newest and four-task MSE. Same initialization, cue family and 32 unused noise draws per task within seed. | Queued through existing worker and executed. Raw seed rows and interval calculation available. [worker replication manifests][F] [paired seed differences][P] |
+| Router context shift | Seeds 84001–84008; hard-dispatched prototype router vs dense replay, 400+400 full-batch updates per arm, 48 replay examples. Primary is paired test accuracy under a one-coordinate rotation of the context marker. Secondary clean and old-domain accuracy and one-thread training time. Train/test generated independently. | Completed on all eight worker seeds. Primary shifted accuracy favored dense by 3.87 points; the clean secondary favored hard routing by 6.45. [fresh router contrasts][RF] [dispatch experiment code][RC] |
+| True expert specialisation | On twelve new seeds, cross true vs learned centroid assignment with intact vs missing markers; add dense replay. Reuse task draws, optimizer, 800 updates and 48 replay items. Reserve unseen task generators for final evaluation. | Proposed. Improvement should survive missing markers before transfer to real observations. [prototype study code][CS] |
+| Independent continuation | ONEIRIS on eight new seeds. Save model and Adam hashes at 180, 300 and 600 actual updates. Evaluate all on identical unseen sequences with pixel and temporal error. Compare uninterrupted to resumed at a matched final step and require matched tensors on deterministic replay. | Proposed. A repeated model hash invalidates a purported independent replicate. [model and optimizer hashes][T] |
+| Selection under stress | Poseidon core vs AURA and CHIMERA, 32 new paired worlds per prespecified scarcity level, fixed core hash and 64 steps. Primary survival, secondary return, inference calls and time. Tether separately tests IIT vs Tether with natural double failure on disjoint digit partitions. | Proposed. Reserve a seed panel for final assessment and keep the two tasks separate. [AURA episode receipt][U] [CHIMERA episode receipt][V] [Tether confirmation][H] |
+| Adaptation across worlds | GenesisEngine plastic vs genetic-only vs shuffled reward, equal 36-organism starts and equal tick budget. Freeze controllers and test in unseen worlds. Save last tick, generation, lineage, population, return and matched replay digests. | Proposed. Replicate on eight world seeds and compare paired held-out foraging return. [queue definition][Q] |
+| Repair failed protocols | Restore native pilot and primary commands for the two SPECTRA jobs and the SYMBIOSIS pilot. Fix fresh output paths, inner seed panels and native per-arm rows before scaling. | Corrective designs specified individually in the failure report. [original failure records][X] |
+
+No promotion decision should depend on a seed panel used to select a mechanism. Preserve full validation trajectories and open the final hold-out after the primary endpoint and comparator are fixed.
+
+[F]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/followup-manifests.json
+[P]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/paired-effects.json
+[RF]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/router-effects.json
+[RC]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/router_shift.py.txt
+[CS]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/campaign2_adaptive_and_originals.py.txt
+[T]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/oneiris-tensors.json
+[U]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/3578beb4e21f43c1-1ddb700c6046.json
+[V]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/RECEIPT.json
+[H]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/Supermix-Tether-summary.json
+[Q]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/launch_campaign2_queue.py.txt
+[X]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/failures.json.gz

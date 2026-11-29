@@ -1,8 +1,39 @@
+# OMNIS-PRIME evidence synthesis
+
+**Use a simple backbone with switchable protection as the first research prototype.** The most directly replicated intervention lowers earlier-task error under interference, with a small cost to the newest task. The first OMNIS test should vary only which weights are protected, preserve an unlocked and size-matched random control, and score old, new and recurring tasks on unseen draws. [Study II-A][A] [worker replication manifests][F] [paired seed differences][P]
+
+**Keep routing conditional on available information.** Hard prototype selection improved held-out decisions in four marked domains, but true domain IDs supported training and the original implementation executed all experts. A true-dispatch follow-up replicated the clean gain on fresh seeds but lost 3.87 accuracy points to dense replay under a context rotation and took 2.72 times as long to train on one CPU thread. [fresh router contrasts][RF] Integration depends on a context signal the deployed system can observe and a measured advantage after accounting for actual compute. [Study II-C][C] [prototype study code][CS]
+
+**Retain two narrow mechanisms for targeted evaluation.** RECURSION's recurrent dynamics model is promising on smooth signals, with large counterexamples on spiking and closed-loop tasks. Tether's reliability mechanism protected against a specific damage pattern while its clean primary endpoint remained inconclusive. Each needs a fallback and a separate stress test. [RECURSION benchmarks][R] [held-out replication][RR] [Tether confirmation][H]
+
+**Defer composite architectures.** The consolidated SONAPSE bundle underperformed the simpler protected arm. Aether's wave comparisons lacked a positive confirmatory result. Fresh Poseidon tests gave lower mean reward than the core controls. Temporary teaching has evidence after disconnection, but offline distillation is a competitive baseline. None of these results alone validates a combined OMNIS architecture. [Study II-A][A] [Aether pilot][E] [AURA episode receipt][U] [CHIMERA episode receipt][V] [SYMBIOSIS paper][S]
+
+The selection matrix based on execution and failure counts is a discovery index. Use the measured-effect ranking for architecture decisions. The frozen campaign census precedes the new controlled runs and Poseidon evaluations. Raw outcomes, contradicted comparisons, checkpoint selection and proposed experiments are linked from the scientific analysis and discipline reports. [run ledger][J] [checkpoint hash audit][CK]
+
+[A]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/STUDY_IIA_SONAPSE_MEMORY_REPAIR.json
+[F]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/followup-manifests.json
+[P]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/paired-effects.json
+[RF]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/router-effects.json
+[C]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/STUDY_IIC_ADAPTIVE_PROTOTYPE_MOE.json
+[CS]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/campaign2_adaptive_and_originals.py.txt
+[R]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-RECURSION-BENCHMARKS.txt
+[RR]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-RECURSION-comparison.json
+[H]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/Supermix-Tether-summary.json
+[E]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/Supermix-Aether-results.json
+[U]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/3578beb4e21f43c1-1ddb700c6046.json
+[V]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/RECEIPT.json
+[S]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-SYMBIOSIS-PAPER.txt
+[J]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/run-ledger.csv
+[CK]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/checkpoints.json.gz
+
+
+---
+
 # NEXUS Research Context Package (`all_omnis-prime`)
-Generated: `2026-11-29T10:32:43.254769+00:00` | Target: `omnis-prime`
+Generated: `2026-11-29T12:24:44.225554+00:00` | Target: `omnis-prime`
 
 ## Executive Summary
-- Projects: 266 | Experiments: 1851 (Failed: 58) | Failure Diagnostics: 45 | Mechanisms: 18
+- Projects: 266 | Experiments: 1891 (Failed: 61) | Failure Diagnostics: 48 | Mechanisms: 18
 
 ## Key Mechanisms
 - **Dual-Soma / Multi-Compartment Dendrites** (`mech_dual_soma_dendrite`, confidence=`preliminary`): Multi-compartment soma/dendrite integration for local temporal buffering.
@@ -22,26 +53,26 @@ Generated: `2026-11-29T10:32:43.254769+00:00` | Target: `omnis-prime`
 - **Mixture-of-Experts (MoE) Routing** (`mech_moe_routing`, confidence=`preliminary`): Sparse or soft gating across specialist sub-networks.
 
 ## Experiment Evidence (with Provenance)
-- `c2_ver_Sonapse-LAB_42_973fd` [completed / controlled_experiment] arch=`Sonapse-LAB` seed=`42` metrics={} src=`https://github.com/kai9987kai/Sonapse-LAB`
-- `c2_ver_SONAPSE-SPECTRA_101_fcd44` [completed / controlled_experiment] arch=`SONAPSE-SPECTRA` seed=`101` metrics={} src=`https://github.com/kai9987kai/SONAPSE-SPECTRA`
-- `c2_ver_SONAPSE-SYMBIOSIS_42_aec26` [completed / controlled_experiment] arch=`SONAPSE-SYMBIOSIS` seed=`42` metrics={} src=`https://github.com/kai9987kai/SONAPSE-SYMBIOSIS`
-- `c2_orig_Supermix-Poseidon_42_ba2b2` [completed / controlled_experiment] arch=`Supermix-Poseidon` seed=`42` metrics={} src=`https://github.com/kai9987kai/Supermix-Poseidon`
-- `c2_orig_Sonapse-LAB_42_051ba` [failed / negative_result] arch=`Sonapse-LAB` seed=`42` metrics={} src=`https://github.com/kai9987kai/Sonapse-LAB`
-- `c2_orig_sonapse-evo_42_bc3e7` [failed / negative_result] arch=`sonapse-evo` seed=`42` metrics={} src=`https://github.com/kai9987kai/sonapse-evo`
-- `c2_orig_CORTEX-ECCNR_42_ef9dc` [failed / negative_result] arch=`CORTEX-ECCNR` seed=`42` metrics={} src=`https://github.com/kai9987kai/CORTEX-ECCNR`
-- `c2_orig_SONAPSE-RECURSION_42_1dd44` [completed / controlled_experiment] arch=`SONAPSE-RECURSION` seed=`42` metrics={} src=`https://github.com/kai9987kai/SONAPSE-RECURSION`
-- `c2_orig_SONAPSE-SPECTRA_101_6fde9` [failed / controlled_experiment] arch=`SONAPSE-SPECTRA` seed=`101` metrics={} src=`https://github.com/kai9987kai/SONAPSE-SPECTRA`
-- `c2_orig_SONAPSE-SYMBIOSIS_42_df9f2` [failed / controlled_experiment] arch=`SONAPSE-SYMBIOSIS` seed=`42` metrics={} src=`https://github.com/kai9987kai/SONAPSE-SYMBIOSIS`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_4096` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`4096` metrics={'test_accuracy': 0.403125, 'domain01_retention_accuracy': 0.2625, 'corrupted_test_accuracy': 0.396875, 'expected_calibration_error': 0.488209, 'router_domain_mutual_info_bits': 1.336956} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_2026` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`2026` metrics={'test_accuracy': 0.471875, 'domain01_retention_accuracy': 0.31875, 'corrupted_test_accuracy': 0.390625, 'expected_calibration_error': 0.43147, 'router_domain_mutual_info_bits': 1.332845} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_1729` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`1729` metrics={'test_accuracy': 0.465625, 'domain01_retention_accuracy': 0.3125, 'corrupted_test_accuracy': 0.415625, 'expected_calibration_error': 0.428198, 'router_domain_mutual_info_bits': 1.355486} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_1024` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`1024` metrics={'test_accuracy': 0.490625, 'domain01_retention_accuracy': 0.34375, 'corrupted_test_accuracy': 0.4375, 'expected_calibration_error': 0.401822, 'router_domain_mutual_info_bits': 1.332487} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_512` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`512` metrics={'test_accuracy': 0.5375, 'domain01_retention_accuracy': 0.36875, 'corrupted_test_accuracy': 0.440625, 'expected_calibration_error': 0.364684, 'router_domain_mutual_info_bits': 1.353965} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_256` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`256` metrics={'test_accuracy': 0.48125, 'domain01_retention_accuracy': 0.325, 'corrupted_test_accuracy': 0.43125, 'expected_calibration_error': 0.414631, 'router_domain_mutual_info_bits': 1.347285} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_137` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`137` metrics={'test_accuracy': 0.490625, 'domain01_retention_accuracy': 0.33125, 'corrupted_test_accuracy': 0.396875, 'expected_calibration_error': 0.410909, 'router_domain_mutual_info_bits': 1.312798} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_08_prototype_routed_top1_sparse_moe_replay_42` [completed / controlled_experiment] arch=`08_prototype_routed_top1_sparse_moe_replay` seed=`42` metrics={'test_accuracy': 0.48125, 'domain01_retention_accuracy': 0.29375, 'corrupted_test_accuracy': 0.4, 'expected_calibration_error': 0.419216, 'router_domain_mutual_info_bits': 1.310639} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_07_prototype_routed_soft_moe_replay_4096` [completed / controlled_experiment] arch=`07_prototype_routed_soft_moe_replay` seed=`4096` metrics={'test_accuracy': 0.409375, 'domain01_retention_accuracy': 0.26875, 'corrupted_test_accuracy': 0.3625, 'expected_calibration_error': 0.507679, 'router_domain_mutual_info_bits': 1.336956} src=`https://github.com/kai9987kai/SUPERMIX-central`
-- `c2_supermix_07_prototype_routed_soft_moe_replay_2026` [completed / controlled_experiment] arch=`07_prototype_routed_soft_moe_replay` seed=`2026` metrics={'test_accuracy': 0.465625, 'domain01_retention_accuracy': 0.3, 'corrupted_test_accuracy': 0.390625, 'expected_calibration_error': 0.444982, 'router_domain_mutual_info_bits': 1.332845} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84008` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84008` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84007` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84007` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84006` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84006` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84005` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84005` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84004` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84004` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84003` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84003` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84002` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84002` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_router_84001` [completed / controlled_experiment] arch=`hard_dispatch_vs_dense_replay` seed=`84001` metrics={'steps': 1600.0} src=`https://github.com/kai9987kai/SUPERMIX-central`
+- `c3_subgraph_83008` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83008` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83007` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83007` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83006` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83006` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83005` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83005` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83004` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83004` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83003` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83003` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83002` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83002` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c3_subgraph_83001` [completed / controlled_experiment] arch=`dual_soma_pruned` seed=`83001` metrics={'steps': 3600.0} src=`https://github.com/kai9987kai/SONAPSE-central`
+- `c2_long_SONAPSE-RECURSION_137_f29ab` [completed / controlled_experiment] arch=`SONAPSE-RECURSION` seed=`137` metrics={} src=`https://github.com/kai9987kai/SONAPSE-RECURSION`
+- `c2_long_GenesisEngine_2048_3e1e3` [completed / controlled_experiment] arch=`GenesisEngine` seed=`2048` metrics={} src=`https://github.com/kai9987kai/GenesisEngine`
+- `c2_long_GenesisEngine_1024_a18fe` [completed / controlled_experiment] arch=`GenesisEngine` seed=`1024` metrics={} src=`https://github.com/kai9987kai/GenesisEngine`
+- `c2_long_Supermix-Poseidon_42_ce88f` [completed / controlled_experiment] arch=`Supermix-Poseidon` seed=`42` metrics={} src=`https://github.com/kai9987kai/Supermix-Poseidon`
 
 ## Failures & Negative Results
 - `execution_failure` in `orig_SONAPSE-CONNECTOME_42_cfc04b`: Exit code 1: eback (most recent call last):

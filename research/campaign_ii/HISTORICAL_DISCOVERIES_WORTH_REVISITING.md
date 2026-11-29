@@ -1,0 +1,36 @@
+# Historical discoveries worth revisiting
+
+| Archived experiment | Finding with its strongest counterexample | Decisive replication |
+|---|---|---|
+| RECURSION | Recurrent RMSE benefit repeated at scale. On selected single dynamics the learned/linear ratio replicated at 0.0063, while spring replicated at 172.3. In closed loop, predictive RMS 0.563 exceeded hold 0.300. | Hold equation family out, stratify smooth/spiking/contact and score rollout and closed-loop error separately. [RECURSION benchmarks][R] [held-out replication][RR] |
+| SYMBIOSIS | After disconnection, teacher transfer retained 0.556 vs 0.538 offline distillation. The six-host society reached 0.737 vs matched monolith 0.739. | Give online teacher, cached teacher and monolith equal observations, parameters and updates. Test disconnected skill plus native retention. [SYMBIOSIS paper][S] |
+| SPECTRA | Historical paper reports 6.6% lower partial-slice 4D prediction error for compartments vs parameter-matched flat mixer. Compact GRU/MPNN controls beat the frozen connectome on generic sensorimotor tasks. | Match wire bandwidth and compute independently, retain intervention on the geometry channels. [SPECTRA paper][G] [SPECTRA primary results][GS] |
+| Tether | Large two-expert damage benefit coexists with a clean primary interval crossing zero. | Change corruption generator and digit split before choosing expert weights. [Tether confirmation][H] |
+| NEUROGRAFT | Mean graft gain +0.10 came from five differences of +0.50, 0, 0, 0, 0 on a fixed split. | Vary split and donor and compare with rewired and random-slot controls. [NEUROGRAFT paired report][Z] |
+| sonapse-evo | Affective modulation raised forage efficiency 0.0075 (interval 0.0025–0.0125), with a 1.12× cost ratio. Return difference −0.226 was inconclusive and removal ablation weakens attribution. Predictive replay had zero mean efficiency gain. | Keep success and compute matched across independent worlds and test the proposed control explicitly. [sonapse-evo paired assays][Y] |
+| ANTIPODE | Negative curriculum minus ordinary positive training was −0.0325 accuracy on five paired seeds, bootstrap interval −0.0733 to +0.00083. | Reconsider error targeting only against positive extra-data and random-example controls. [ANTIPODE primary results][N] |
+| COUNTERFORM | In two cubic-world comparisons its improvement over active sampling was exactly zero; relative to random sampling the mean reduction advantage was 0.155 points. | Use active design as the primary baseline; hold out world families. [COUNTERFORM paired outcomes][K] |
+| Sonapse-LAB | Historical integrated planning had mean return −0.5234 for actor and −0.4616 for horizon one. It used extra model evaluations. The new calibration audits have no learning endpoints. | Pair return and completion against equal-work actor rollouts on held-out layouts. [planning returns][LAB] [run ledger][J] |
+
+A Supermix autoresearch smoke record gives tuned-minus-base evaluation loss +6.796 and token F1 −0.112; a single smoke evaluation gives little information about run-to-run variance. Archimedes explicitly separated template recall (loss 0.0559), novel responses with seen sentences (0.2252) and responses with unseen sentences (0.0757). Different tier sizes and content mean these numbers cannot identify a causal architecture gain. They do give a better design for testing language generalisation than a single validation loss. Historical ONEIRIS planning achieved 57.3% goal hits versus 100% reactive over three evaluation seeds. Lower world-model loss alone is an insufficient objective. [Supermix tuned comparison][SM] [Archimedes held-out tiers][AR] [ONEIRIS paper][OP]
+
+The historical index includes imported raw files, document-table imports and native scientific manifests. Rows from the same receipt, paper and run share provenance. Treating all three as replications would give frequently documented projects an unwarranted advantage. [historical artifact index][I] [original table sources][D] [frozen manifests][M]
+
+[R]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-RECURSION-BENCHMARKS.txt
+[RR]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-RECURSION-comparison.json
+[S]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-SYMBIOSIS-PAPER.txt
+[G]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-SPECTRA-PAPER.txt
+[GS]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-SPECTRA-primary_summary.json
+[H]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/Supermix-Tether-summary.json
+[Z]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/NEUROGRAFT-final-report.json
+[Y]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/sonapse-evo-summary.json
+[N]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SUPERMIX-ANTIPODE-primary_summary.json
+[K]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/COUNTERFORM-paired_delta_summary.csv
+[LAB]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/Sonapse-LAB-2026-11-06-integrated-planning-summary.json
+[J]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/run-ledger.csv
+[SM]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/Supermix-benchmark_results.json
+[AR]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/supermix-archimedes-generalisation_results.json
+[OP]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/sources/SONAPSE-ONEIRIS-PAPER.txt
+[I]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/historical-file-index.json.gz
+[D]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/source_tables.json.gz
+[M]: https://huggingface.co/datasets/Kai9987kai/NEXUS-CROSSRESEARCH/blob/9c3986f19d60aa9257da66e358e4562eb895988d/campaign_ii/interpretation/manifests.json.gz
