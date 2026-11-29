@@ -2,9 +2,9 @@
   "summary": {
     "repo": "Kai9987kai/NEXUS-CROSSRESEARCH",
     "remote_path": "campaign_iii",
-    "commit": "f7d41d7c53ee79781354309097c80d9cdbedf5e1",
-    "compared": 442,
-    "matched": 442,
+    "commit": "2fbe26193ea4550daf6bb2d6b563714dac820f6f",
+    "compared": 453,
+    "matched": 453,
     "mismatched": [],
     "local_only": [
       "genesis/standby_artefact_89002.json.bak",
@@ -1917,6 +1917,280 @@
       "sonapse/cortex_primary_repo/src/eccnr/static/index.html",
       "sonapse/cortex_primary_repo/src/eccnr/substrate.py",
       "sonapse/cortex_primary_repo/tests/test_eccnr.py",
+      "sonapse/labs/flydiamond_archived_repo/CODE_OF_CONDUCT.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/.gitattributes",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/.gitignore",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/CODE_OF_CONDUCT.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/LICENSE",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/README.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/SECURITY.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/diamond-nexus.html",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/benchmarks/connectome-upgrade.json",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/benchmarks/original-vs-v3.json",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/fly-lab-22-design.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/research.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/supermix-bridge.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/validation.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/fly-diamond-nexus.html",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/index.html",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/package-lock.json",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/package.json",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/progress.md",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/benchmark.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/browser-check.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/check.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/compare-original.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/connectome-benchmark.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/fly-upgrade-browser-check.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/serve.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/supermix-bridge.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/connectome-benchmark.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-brain-engine.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-environment.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-lif-circuit.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-supermix-client.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab-core.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab-experiments.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab-state.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab.js",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/connectome-stats.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/core.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/experiments.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-brain-22.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-brain-upgrades.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-brain.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-environment.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-lif.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-supermix-client.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/nexus.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/state.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/supermix-bridge.test.cjs",
+      "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/worldlab.html",
+      "sonapse/labs/flydiamond_archived_repo/LICENSE",
+      "sonapse/labs/flydiamond_archived_repo/README.md",
+      "sonapse/labs/flydiamond_archived_repo/SECURITY.md",
+      "sonapse/labs/flydiamond_archived_repo/malecns/CITATION.cff",
+      "sonapse/labs/flydiamond_archived_repo/malecns/DESCRIPTION",
+      "sonapse/labs/flydiamond_archived_repo/malecns/LICENSE.md",
+      "sonapse/labs/flydiamond_archived_repo/malecns/NAMESPACE",
+      "sonapse/labs/flydiamond_archived_repo/malecns/NEWS.md",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/annotations.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/bodies.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/cosine.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/data.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/group.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/ids.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/malecns-package.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/mesh.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/neuprint.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/skel.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/soma.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/type.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/urls.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/utils.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/xform.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/xyz.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/R/zzz.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/README.md",
+      "sonapse/labs/flydiamond_archived_repo/malecns/_pkgdown.yml",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/2023-27-2 soma_sides.csv",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/JRCFIB2022M.ply",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/JRCFIB2022M.surf.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/malecnsshell-surf.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/somapos.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/somapos2.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data/JRCFIB2022M.surf.rda",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data/malecns.surf.rda",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data/malecns_shell.surf.rda",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data/malecnsvnc.surf.rda",
+      "sonapse/labs/flydiamond_archived_repo/malecns/data/malecnsvnc_shell.surf.rda",
+      "sonapse/labs/flydiamond_archived_repo/malecns/inst/CITATION",
+      "sonapse/labs/flydiamond_archived_repo/malecns/inst/WORDLIST",
+      "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/JRCFIB2022M_plotting_landmarks.csv",
+      "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/maleCNS_brain_FAFB_landmarks_um.csv",
+      "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/maleCNS_mirror_landmarks_nm.csv",
+      "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/malehb_fafb14_landmarks_um_v2.csv",
+      "sonapse/labs/flydiamond_archived_repo/malecns/malecns.Rproj",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/choose_mcns_dataset.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/dr_malecns.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-250h.jpg",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-250h.png",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-400h.jpg",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small copy.png",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small.png",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/readem-alpns.jpg",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/malecns-package.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/malecns.surf.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_annotate_body.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_body_annotations.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_connection_table.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_cosine_plot.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_dvid_annotations.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_ids.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_islatest.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_neuprint.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_neuprint_meta.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_predict_group.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_predict_type.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_register_xforms2.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_scene.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_set_dvid_annotations.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_soma_side.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_xyz2bodyid.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/mirror_malecns.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/read_mcns_meshes.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/read_mcns_neurons.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/man/with_mcns.Rd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/samples/da1ds.Rmd",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/spelling.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/helper-clio.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-annotations.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-bodies.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-cosine.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-dataset.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-group.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-soma.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-type.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-xform.R",
+      "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-xyz.R",
+      "sonapse/labs/flydiamond_new_repo/CODE_OF_CONDUCT.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/.gitattributes",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/.gitignore",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/CODE_OF_CONDUCT.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/LICENSE",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/README.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/SECURITY.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/diamond-nexus.html",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/benchmarks/connectome-upgrade.json",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/benchmarks/original-vs-v3.json",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/fly-lab-22-design.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/research.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/supermix-bridge.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/validation.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/fly-diamond-nexus.html",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/index.html",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/package-lock.json",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/package.json",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/progress.md",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/benchmark.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/browser-check.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/check.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/compare-original.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/connectome-benchmark.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/fly-upgrade-browser-check.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/serve.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/supermix-bridge.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/connectome-benchmark.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-brain-engine.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-environment.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-lif-circuit.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-supermix-client.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab-core.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab-experiments.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab-state.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab.js",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/connectome-stats.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/core.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/experiments.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-brain-22.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-brain-upgrades.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-brain.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-environment.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-lif.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-supermix-client.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/nexus.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/state.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/supermix-bridge.test.cjs",
+      "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/worldlab.html",
+      "sonapse/labs/flydiamond_new_repo/LICENSE",
+      "sonapse/labs/flydiamond_new_repo/README.md",
+      "sonapse/labs/flydiamond_new_repo/SECURITY.md",
+      "sonapse/labs/flydiamond_new_repo/malecns/CITATION.cff",
+      "sonapse/labs/flydiamond_new_repo/malecns/DESCRIPTION",
+      "sonapse/labs/flydiamond_new_repo/malecns/LICENSE.md",
+      "sonapse/labs/flydiamond_new_repo/malecns/NAMESPACE",
+      "sonapse/labs/flydiamond_new_repo/malecns/NEWS.md",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/annotations.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/bodies.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/cosine.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/data.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/group.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/ids.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/malecns-package.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/mesh.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/neuprint.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/skel.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/soma.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/type.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/urls.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/utils.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/xform.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/xyz.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/R/zzz.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/README.md",
+      "sonapse/labs/flydiamond_new_repo/malecns/_pkgdown.yml",
+      "sonapse/labs/flydiamond_new_repo/malecns/data-raw/2023-27-2 soma_sides.csv",
+      "sonapse/labs/flydiamond_new_repo/malecns/data-raw/JRCFIB2022M.ply",
+      "sonapse/labs/flydiamond_new_repo/malecns/data-raw/JRCFIB2022M.surf.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/data-raw/malecnsshell-surf.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/data-raw/somapos.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/data-raw/somapos2.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/data/JRCFIB2022M.surf.rda",
+      "sonapse/labs/flydiamond_new_repo/malecns/data/malecns.surf.rda",
+      "sonapse/labs/flydiamond_new_repo/malecns/data/malecns_shell.surf.rda",
+      "sonapse/labs/flydiamond_new_repo/malecns/data/malecnsvnc.surf.rda",
+      "sonapse/labs/flydiamond_new_repo/malecns/data/malecnsvnc_shell.surf.rda",
+      "sonapse/labs/flydiamond_new_repo/malecns/inst/CITATION",
+      "sonapse/labs/flydiamond_new_repo/malecns/inst/WORDLIST",
+      "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/JRCFIB2022M_plotting_landmarks.csv",
+      "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/maleCNS_brain_FAFB_landmarks_um.csv",
+      "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/maleCNS_mirror_landmarks_nm.csv",
+      "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/malehb_fafb14_landmarks_um_v2.csv",
+      "sonapse/labs/flydiamond_new_repo/malecns/malecns.Rproj",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/choose_mcns_dataset.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/dr_malecns.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-250h.jpg",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-250h.png",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-400h.jpg",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small copy.png",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small.png",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/figures/readem-alpns.jpg",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/malecns-package.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/malecns.surf.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_annotate_body.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_body_annotations.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_connection_table.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_cosine_plot.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_dvid_annotations.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_ids.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_islatest.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_neuprint.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_neuprint_meta.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_predict_group.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_predict_type.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_register_xforms2.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_scene.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_set_dvid_annotations.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_soma_side.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_xyz2bodyid.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/mirror_malecns.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/read_mcns_meshes.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/read_mcns_neurons.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/man/with_mcns.Rd",
+      "sonapse/labs/flydiamond_new_repo/malecns/samples/da1ds.Rmd",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/spelling.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/helper-clio.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-annotations.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-bodies.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-cosine.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-dataset.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-group.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-soma.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-type.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-xform.R",
+      "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-xyz.R",
       "sonapse/morphogenesis_suite_repo/.github/ISSUE_TEMPLATE/bug_report.md",
       "sonapse/morphogenesis_suite_repo/.github/ISSUE_TEMPLATE/feature_request.md",
       "sonapse/morphogenesis_suite_repo/.github/dependabot.yml",
@@ -4687,10 +4961,10 @@
       "path": "BEST_SUPPORTED_MECHANISMS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "d5c29f4f6941d955622b105afac8a27d929a22db3f1cb319916ae6e2b7430b0b",
+      "sha256": "13eb21ff083847d8afc2a851b757981bda7fedab8d865e49119a637185c49c4d",
       "method": "git_blob_sha1",
-      "local_blob": "99ce8844fd0d02a8b479f09f3598f1bb034aa890",
-      "remote": "99ce8844fd0d02a8b479f09f3598f1bb034aa890",
+      "local_blob": "f48448e6d6cbdd8729d72008bc4ab53affab896a",
+      "remote": "f48448e6d6cbdd8729d72008bc4ab53affab896a",
       "match": true
     },
     {
@@ -4737,20 +5011,20 @@
       "path": "REMOTE_CRYPTOGRAPHIC_INTEGRITY.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "512f2513c078fa28b087511b64d43c6b5be1fe052942351776b7c03fccf79be9",
+      "sha256": "5d13a0d154a5c5135f806af2944d6d31481e2ad95a79789dbd43cf220cc36e8e",
       "method": "git_blob_sha1",
-      "local_blob": "f97de53029f8d98b34430816e95350bf9c7fcd62",
-      "remote": "f97de53029f8d98b34430816e95350bf9c7fcd62",
+      "local_blob": "7afa795b605e9b6accc06e8b27b5d9ddc212543b",
+      "remote": "7afa795b605e9b6accc06e8b27b5d9ddc212543b",
       "match": true
     },
     {
       "path": "SONAPSE_CORE_RESULTS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "5b507ce2f53fab55c223e8dd195e20fa4d9124030edfa13f1ee0e5aebab90cea",
+      "sha256": "c8b8427ea5beb221a067bc42673e7517fa2c6ef1661a6db9000fe05d1a48ad58",
       "method": "git_blob_sha1",
-      "local_blob": "6ec0a3d6bca6aeb747bae839ee046adb4fb2d4bb",
-      "remote": "6ec0a3d6bca6aeb747bae839ee046adb4fb2d4bb",
+      "local_blob": "98b9016389a8f656659932d41782fd4fb6c985b6",
+      "remote": "98b9016389a8f656659932d41782fd4fb6c985b6",
       "match": true
     },
     {
@@ -5548,30 +5822,30 @@
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.csv",
       "in_remote": true,
       "in_local": true,
-      "sha256": "b4781b586a4c6312c2da0cb563eabae134e6b07be79f69a42c8457bbb59bfdcb",
+      "sha256": "e559d5f1c3a47a203535169b750c985794c27ec7427831ead08dcdb6ff5c08a5",
       "method": "git_blob_sha1",
-      "local_blob": "ac2defd4558498d38d64edaf8b59f71399e3b2aa",
-      "remote": "ac2defd4558498d38d64edaf8b59f71399e3b2aa",
+      "local_blob": "31e5f2158edd9bd6776c2948a1b949affcf1b774",
+      "remote": "31e5f2158edd9bd6776c2948a1b949affcf1b774",
       "match": true
     },
     {
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "88b24647bab17491032801f9740d31e4ded032c2afc0bc51b265603823bb1fb2",
+      "sha256": "60e787674d2e44629409deb1493dde1d2e71fd727a0550b808a5d9685c05c482",
       "method": "git_blob_sha1",
-      "local_blob": "6d23d8617c06db6d7b689f2cd97b2b4ef7d6c509",
-      "remote": "6d23d8617c06db6d7b689f2cd97b2b4ef7d6c509",
+      "local_blob": "8a9c4d1f8146b118d9ecf2021b960086cdde4a75",
+      "remote": "8a9c4d1f8146b118d9ecf2021b960086cdde4a75",
       "match": true
     },
     {
       "path": "portfolio/coverage-summary.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "0e2b0e1ce1c7a844d5e4136df1d97036c136fcfd5aff29af2f1d580a70de2520",
+      "sha256": "d132816c8b917dc195dd6001047ce08221dd745b2661abac07a28958f9f5af93",
       "method": "git_blob_sha1",
-      "local_blob": "f0937055131459af986524f7d6042995c7d7b139",
-      "remote": "f0937055131459af986524f7d6042995c7d7b139",
+      "local_blob": "9bef026aeb11e057857fb80d4532888787d7c7bb",
+      "remote": "9bef026aeb11e057857fb80d4532888787d7c7bb",
       "match": true
     },
     {
@@ -16667,6 +16941,1486 @@
       "path": "sonapse/cortex_primary_repo/tests/test_eccnr.py",
       "in_remote": false,
       "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b1a6ebf2994fcb4d17b21ae4115d9b01aa5ae8121ec668e7f55055c649deb1e9",
+      "method": "git_blob_sha1",
+      "local_blob": "5471ab3a6195a357eedcba305ced5361768038df",
+      "remote": "5471ab3a6195a357eedcba305ced5361768038df",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/.gitattributes",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/diamond-nexus.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/benchmarks/connectome-upgrade.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/benchmarks/original-vs-v3.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/fly-lab-22-design.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/research.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/supermix-bridge.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/docs/validation.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/fly-diamond-nexus.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/progress.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/benchmark.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/browser-check.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/check.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/compare-original.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/connectome-benchmark.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/fly-upgrade-browser-check.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/serve.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/scripts/supermix-bridge.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/connectome-benchmark.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-brain-engine.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-environment.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-lif-circuit.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/fly-supermix-client.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab-core.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab-experiments.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab-state.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/src/worldlab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/connectome-stats.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/core.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/experiments.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-brain-22.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-brain-upgrades.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-brain.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-environment.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-lif.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/fly-supermix-client.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/nexus.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/state.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/tests/supermix-bridge.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/DIAMOND-SIM-FLY/worldlab.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/c3_out/connectome.csv",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "42e851005216a067b31b888bc6792a3a6bc180700c60f074e7ea4be0597b905e",
+      "method": "git_blob_sha1",
+      "local_blob": "0e4b64d183564d4eff4c14fa6c12c9f19577b2e2",
+      "remote": "0e4b64d183564d4eff4c14fa6c12c9f19577b2e2",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/c3_out/connectome.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "5dca50f7a73581df67b221a0236ec13e2cf4a8a7ec206e3a4435981394dd9ae8",
+      "method": "git_blob_sha1",
+      "local_blob": "0c1bf8e09ae1e174f40cf58b636acf4124539bcd",
+      "remote": "0c1bf8e09ae1e174f40cf58b636acf4124539bcd",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/CITATION.cff",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/DESCRIPTION",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/LICENSE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/NAMESPACE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/NEWS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/annotations.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/bodies.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/cosine.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/data.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/group.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/ids.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/malecns-package.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/mesh.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/neuprint.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/skel.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/soma.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/type.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/urls.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/utils.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/xform.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/xyz.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/R/zzz.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/_pkgdown.yml",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/2023-27-2 soma_sides.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/JRCFIB2022M.ply",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/JRCFIB2022M.surf.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/malecnsshell-surf.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/somapos.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data-raw/somapos2.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data/JRCFIB2022M.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data/malecns.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data/malecns_shell.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data/malecnsvnc.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/data/malecnsvnc_shell.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/inst/CITATION",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/inst/WORDLIST",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/JRCFIB2022M_plotting_landmarks.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/maleCNS_brain_FAFB_landmarks_um.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/maleCNS_mirror_landmarks_nm.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/inst/landmarks/malehb_fafb14_landmarks_um_v2.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/malecns.Rproj",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/choose_mcns_dataset.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/dr_malecns.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-250h.jpg",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-250h.png",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-400h.jpg",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small copy.png",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small.png",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/figures/readem-alpns.jpg",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/malecns-package.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/malecns.surf.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_annotate_body.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_body_annotations.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_connection_table.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_cosine_plot.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_dvid_annotations.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_ids.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_islatest.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_neuprint.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_neuprint_meta.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_predict_group.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_predict_type.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_register_xforms2.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_scene.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_set_dvid_annotations.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_soma_side.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mcns_xyz2bodyid.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/mirror_malecns.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/read_mcns_meshes.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/read_mcns_neurons.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/man/with_mcns.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/samples/da1ds.Rmd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/spelling.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/helper-clio.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-annotations.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-bodies.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-cosine.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-dataset.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-group.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-soma.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-type.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-xform.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_archived_repo/malecns/tests/testthat/test-xyz.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d91eafb2f2456d85039a39b729b3fb69a807decf769f25057a4ea8b2bef0522a",
+      "method": "git_blob_sha1",
+      "local_blob": "504019e1e1e9011edeb5f555c1c298423009378e",
+      "remote": "504019e1e1e9011edeb5f555c1c298423009378e",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/.gitattributes",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/diamond-nexus.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/benchmarks/connectome-upgrade.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/benchmarks/original-vs-v3.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/fly-lab-22-design.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/research.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/supermix-bridge.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/docs/validation.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/fly-diamond-nexus.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/progress.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/benchmark.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/browser-check.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/check.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/compare-original.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/connectome-benchmark.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/fly-upgrade-browser-check.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/serve.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/scripts/supermix-bridge.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/connectome-benchmark.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-brain-engine.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-environment.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-lif-circuit.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/fly-supermix-client.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab-core.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab-experiments.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab-state.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/src/worldlab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/connectome-stats.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/core.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/experiments.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-brain-22.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-brain-upgrades.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-brain.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-environment.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-lif.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/fly-supermix-client.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/nexus.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/state.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/tests/supermix-bridge.test.cjs",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/DIAMOND-SIM-FLY/worldlab.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/c3_out/connectome.csv",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b7b3a7230180e459c1cfc4ed2fd9c8a5af2e3d551f23f8688ba06b465a701eab",
+      "method": "git_blob_sha1",
+      "local_blob": "202ed601c5094ca2f89d0d49b4405860b8980dac",
+      "remote": "202ed601c5094ca2f89d0d49b4405860b8980dac",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/c3_out/connectome.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f067ef5192661845ed3e123765b3c0e32eb65d60ff1fe3f85635976eac51f6de",
+      "method": "git_blob_sha1",
+      "local_blob": "eeca7763b370d82cad17c4884250ebc03da61e1d",
+      "remote": "eeca7763b370d82cad17c4884250ebc03da61e1d",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/CITATION.cff",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/DESCRIPTION",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/LICENSE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/NAMESPACE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/NEWS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/annotations.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/bodies.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/cosine.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/data.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/group.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/ids.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/malecns-package.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/mesh.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/neuprint.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/skel.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/soma.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/type.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/urls.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/utils.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/xform.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/xyz.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/R/zzz.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/_pkgdown.yml",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data-raw/2023-27-2 soma_sides.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data-raw/JRCFIB2022M.ply",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data-raw/JRCFIB2022M.surf.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data-raw/malecnsshell-surf.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data-raw/somapos.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data-raw/somapos2.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data/JRCFIB2022M.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data/malecns.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data/malecns_shell.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data/malecnsvnc.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/data/malecnsvnc_shell.surf.rda",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/inst/CITATION",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/inst/WORDLIST",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/JRCFIB2022M_plotting_landmarks.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/maleCNS_brain_FAFB_landmarks_um.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/maleCNS_mirror_landmarks_nm.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/inst/landmarks/malehb_fafb14_landmarks_um_v2.csv",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/malecns.Rproj",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/choose_mcns_dataset.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/dr_malecns.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-250h.jpg",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-250h.png",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-400h.jpg",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small copy.png",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/figures/malecns-median-size-per-type-angle-view-white-cropped-small.png",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/figures/readem-alpns.jpg",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/malecns-package.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/malecns.surf.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_annotate_body.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_body_annotations.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_connection_table.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_cosine_plot.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_dvid_annotations.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_ids.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_islatest.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_neuprint.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_neuprint_meta.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_predict_group.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_predict_type.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_register_xforms2.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_scene.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_set_dvid_annotations.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_soma_side.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mcns_xyz2bodyid.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/mirror_malecns.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/read_mcns_meshes.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/read_mcns_neurons.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/man/with_mcns.Rd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/samples/da1ds.Rmd",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/spelling.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/helper-clio.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-annotations.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-bodies.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-cosine.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-dataset.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-group.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-soma.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-type.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-xform.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-xyz.R",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "sonapse/labs/neuroweave_lab.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7491360e41961953c549e467ee3f1aacea83bfdca4cbd964cf6bce81fb5f8e69",
+      "method": "git_blob_sha1",
+      "local_blob": "33d19b6ae0e21a1cc79bf4d37a156496e13eab35",
+      "remote": "33d19b6ae0e21a1cc79bf4d37a156496e13eab35",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/oddity_s31337.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f0bc3f40d0d029a8bb858d11371b2fe26d483efd63311d52e66ccb9250716c02",
+      "method": "git_blob_sha1",
+      "local_blob": "9906a3d5788c37dde23259bce9fe6f1b05518935",
+      "remote": "9906a3d5788c37dde23259bce9fe6f1b05518935",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/oddity_s4242.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "35fa66267394c899e7b399708ae9bc746680f929cd1064a237d506fc7a8b2f6f",
+      "method": "git_blob_sha1",
+      "local_blob": "ca21900d5d2fb21fb0e5d5debff8f34c9ff0e0af",
+      "remote": "ca21900d5d2fb21fb0e5d5debff8f34c9ff0e0af",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/oddity_s9001.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "11e84baaba86a103eb124ab08f95b4c04dbcc1f908cda9437f6d334a28552461",
+      "method": "git_blob_sha1",
+      "local_blob": "38c205bb573cd39e224ff9741fada1dcd1023910",
+      "remote": "38c205bb573cd39e224ff9741fada1dcd1023910",
+      "match": true
+    },
+    {
+      "path": "sonapse/labs/twosoma.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7c3716d1ad0ee46f864383e5cc9ccb07ee008ec7c23df7fa93705d4126ef86ec",
+      "method": "git_blob_sha1",
+      "local_blob": "248d17cb52ef3e7db67775fe37886bc1969c7e8c",
+      "remote": "248d17cb52ef3e7db67775fe37886bc1969c7e8c",
+      "match": true
     },
     {
       "path": "sonapse/morphogenesis_determinism/be52c00_rerun_full_experiment_results.json",

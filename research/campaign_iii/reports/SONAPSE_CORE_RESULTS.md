@@ -53,6 +53,19 @@ Two driver errors in this batch were fixed and the jobs rerun:
 
 - **Graft-brain** is blocked: it is a real-time interactive runtime (webcam, autosave server) with no batch experiment mode, so it needs a new headless driver.
 
+## Browser laboratories (headless research bridge)
+
+`research/campaign_iii/html_lab_bridge.py` loads each pinned page in headless Chromium and calls only the lab's own experiment code (no page edits). FLY-DIAMOND runs its own Node benchmark directly. No page reported a console error.
+
+| Lab | Experiment (lab's own code) | Result | Label |
+|---|---|---|---|
+| FLY-DIAMOND-NEXUS | `connectome-benchmark.cjs`, 6 arms vs `Syncytium_16B_Legacy`, paired bootstrap. Archived 20-seed panel plus 20 new seeds, 200 steps. | The archived panel reproduces exactly for RandomWalk, SingleBrain and Legacy. CentralComplex and Syncytium_16B differ slightly (code changed after the receipt); Syncytium_22B is new. **The "upgraded" Syncytium_16B is worse than the Legacy brain it replaced** on both panels: net score Δ CI [−146, −35] archived seeds, [−141, −50] new seeds. Syncytium_22B does not beat Legacy (CI spans 0 on both). | **Replicated regression** |
+| ODDITY-LAB | `oddityTest.runBatch`: fixed vs grafted agents, 8 pairs per batch, its own t-interval. Page-default seed 4242 plus new 9001, 31337. | Grafted agents are worse on every batch: −25.8 pp [−31.1, −20.5], −27.0 pp [−30.7, −23.2], −29.1 pp [−31.3, −26.9] (24 pairs). | **Replicated negative** (grafting hurts) |
+| Two-Soma-Neuron-Lab | `evaluateSeed`, default recall task. Point vs dual-soma vs open vs DSAG neurons. Seeds 1–3 (page default) plus 20 new seeds. | No architecture differs from point neurons: dual −1.5 pp [−3.4, +0.3], open −0.6 [−2.8, +1.8], DSAG +0.2 [−2.3, +2.4] held-out; stress accuracy likewise null. | **Null** (dual soma not supported) |
+| NEUROWEAVE-LAB | its own 8-seed paired replication and 7-topology × 4-seed assay (default config, seed 4242; the bridge's seed override did not apply) | All arms and all topologies at **chance (≈ 50 %)** on the default task. Deltas are ±0.6 pp. | Default config does not learn; no mechanism evidence |
+
+**SONAPSE-FRACTAL** is not run. Its embodied world sits inside a closure with no exposed state or benchmark, so measuring it needs a click-driven experiment script.
+
 ## Not yet run (next window)
 
-The HTML labs SONAPSE-FRACTAL, NEUROWEAVE-LAB, Two-Soma-Neuron-Lab, FLY-DIAMOND-NEXUS and ODDITY-LAB (Playwright bridges needed).
+SONAPSE-FRACTAL (click-driven experiment script) and Graft-brain (headless batch driver).
