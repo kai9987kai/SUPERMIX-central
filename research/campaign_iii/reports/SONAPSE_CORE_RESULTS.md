@@ -35,6 +35,24 @@ New seeds 61–113 (8). **Exploratory:** the endpoint is the best fitness in the
 | SX-004 imagination-assisted vs plain GA | −0.371 | [−0.812, −0.037] | 0.22 | Imagination made no difference on 4 / 8 seeds and hurt on 3 |
 | SX-001 morphology co-evolution vs controller-only | +0.081 | [−0.469, +0.650] | 0.79 | No effect |
 
+## Batch 2 (later on 2026-11-29)
+
+| Repository | Protocol | Outcome | Label |
+|---|---|---|---|
+| SONAPSE-CONNECTOME | suite EXP_001–018 at archived seed 42 | 1,621 fields identical. The only 32 differences are eigenvector centralities differing by ≤ 7×10⁻¹⁶ (float rounding). | Exact reproduction |
+| SONAPSE-CONNECTOME | same suite on 5 new seeds (101–505) | Of 10 recorded paired comparisons: **4 robust** (significant on 6/6 seeds, same sign): glutamate vs GABA activity (EXP_006), cortex vs subcortical (EXP_007), multimodal vs visual association (EXP_008), early vs late modularity (EXP_010). EXP_012 intact vs fast ablation keeps its sign but is significant on only 4/6. 3 comparisons flip sign across seeds. | Replicated (4); weakened (1); seed-dependent (3) |
+| SONAPSE-SCX | research experiments A–J, full | 8/10 identical. G and H differ only in storage benchmarks (file bytes, compression ratio, save/load seconds), which depend on library version and machine. | Exact reproduction of scientific content |
+| CORTEX-ECCNR | matched-budget primary on the **real FlyWire FAFB v783** subgraph (downloaded from Zenodo 10676866, hash-verified; topology hash `ea70dd96…` matches the archive, 256 nodes / 2,982 edges) | 79/83 outcome fields identical. 4 fields in one condition differ by < 0.4 % (floating-point run-to-run variation). **Task success 0 in every condition.** The fixed connectome has the best reward (−1.86); single-plastic, sequential-correction and parallel variants are no better. | Reproduced; plasticity **not supported** |
+| SONAPSE-ORIGIN | experimental suite A–V (n = 15 per condition) | 22 preregistered tests by the suite's own statistics: 13 supported, 9 falsified (e.g. R, dynamic precision weighting: d = −3.9, falsified; T, small-Φ irreducibility: p = 0.09, falsified). Several "supported" effects are implausibly large (S, synergy: d = 177), which indicates treatment and control are separable by construction rather than a learned effect. | Executed; **synthetic-by-construction caveat**. Not used for ranking. |
+
+Two driver errors in this batch were fixed and the jobs rerun:
+- ORIGIN: `--results .` emptied the fresh copy. The driver now refuses the repository root.
+- SCX: run as `sonapse_scx.cli`, because the package has no `__main__`.
+
+## Still not run
+
+- **Graft-brain** is blocked: it is a real-time interactive runtime (webcam, autosave server) with no batch experiment mode, so it needs a new headless driver.
+
 ## Not yet run (next window)
 
-SONAPSE-CONNECTOME, SONAPSE-SCX, SONAPSE-ORIGIN, Graft-brain (custom drivers needed); CORTEX-ECCNR (needs the FlyWire acquisition step); and the HTML labs SONAPSE-FRACTAL, NEUROWEAVE-LAB, Two-Soma-Neuron-Lab, FLY-DIAMOND-NEXUS and ODDITY-LAB (Playwright bridges needed).
+The HTML labs SONAPSE-FRACTAL, NEUROWEAVE-LAB, Two-Soma-Neuron-Lab, FLY-DIAMOND-NEXUS and ODDITY-LAB (Playwright bridges needed).
