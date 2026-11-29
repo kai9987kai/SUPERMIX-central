@@ -2,9 +2,9 @@
   "summary": {
     "repo": "Kai9987kai/NEXUS-CROSSRESEARCH",
     "remote_path": "campaign_iii",
-    "commit": "f9560389d64a6c503290311be9538e9bcb879d9f",
-    "compared": 193,
-    "matched": 193,
+    "commit": "5b1b958f42a60cbe8fe39a4c4cb465e01a4cba73",
+    "compared": 254,
+    "matched": 254,
     "mismatched": [],
     "local_only": [
       "genesis/standby_artefact_89002.json.bak",
@@ -225,7 +225,161 @@
       "repair/symbiosis_pilot_repo/src/sonapse_symbiosis/transfer/engine.py",
       "repair/symbiosis_pilot_repo/tests/test_lifecycle_and_security.py",
       "repair/symbiosis_pilot_repo/tests/test_protocols_and_adapters.py",
-      "repair/symbiosis_pilot_repo/tests/test_transfer_grafting_and_hallucination.py"
+      "repair/symbiosis_pilot_repo/tests/test_transfer_grafting_and_hallucination.py",
+      "supermix/antipode_primary_repo/.gitignore",
+      "supermix/antipode_primary_repo/CODE_OF_CONDUCT.md",
+      "supermix/antipode_primary_repo/LICENSE",
+      "supermix/antipode_primary_repo/README.md",
+      "supermix/antipode_primary_repo/SECURITY.md",
+      "supermix/antipode_primary_repo/THIRD_PARTY_NOTICES.md",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s101.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s101.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s202.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s202.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s303.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s303.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s404.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s404.pt.receipt.json",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s505.pt",
+      "supermix/antipode_primary_repo/checkpoints/primary/warmup_s505.pt.receipt.json",
+      "supermix/antipode_primary_repo/configs/experiment_budgets.json",
+      "supermix/antipode_primary_repo/configs/preregistered_primary.json",
+      "supermix/antipode_primary_repo/dashboard/data_bundle.js",
+      "supermix/antipode_primary_repo/dashboard/index.html",
+      "supermix/antipode_primary_repo/data/cached/uniprot_reviewed_cc_by_4.json",
+      "supermix/antipode_primary_repo/pyproject.toml",
+      "supermix/antipode_primary_repo/requirements-lock.txt",
+      "supermix/antipode_primary_repo/research/LEDGER.md",
+      "supermix/antipode_primary_repo/research/LIMITATIONS.md",
+      "supermix/antipode_primary_repo/research/PAPER.md",
+      "supermix/antipode_primary_repo/research/PROTOCOL.md",
+      "supermix/antipode_primary_repo/research/PROVENANCE.md",
+      "supermix/antipode_primary_repo/research/RESULTS.md",
+      "supermix/antipode_primary_repo/scripts/commit_review_batches.py",
+      "supermix/antipode_primary_repo/scripts/export_review_queues.py",
+      "supermix/antipode_primary_repo/scripts/generate_report_and_plots.py",
+      "supermix/antipode_primary_repo/scripts/run_ablations.py",
+      "supermix/antipode_primary_repo/scripts/run_pilot.py",
+      "supermix/antipode_primary_repo/scripts/run_primary.py",
+      "supermix/antipode_primary_repo/scripts/run_resume.py",
+      "supermix/antipode_primary_repo/scripts/run_smoke.py",
+      "supermix/antipode_primary_repo/scripts/serve_dashboard.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/adapters/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/adapters/symbiosis_bridge.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/core/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/core/checkpoint.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/core/tokenizer.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/evaluation/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/evaluation/metrics.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/evaluation/statistics.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/memory/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/memory/store.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/models/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/models/aether_non_diff.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/models/mimomix_antipode.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/steering/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/steering/engine.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/supervision/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/supervision/live_controller.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/tasks/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/tasks/generators.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/training/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/training/engine.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/training/losses.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/verifiers/__init__.py",
+      "supermix/antipode_primary_repo/src/supermix_antipode/verifiers/engine.py",
+      "supermix/antipode_primary_repo/tests/test_antipode_suite.py"
     ],
     "remote_only": []
   },
@@ -234,10 +388,10 @@
       "path": "BEST_SUPPORTED_MECHANISMS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "3bb185f29ba3319b6b8263e4da9da69fdb220e22599dcc576ddcec259c55bd9a",
+      "sha256": "f064dc6bf82e54a28d1da88bcf0ddf41ef7241cc2393f3e1dd5a39018d2c6010",
       "method": "git_blob_sha1",
-      "local_blob": "598ff285a210d2821a22824c7728a000d12e6ef6",
-      "remote": "598ff285a210d2821a22824c7728a000d12e6ef6",
+      "local_blob": "a6cb9c1f3ee3cdfd7fc68baaf35dc5f1e8d1cf32",
+      "remote": "a6cb9c1f3ee3cdfd7fc68baaf35dc5f1e8d1cf32",
       "match": true
     },
     {
@@ -278,6 +432,26 @@
       "method": "git_blob_sha1",
       "local_blob": "38be87ef7f43c0ab17d64cf2f9d183d7a43451b8",
       "remote": "38be87ef7f43c0ab17d64cf2f9d183d7a43451b8",
+      "match": true
+    },
+    {
+      "path": "REMOTE_CRYPTOGRAPHIC_INTEGRITY.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3567f9752da170dabadb3d89db57950c503b58bbd91e9802e0f9374b925a5654",
+      "method": "git_blob_sha1",
+      "local_blob": "a51f81f86e783337c5307f02548a53b909092d7c",
+      "remote": "a51f81f86e783337c5307f02548a53b909092d7c",
+      "match": true
+    },
+    {
+      "path": "SUPERMIX_BREADTH_RESULTS.md",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2bdbd4d62c7a7fc9153a041c3af7a0f90472318bd536af4bbcef700af7ce2005",
+      "method": "git_blob_sha1",
+      "local_blob": "91db9d29609346faa9250728a2573c4dc36a4d5f",
+      "remote": "91db9d29609346faa9250728a2573c4dc36a4d5f",
       "match": true
     },
     {
@@ -1065,30 +1239,30 @@
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.csv",
       "in_remote": true,
       "in_local": true,
-      "sha256": "b97b6f02c2cae73d1f476074ba6628d4c01b3f09701e2493521acb6a10a63fa6",
+      "sha256": "0fe140a5bf030c37243ee1624737e38aa0298c5f72a26cd3de8f366381172ee6",
       "method": "git_blob_sha1",
-      "local_blob": "bc166324e1f55c6d4e3482748b34a4ac27d76d2b",
-      "remote": "bc166324e1f55c6d4e3482748b34a4ac27d76d2b",
+      "local_blob": "4774877bae50bd8fe7c3f3cbcd473ef63a46352a",
+      "remote": "4774877bae50bd8fe7c3f3cbcd473ef63a46352a",
       "match": true
     },
     {
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "23737904426f36da1dff117a7b1b56a984f7cf8d72c50e3e78fb17934f234441",
+      "sha256": "8ec8a744a45eb170d93a2888385bb2e4f9f455d264703e1f206b74b76b00ffe2",
       "method": "git_blob_sha1",
-      "local_blob": "642292ffb1bf2644c537ac60ebe294ccff798f2c",
-      "remote": "642292ffb1bf2644c537ac60ebe294ccff798f2c",
+      "local_blob": "59712a01c1da4d93b7ee19fc649bc7e606b40a02",
+      "remote": "59712a01c1da4d93b7ee19fc649bc7e606b40a02",
       "match": true
     },
     {
       "path": "portfolio/coverage-summary.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "dbcf8d8dd74276b0c19fe2b1bce310160fea74080aa68d4d85e12475ec3e0c08",
+      "sha256": "54236df6adf44c6610fbc41d74140dbd8d1e23e63c64b30c3907f1d8c41fb48a",
       "method": "git_blob_sha1",
-      "local_blob": "d6e3c751e7b4a0172ab13093e307daff5bf6cf97",
-      "remote": "d6e3c751e7b4a0172ab13093e307daff5bf6cf97",
+      "local_blob": "beef85a2f205eec976cf83d2ed9ef96c4ceeca88",
+      "remote": "beef85a2f205eec976cf83d2ed9ef96c4ceeca88",
       "match": true
     },
     {
@@ -2589,6 +2763,1360 @@
       "method": "git_blob_sha1",
       "local_blob": "15a4b99e05b7e04f64f956497c32ec63ef189651",
       "remote": "15a4b99e05b7e04f64f956497c32ec63ef189651",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1201fe17ac0c5ad1699092f02ab4cd02fc703d1e186f800e074c8a0258957684",
+      "method": "git_blob_sha1",
+      "local_blob": "b7717acd37e4a34711d8e6dcbb86d550e7648fae",
+      "remote": "b7717acd37e4a34711d8e6dcbb86d550e7648fae",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/THIRD_PARTY_NOTICES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G1_pos_ordinary_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G2_pos_extra_data_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G3_corrected_sft_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G4_random_neg_ctrl_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G5_neg_contrastive_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G6_neg_curriculum_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G7_auto_verifier_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G8_antigravity_assist_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/primary_G9_steering_distill_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s101.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s101.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s202.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s202.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s303.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s303.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s404.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s404.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s505.pt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/checkpoints/primary/warmup_s505.pt.receipt.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/configs/experiment_budgets.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/configs/preregistered_primary.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/dashboard/data_bundle.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/dashboard/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/data/cached/uniprot_reviewed_cc_by_4.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/pyproject.toml",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/requirements-lock.txt",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/research/LEDGER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/research/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/research/PAPER.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/research/PROTOCOL.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/research/PROVENANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/research/RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_expanse_judgements_s101.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "14e067097544af86a099fbbf381e450b707ca50108e611ddf4d24dce0a1eaa1e",
+      "method": "git_blob_sha1",
+      "local_blob": "f8eea59a3d89c164465724cccb79c792172e124b",
+      "remote": "f8eea59a3d89c164465724cccb79c792172e124b",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_failure_memory_s101.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "22055c92e5c29d9afd43194f0e1d6cd04e216f89e6235cfb129cc8dbb5c0f9f5",
+      "method": "git_blob_sha1",
+      "local_blob": "79b7b9e527a31e27a5a855dc6fd3bbe286d92522",
+      "remote": "79b7b9e527a31e27a5a855dc6fd3bbe286d92522",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_seed_101.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3f109a5893b16d4b3fb487747e18d2e329a3528ed96c14aa3431f3ad20cf0437",
+      "method": "git_blob_sha1",
+      "local_blob": "57cb928f9c8e53205d050a77230dda7567c5a2a4",
+      "remote": "57cb928f9c8e53205d050a77230dda7567c5a2a4",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_seed_202.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0cfd229ab361be546c2a3cf54173a9b33c4e9e486bb078e1939ffbdc7261a65f",
+      "method": "git_blob_sha1",
+      "local_blob": "8d5f5f20b90528e4d492464674d93fb60e4c8d30",
+      "remote": "8d5f5f20b90528e4d492464674d93fb60e4c8d30",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_seed_303.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9f1d66720560507ae0242674e40dfc86fe41916dd63dcaef18e9e29b56fb71dd",
+      "method": "git_blob_sha1",
+      "local_blob": "b1acb6fabc613c741c81a9b0ceeac573ad6c6e46",
+      "remote": "b1acb6fabc613c741c81a9b0ceeac573ad6c6e46",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_seed_404.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9b0a23024d88e55a265205d4b5a35e5018d9e32d51e34f261a1a838d2b02c3d5",
+      "method": "git_blob_sha1",
+      "local_blob": "e86db72b98febfa17dbcda32160b1ef2702d9a67",
+      "remote": "e86db72b98febfa17dbcda32160b1ef2702d9a67",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_seed_505.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "6661b2c29c84094b1ca764b996c20aaccd762f460d505b9434457c3236074fa7",
+      "method": "git_blob_sha1",
+      "local_blob": "cb911eb32f74ce2002f61ee9b66b2ac721a6aa63",
+      "remote": "cb911eb32f74ce2002f61ee9b66b2ac721a6aa63",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_summary.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d0e746bd078d1ce078b4b65f5a190ca20e8092c2f4a9c40179a9a4caae839e6f",
+      "method": "git_blob_sha1",
+      "local_blob": "43b5c625acd1e2fe056824e1dd38fcf3f34a9ca4",
+      "remote": "43b5c625acd1e2fe056824e1dd38fcf3f34a9ca4",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/results/primary_symbiosis_negative_s101.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f40724ec4eef18ec273dfe573e87efa2270d1028fed5651a58acf8b6eab8423b",
+      "method": "git_blob_sha1",
+      "local_blob": "fa85cfd39bec4ab20b676c1d95dd66c7763b2506",
+      "remote": "fa85cfd39bec4ab20b676c1d95dd66c7763b2506",
+      "match": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/commit_review_batches.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/export_review_queues.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/generate_report_and_plots.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/run_ablations.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/run_pilot.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/run_primary.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/run_resume.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/run_smoke.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/scripts/serve_dashboard.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/adapters/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/adapters/symbiosis_bridge.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/core/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/core/checkpoint.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/core/tokenizer.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/evaluation/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/evaluation/metrics.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/evaluation/statistics.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/memory/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/memory/store.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/models/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/models/aether_non_diff.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/models/mimomix_antipode.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/steering/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/steering/engine.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/supervision/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/supervision/live_controller.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/tasks/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/tasks/generators.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/training/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/training/engine.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/training/losses.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/verifiers/__init__.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/src/supermix_antipode/verifiers/engine.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/antipode_primary_repo/tests/test_antipode_suite.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s11.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ad35476d6433838d97f00d0e72c5f72fd6dd329bbf87937e6c2b394be5e51411",
+      "method": "git_blob_sha1",
+      "local_blob": "7e4abfb22be81c9e3c723ba7d62fdbc4c0a0f356",
+      "remote": "7e4abfb22be81c9e3c723ba7d62fdbc4c0a0f356",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s11_runs/639ac9cf07098d2a/core.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b02937bbe15f7016165ec1a01dfc910524af5a3b2996aabc8495e702c9e2c7aa",
+      "method": "lfs_sha256",
+      "remote": "b02937bbe15f7016165ec1a01dfc910524af5a3b2996aabc8495e702c9e2c7aa",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s11_runs/639ac9cf07098d2a/metrics.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0167cdeefc08dc9778f1a0ec67129f2cf9ffa9dd94e200b59432a194d814bbd1",
+      "method": "git_blob_sha1",
+      "local_blob": "eee822120a40086daf1d80818ab5b1b5e2712a15",
+      "remote": "eee822120a40086daf1d80818ab5b1b5e2712a15",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s11_runs/cdcc0439b5c380d3/core.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "42fd9ce0a184fcb3d6314156d071c23f27aa9a501af7cc98f444f6a23fa30805",
+      "method": "lfs_sha256",
+      "remote": "42fd9ce0a184fcb3d6314156d071c23f27aa9a501af7cc98f444f6a23fa30805",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s11_runs/cdcc0439b5c380d3/metrics.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "cb9078e02b4d524c70a6d4e018826a1e180f79ba355f7d4a250701b77b7e9e7f",
+      "method": "git_blob_sha1",
+      "local_blob": "75a2d039b36d30a00b7fe23ba14f018a1efbe513",
+      "remote": "75a2d039b36d30a00b7fe23ba14f018a1efbe513",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s12.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b3d51708d2ccc9cb68a1f00df4ee23cb6bcfd84cc685ec2bc7ec2e3c36cc4535",
+      "method": "git_blob_sha1",
+      "local_blob": "e2ccd300a59d77ab2cd831bd0490302bc9d868be",
+      "remote": "e2ccd300a59d77ab2cd831bd0490302bc9d868be",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s12_runs/8b4dd4db72a5c27a/core.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "0df33afd061d6e13c132db1a30a5afbfe3ec1dcb10dca2b4b01c66bb3732d4ff",
+      "method": "lfs_sha256",
+      "remote": "0df33afd061d6e13c132db1a30a5afbfe3ec1dcb10dca2b4b01c66bb3732d4ff",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s12_runs/8b4dd4db72a5c27a/metrics.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "94665114fb34df3e0d8b8d36bbdc0f0a5352f016eede6f2826f738125838ec68",
+      "method": "git_blob_sha1",
+      "local_blob": "59768eb14a964ab9174e2fa8d2793f2c901ead1f",
+      "remote": "59768eb14a964ab9174e2fa8d2793f2c901ead1f",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s12_runs/bd68ae5e3c23ecac/core.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1e28d32dc8659ffc5055c9908f490ba71081860b96d543ac38322fa21c461bb4",
+      "method": "lfs_sha256",
+      "remote": "1e28d32dc8659ffc5055c9908f490ba71081860b96d543ac38322fa21c461bb4",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s12_runs/bd68ae5e3c23ecac/metrics.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7b5dd8ba64d75dbc0df434bedfb90c87b2bfce1e598ba2f2b0cd80517e8b0a71",
+      "method": "git_blob_sha1",
+      "local_blob": "831799573669e05dd72eee2577545359955dd9b2",
+      "remote": "831799573669e05dd72eee2577545359955dd9b2",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s13.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c1cd2baf075d7e38462e0c71af6fae8bb854b7daabb2ca9bfca06b49a8af077d",
+      "method": "git_blob_sha1",
+      "local_blob": "9e66e5e354772331e45dc193ef09daecc857d338",
+      "remote": "9e66e5e354772331e45dc193ef09daecc857d338",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s13_runs/79c0e65d72e50cff/core.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9a0c416a3a17801ba2cb7d8a9571f35e8e75c710d43f86852bf71acc7fc24a7c",
+      "method": "lfs_sha256",
+      "remote": "9a0c416a3a17801ba2cb7d8a9571f35e8e75c710d43f86852bf71acc7fc24a7c",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s13_runs/79c0e65d72e50cff/metrics.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3288183f19cfd327f5ad3fb5a50fc3dc3f503048effe8b1f65fd529963fc7e31",
+      "method": "git_blob_sha1",
+      "local_blob": "a717fa2b6dc623e4f60f678c2d3bce57cf15a174",
+      "remote": "a717fa2b6dc623e4f60f678c2d3bce57cf15a174",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s13_runs/e3b2c9a0d3b2b2d0/core.pt",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b19bd777cce28611850792115781ee79b2e604d7d8e3d0d4344246ead390f93f",
+      "method": "lfs_sha256",
+      "remote": "b19bd777cce28611850792115781ee79b2e604d7d8e3d0d4344246ead390f93f",
+      "match": true
+    },
+    {
+      "path": "supermix/expanse/rcns006_s13_runs/e3b2c9a0d3b2b2d0/metrics.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e15c30c87f0149912f19df04728957bfd2e81653c1d379f432f8cf88c6ff3ef0",
+      "method": "git_blob_sha1",
+      "local_blob": "3f5e8dcb2b5dfa0878cd9a29c6adef91f24e6901",
+      "remote": "3f5e8dcb2b5dfa0878cd9a29c6adef91f24e6901",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v100_scf_balanced.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f5dd1cffb3ff42bfa7083e624798e9d7166ff25d8984979fb604a08c51c81789",
+      "method": "git_blob_sha1",
+      "local_blob": "ed5578988dba45fa0f32df13eb773a9757a99f66",
+      "remote": "ed5578988dba45fa0f32df13eb773a9757a99f66",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v100_scf_balanced.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d5dc8e1221a1d1174e957f34104f0bbb36891d168c1d64e3cec11f86b4de249b",
+      "method": "git_blob_sha1",
+      "local_blob": "3f609d70c741f674d95a277b62254b62b0b9f9b6",
+      "remote": "3f609d70c741f674d95a277b62254b62b0b9f9b6",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v100_scf_balanced.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "76af29a7af4278ba8ce71e4d449f9e7778d6d1816923bb6d1f4828c3f85cb439",
+      "method": "git_blob_sha1",
+      "local_blob": "1a090bad23249d8f41095c6bb6cf0e8ee25639b1",
+      "remote": "1a090bad23249d8f41095c6bb6cf0e8ee25639b1",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v103_scf_synthesis.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "5b5e32123b713a5bd8849a700afb2ecad5bf94beff960612ff20f3dff5e42179",
+      "method": "git_blob_sha1",
+      "local_blob": "83e8eedaf917d47b37d77658e1cfcf900fbe006e",
+      "remote": "83e8eedaf917d47b37d77658e1cfcf900fbe006e",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v103_scf_synthesis.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "fd74dde1d30dbb255c56776b2247f2cb3f9ccded4c8ce1ba1ccfd46f77ddcf86",
+      "method": "git_blob_sha1",
+      "local_blob": "6bba3dda4bc428f15a25aa2927ab5c4c8ed06417",
+      "remote": "6bba3dda4bc428f15a25aa2927ab5c4c8ed06417",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v103_scf_synthesis.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "095ed9202187cea4104216f2de22b84b681d03dc24364162ebad68ad1157e6e3",
+      "method": "git_blob_sha1",
+      "local_blob": "749e851c9ca32fae1f39b1deb79b7c9cbd9dc016",
+      "remote": "749e851c9ca32fae1f39b1deb79b7c9cbd9dc016",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v80.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bc06be1dd72b2e365a8340a48bcfaa2322aee7b3757d9040c3f9d7ba5987d6c1",
+      "method": "git_blob_sha1",
+      "local_blob": "a3d4fdc4c7caccdba68bc195ce57296c69784333",
+      "remote": "a3d4fdc4c7caccdba68bc195ce57296c69784333",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v80.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "a895ab9bc4eb344728e2ad99e3bfaf5ab1995b516495db6fa63642e27d1867c4",
+      "method": "git_blob_sha1",
+      "local_blob": "afcf99fdff338c5cddeb5aa35afcbd8bf8e8866a",
+      "remote": "afcf99fdff338c5cddeb5aa35afcbd8bf8e8866a",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v80.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "975b7526c774ee7c30d24a7abd9248b24d0ad07fbf109cb14ec2960e9c2dfa6f",
+      "method": "git_blob_sha1",
+      "local_blob": "be7cbecbcca10bce60524a383409d432a7404b72",
+      "remote": "be7cbecbcca10bce60524a383409d432a7404b72",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v86.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7892db3bcf6a0bf9f45c5f86cb528539c833e2edb0b0714c4a5892f5319835ea",
+      "method": "git_blob_sha1",
+      "local_blob": "a16759c394fad2d1d71520703c615f2930a12b63",
+      "remote": "a16759c394fad2d1d71520703c615f2930a12b63",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v86.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ca8160b4b0590b7b6fcc05b315d75247fe62f7be27abf0c286df7fce32edc6c2",
+      "method": "git_blob_sha1",
+      "local_blob": "6204e4e324b0cbe609b2dacebedd50cf9e0e4c98",
+      "remote": "6204e4e324b0cbe609b2dacebedd50cf9e0e4c98",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v86.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8f0412abd086cbf9595b8412f5e7122a34e9befc5deb993d81668bce45a67ba7",
+      "method": "git_blob_sha1",
+      "local_blob": "f6e1e9801f56b44473c5ae6942c82e53d935a0e4",
+      "remote": "f6e1e9801f56b44473c5ae6942c82e53d935a0e4",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v87.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b28999c776d4b279ffe085b6f6fc2e7b8d338d13c8eb66c01a85346f65dd3df7",
+      "method": "git_blob_sha1",
+      "local_blob": "3a44dfb56ff03fdd8ed0eb2a7a5c2b49ceb4fe35",
+      "remote": "3a44dfb56ff03fdd8ed0eb2a7a5c2b49ceb4fe35",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v87.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bcfeafb4721ff4e17dccf4c1f35898fff93c2bfd58913550099b0fabc70a3feb",
+      "method": "git_blob_sha1",
+      "local_blob": "5a35a410850dab4a4a0d74be23a4176d3418546a",
+      "remote": "5a35a410850dab4a4a0d74be23a4176d3418546a",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v87.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3d8909197ca7341b4653520d73367d588d6343a637a26330bced18a433cd1963",
+      "method": "git_blob_sha1",
+      "local_blob": "ca7f282ef5137f7b95db75255cc688b85b8a7458",
+      "remote": "ca7f282ef5137f7b95db75255cc688b85b8a7458",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v88.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9486dbd04fa98b21428797d326a4fbbbf374e585575d634a09099eb807da23e9",
+      "method": "git_blob_sha1",
+      "local_blob": "94b97a1927b297b939f375438e1afaf03c9f970f",
+      "remote": "94b97a1927b297b939f375438e1afaf03c9f970f",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v88.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "589a08b902694a377aaf3906f91321f8e1ec540ab4a3dd6c03cd438f5f8f43ce",
+      "method": "git_blob_sha1",
+      "local_blob": "2de96f779736622f0881eb2790552a68759a89f1",
+      "remote": "2de96f779736622f0881eb2790552a68759a89f1",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v88.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "3913c0875e18c22dd0f37aa21aa5c401d30ff85de3fca4cf056a6379b4e06988",
+      "method": "git_blob_sha1",
+      "local_blob": "75854833cf85b4b21d195a4e6cdbdb30a61b1239",
+      "remote": "75854833cf85b4b21d195a4e6cdbdb30a61b1239",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v89.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4a6c1bce87f0e3fd4d3cfe7d1b244c86c83c216e195b82c2b612600326ffef69",
+      "method": "git_blob_sha1",
+      "local_blob": "381cbb5b85ad454484435cfcfeccd7b41ab94def",
+      "remote": "381cbb5b85ad454484435cfcfeccd7b41ab94def",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v89.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1423c5acf7fdb353399e99cab8d076dbfd56e9263a0dd38f3b341bf66c8618a8",
+      "method": "git_blob_sha1",
+      "local_blob": "46a3b1eff972ceaa5d7a9f092ca492880426dee6",
+      "remote": "46a3b1eff972ceaa5d7a9f092ca492880426dee6",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v89.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "debde1dfcaf49861dceef9aaf64165de5e5e4c9de203043e522110986be1b34d",
+      "method": "git_blob_sha1",
+      "local_blob": "31719a6c5391b2cb1a102161709c38ccf9781030",
+      "remote": "31719a6c5391b2cb1a102161709c38ccf9781030",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_cns_connectome.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b05d1ad3fc5b8fe77c31e1cd5fa7a3304fa71426eb06a3bdc17109aadd08ce77",
+      "method": "git_blob_sha1",
+      "local_blob": "048bd4ca9153b36da1f6c4979c6df6cc66726c59",
+      "remote": "048bd4ca9153b36da1f6c4979c6df6cc66726c59",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_cns_connectome.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "7d8285543d464c8fa78f3bf34137de27d116c2cee1a76c54953ad633fff82b5c",
+      "method": "git_blob_sha1",
+      "local_blob": "af97ce09e6e4d088d4ccf0f0e5a4fedbbeaea15b",
+      "remote": "af97ce09e6e4d088d4ccf0f0e5a4fedbbeaea15b",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_cns_connectome.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "df25061b295aa5c81596122547a23bed7fa3eb8bdd5a1cbc7ac5e7ec16c381c3",
+      "method": "git_blob_sha1",
+      "local_blob": "4516c9c4420ad32a03e7e95f04ee092e4801eb83",
+      "remote": "4516c9c4420ad32a03e7e95f04ee092e4801eb83",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_cns_rewired.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bcdfcbf46972c175bf4dab658471a29ba76127f17b05499397699c49a45570bf",
+      "method": "git_blob_sha1",
+      "local_blob": "d47d4ac224e79af27cf26de675be4b8117b7c942",
+      "remote": "d47d4ac224e79af27cf26de675be4b8117b7c942",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_cns_rewired.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "36516de66b1ab2dbf05a93f39674d30ef0b539ba22f77df11da6728f727f17e4",
+      "method": "git_blob_sha1",
+      "local_blob": "9afdf456bb9e7c0d7e567b16bf1699469c510f0f",
+      "remote": "9afdf456bb9e7c0d7e567b16bf1699469c510f0f",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_cns_rewired.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "10bca30c9316fd13fa0747dd9c1d89eae9e8a234a4dc5f17830674b1c589c790",
+      "method": "git_blob_sha1",
+      "local_blob": "8fabc9de656971c6fc32e62d36668d1b24297e7b",
+      "remote": "8fabc9de656971c6fc32e62d36668d1b24297e7b",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_control.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "62e06f33639a8cbe41ebff6efb437a4fa1a453b247598872ee130de696ba5a66",
+      "method": "git_blob_sha1",
+      "local_blob": "5384dbaa03737c850468035ddeb7e1c7979b1f57",
+      "remote": "5384dbaa03737c850468035ddeb7e1c7979b1f57",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_control.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c659bea8ebfa2ce7b2e9f00eac81bb5e49270dd4645f0ba1e06c33d2a2c4f45b",
+      "method": "git_blob_sha1",
+      "local_blob": "fbab48939d5153d83b0ee1329a1cce87a998f7f5",
+      "remote": "fbab48939d5153d83b0ee1329a1cce87a998f7f5",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v91_control.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bd833f0c8bc5feaa3392106b549eb1a91f64277b726da13ae2a27e70f826e2e2",
+      "method": "git_blob_sha1",
+      "local_blob": "7147c76c7f07eae2d494c65c4a5af2451b40e199",
+      "remote": "7147c76c7f07eae2d494c65c4a5af2451b40e199",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v93_neurogenesis.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "e8558f1d9a01fc2363741877ef3a5c907591ec92d0bf05283c41519d7a30f3af",
+      "method": "git_blob_sha1",
+      "local_blob": "64d2f30adb3d8d1afd64cb569ce4be9b0cd878c1",
+      "remote": "64d2f30adb3d8d1afd64cb569ce4be9b0cd878c1",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v93_neurogenesis.native_receipt.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "934a318791b772bb459b35c79242ef3c21ef958cc0f1e32eb32623e9cd0e131e",
+      "method": "git_blob_sha1",
+      "local_blob": "4a58fc5a928e74b804f262922bcaa55e0d57a20a",
+      "remote": "4a58fc5a928e74b804f262922bcaa55e0d57a20a",
+      "match": true
+    },
+    {
+      "path": "supermix/lineage/v93_neurogenesis.replies.jsonl",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c7bfc0d49116db584754e7481c595f2d83595562748ff67f7d96d60c877278bd",
+      "method": "git_blob_sha1",
+      "local_blob": "1b74bed0a4387c4cdf8ca74d58adeebba4419200",
+      "remote": "1b74bed0a4387c4cdf8ca74d58adeebba4419200",
+      "match": true
+    },
+    {
+      "path": "supermix/supermix_effects.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "08ee3147da45452616449787a778984c3a248828e60aa3cdaa422b55b90f0f40",
+      "method": "git_blob_sha1",
+      "local_blob": "2e4a6c2783dbc1f7d266874aa5d58e08d6eb5d26",
+      "remote": "2e4a6c2783dbc1f7d266874aa5d58e08d6eb5d26",
       "match": true
     },
     {
