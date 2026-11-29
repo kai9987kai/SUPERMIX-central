@@ -1,0 +1,10 @@
+{
+ "id": "R-CNS-006",
+ "sha256": "8efd34ab24cb428dc83b79f65e644edda16a3087a5f94fe0749af9b3eb4a72ea",
+ "locked_utc": "2026-11-29T20:13:27+00:00",
+ "git": {
+  "commit": "33e38a279c86bccdb1e5680f15f193d61a3f71cb",
+  "dirty": true
+ },
+ "file": "R-CNS-006.json"
+}

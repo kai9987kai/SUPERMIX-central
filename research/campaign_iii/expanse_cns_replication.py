@@ -1,8 +1,8 @@
 """Campaign III study X1: independent-seed replication of a locked Supermix-Expanse-v2 CNS-lab hypothesis.
 
-Runs the unmodified native `expanse/cns_lab/run_lab.py` for every arm of one locked hypothesis on ONE new seed
-(seeds outside the locked panel {1,2,3,4}; the lab marks such runs `unlocked`, protocol bytes are otherwise the
-locked ones). Frozen v3 trunk SHA-256 is checked against the value recorded in the historical locked runs.
+Runs the unmodified native `expanse/cns_lab/run_lab.py` for every arm of one LOCKED hypothesis on one seed of its
+panel. For replication, R-CNS-006 is H-CNS-006 copied byte-for-byte except id, notes and a new seed panel (11,12,13),
+locked with the lab's own `prereg.py lock` before any run (the native lab refuses unlocked full runs). Frozen v3 trunk SHA-256 is checked against the value recorded in the historical locked runs.
 Primary (fixed before running): the hypothesis' own primary metric and direction (val_nats_per_char_pooled,
 lower is better), treatment arm minus control arm, paired by seed.
 """
@@ -36,8 +36,8 @@ def main():
         raise SystemExit(f"pin mismatch rev={rev} trunk={h.hexdigest()}")
     lab = a.repo / "expanse/cns_lab"
     hyp = json.loads((lab / "hypotheses" / f"{a.hypothesis}.json").read_text())
-    if a.seed in hyp["seeds"]:
-        raise SystemExit("seed belongs to the locked panel; replication must use new seeds")
+    if a.seed not in hyp["seeds"] or not (lab / "hypotheses" / f"{a.hypothesis}.lock.json").exists():
+        raise SystemExit("seed must belong to a LOCKED hypothesis panel (the native lab refuses unlocked full runs)")
     runs_dir = a.output.parent / f"{a.output.stem}_runs"
     rows = []
     arms = [hyp["treatment_arm"], hyp["control_arm"]]
@@ -46,7 +46,7 @@ def main():
     for arm in arms:
         t0 = time.perf_counter()
         p = subprocess.run([sys.executable, "run_lab.py", "--hypothesis", a.hypothesis, "--arm", arm, "--seed", str(a.seed),
-                            "--threads", str(a.threads), "--unlocked", "--runs", str(runs_dir)],
+                            "--threads", str(a.threads), "--runs", str(runs_dir)],
                            cwd=lab, capture_output=True, text=True)
         if p.returncode:
             raise SystemExit(f"{arm} failed: {p.stderr[-2000:]}")
