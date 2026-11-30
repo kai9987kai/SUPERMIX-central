@@ -51,7 +51,7 @@ Two driver errors in this batch were fixed and the jobs rerun:
 
 ## Still not run
 
-- **Graft-brain** is blocked: it is a real-time interactive runtime (webcam, autosave server) with no batch experiment mode, so it needs a new headless driver.
+- Graft-brain: see the 2026-11-30 section below. Correction to the earlier entry: it does have a headless `train` mode.
 
 ## Browser laboratories (headless research bridge)
 
@@ -64,8 +64,16 @@ Two driver errors in this batch were fixed and the jobs rerun:
 | Two-Soma-Neuron-Lab | `evaluateSeed`, default recall task. Point vs dual-soma vs open vs DSAG neurons. Seeds 1–3 (page default) plus 20 new seeds. | No architecture differs from point neurons: dual −1.5 pp [−3.4, +0.3], open −0.6 [−2.8, +1.8], DSAG +0.2 [−2.3, +2.4] held-out; stress accuracy likewise null. | **Null** (dual soma not supported) |
 | NEUROWEAVE-LAB | its own 8-seed paired replication and 7-topology × 4-seed assay (default config, seed 4242; the bridge's seed override did not apply) | All arms and all topologies at **chance (≈ 50 %)** on the default task. Deltas are ±0.6 pp. | Default config does not learn; no mechanism evidence |
 
-**SONAPSE-FRACTAL** is not run. Its embodied world sits inside a closure with no exposed state or benchmark, so measuring it needs a click-driven experiment script.
+SONAPSE-FRACTAL: see the 2026-11-30 section below.
+
+## Graft-brain and SONAPSE-FRACTAL (2026-11-30)
+
+| Study | Design | Result | Label |
+|---|---|---|---|
+| Graft-brain: resumed vs fresh | Native headless `Simulation`. The repository's committed trained checkpoint (saved at step 15,926; the original is never written) is continued for 6,000 steps, vs a fresh brain with the same 8 grafted proxy connectomes. World seeds 1–3, auto curriculum, 12 episodes per run. | The **resumed state earns higher episode return on all 3 seeds**: +1.40, +1.12, +1.37 (mean +1.30). Success is rare in every arm (≈ 1/12 episodes; the rest time out). | **Validated (3/3 seeds)**: historical training transfers. These are training-curriculum episodes, not a held-out set. |
+| Graft-brain: 8-connectome graft vs single | Fresh 8-proxy graft vs fresh single `proxy:flywire`, same seeds and steps | Return difference +1.37, +0.37, −1.07 (mean +0.22); success identical | **Not supported**: grafting 8 connectomes adds nothing measurable. |
+| SONAPSE-FRACTAL | Click-driven bridge, lab's own controls. Default hybrid brain vs plasticity off vs random-sparse topology. 10 deterministic worlds (seed 9987 + 7919k), 6,000 agent ticks. | Every arm gathers ≈ 0 items and finds 0/6 beacons (one no-plasticity run found 1). Reward −4.45 / −4.46 / −4.25. The agent moves (≈ 1,050–1,270 units). Plasticity off is no worse. | **The default agent does not forage**, so there is no mechanism evidence. The lab's plasticity counter also keeps incrementing when the plasticity rate is set to 0. |
 
 ## Not yet run (next window)
 
-SONAPSE-FRACTAL (click-driven experiment script) and Graft-brain (headless batch driver).
+All SONAPSE core repositories now have at least one native experiment.

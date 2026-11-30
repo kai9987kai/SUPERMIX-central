@@ -2,9 +2,9 @@
   "summary": {
     "repo": "Kai9987kai/NEXUS-CROSSRESEARCH",
     "remote_path": "campaign_iii",
-    "commit": "2fbe26193ea4550daf6bb2d6b563714dac820f6f",
-    "compared": 453,
-    "matched": 453,
+    "commit": "385a2e242337c2f72cd71d04193a99757c3c9156",
+    "compared": 463,
+    "matched": 463,
     "mismatched": [],
     "local_only": [
       "genesis/standby_artefact_89002.json.bak",
@@ -4961,10 +4961,10 @@
       "path": "BEST_SUPPORTED_MECHANISMS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "13eb21ff083847d8afc2a851b757981bda7fedab8d865e49119a637185c49c4d",
+      "sha256": "8b26efa9246ab2ee3d6f1be065f0a8b3bcdc5045756ec4a6dea5dc325b428e88",
       "method": "git_blob_sha1",
-      "local_blob": "f48448e6d6cbdd8729d72008bc4ab53affab896a",
-      "remote": "f48448e6d6cbdd8729d72008bc4ab53affab896a",
+      "local_blob": "84ece2a7dede13a9423273a457b20c2a9ca448c8",
+      "remote": "84ece2a7dede13a9423273a457b20c2a9ca448c8",
       "match": true
     },
     {
@@ -5011,20 +5011,20 @@
       "path": "REMOTE_CRYPTOGRAPHIC_INTEGRITY.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "5d13a0d154a5c5135f806af2944d6d31481e2ad95a79789dbd43cf220cc36e8e",
+      "sha256": "87375bf0122a9ee943efbbb3368c258564038d7e752f61436969239b0f88409a",
       "method": "git_blob_sha1",
-      "local_blob": "7afa795b605e9b6accc06e8b27b5d9ddc212543b",
-      "remote": "7afa795b605e9b6accc06e8b27b5d9ddc212543b",
+      "local_blob": "5646ff041acc5dca9e893ee399da6aa8b94f6405",
+      "remote": "5646ff041acc5dca9e893ee399da6aa8b94f6405",
       "match": true
     },
     {
       "path": "SONAPSE_CORE_RESULTS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "c8b8427ea5beb221a067bc42673e7517fa2c6ef1661a6db9000fe05d1a48ad58",
+      "sha256": "570bf9db96e174a2c1a9285f242022ba5f89db40d8e837607fc78747cc3b17bf",
       "method": "git_blob_sha1",
-      "local_blob": "98b9016389a8f656659932d41782fd4fb6c985b6",
-      "remote": "98b9016389a8f656659932d41782fd4fb6c985b6",
+      "local_blob": "0527eb12eaddce5f7b77e629150143f304f32126",
+      "remote": "0527eb12eaddce5f7b77e629150143f304f32126",
       "match": true
     },
     {
@@ -5822,30 +5822,30 @@
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.csv",
       "in_remote": true,
       "in_local": true,
-      "sha256": "e559d5f1c3a47a203535169b750c985794c27ec7427831ead08dcdb6ff5c08a5",
+      "sha256": "1367edb9deb438d21a83653b21cca11709e2ac258f11159aad75ac6eca739b10",
       "method": "git_blob_sha1",
-      "local_blob": "31e5f2158edd9bd6776c2948a1b949affcf1b774",
-      "remote": "31e5f2158edd9bd6776c2948a1b949affcf1b774",
+      "local_blob": "481a19368eddafd0582de8be02096d70f062af53",
+      "remote": "481a19368eddafd0582de8be02096d70f062af53",
       "match": true
     },
     {
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "60e787674d2e44629409deb1493dde1d2e71fd727a0550b808a5d9685c05c482",
+      "sha256": "0ea6fb4f83ffc05f5c4d46247d70499cd66e1dbf2774399bb093c9d32b7948b5",
       "method": "git_blob_sha1",
-      "local_blob": "8a9c4d1f8146b118d9ecf2021b960086cdde4a75",
-      "remote": "8a9c4d1f8146b118d9ecf2021b960086cdde4a75",
+      "local_blob": "b7d9411182546e7e770d5c213a4a8f79614e7cf1",
+      "remote": "b7d9411182546e7e770d5c213a4a8f79614e7cf1",
       "match": true
     },
     {
       "path": "portfolio/coverage-summary.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "d132816c8b917dc195dd6001047ce08221dd745b2661abac07a28958f9f5af93",
+      "sha256": "43d4c15a524f5c092495633c292b7ffae073082810fcd2ea1d6c32eaf53a37c9",
       "method": "git_blob_sha1",
-      "local_blob": "9bef026aeb11e057857fb80d4532888787d7c7bb",
-      "remote": "9bef026aeb11e057857fb80d4532888787d7c7bb",
+      "local_blob": "66368b2d879b5c7ac2ac0374da3169dd19d46b45",
+      "remote": "66368b2d879b5c7ac2ac0374da3169dd19d46b45",
       "match": true
     },
     {
@@ -16943,6 +16943,96 @@
       "in_local": true
     },
     {
+      "path": "sonapse/graftbrain/fresh1_s1.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "238c7fe8b02953d945a9b5f1a5e19161b24012d143147e81a604f5316d6b11d4",
+      "method": "git_blob_sha1",
+      "local_blob": "39bd7e05cee9981b18411166a2bc835f0a1f2402",
+      "remote": "39bd7e05cee9981b18411166a2bc835f0a1f2402",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/fresh1_s2.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "56617b4cdca8c8e47e54f0837ee6f72c7bb0f784d808ed67f5da44d2d53d228b",
+      "method": "git_blob_sha1",
+      "local_blob": "47bcc98b2b413a290c74e416ce34da50f0170e9f",
+      "remote": "47bcc98b2b413a290c74e416ce34da50f0170e9f",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/fresh1_s3.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "658b3df734d14eb00345cf16e0ef308973f2b31707eccce66ea8762d7978d58b",
+      "method": "git_blob_sha1",
+      "local_blob": "1164c1d7c33f6bc11c07650cd22b476d0c324d0e",
+      "remote": "1164c1d7c33f6bc11c07650cd22b476d0c324d0e",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/fresh8_s1.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "4e90debf92e68c9337ea46238b54e99376a0b7bc036e258b6acf267517df5fbf",
+      "method": "git_blob_sha1",
+      "local_blob": "2f0fd61e217f69ee935a1a79dc9b70ceac8b35f0",
+      "remote": "2f0fd61e217f69ee935a1a79dc9b70ceac8b35f0",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/fresh8_s2.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f075b704a3fbb5ec0667cb3aaab399f46576d830cd0fb3961a8c8542140f53aa",
+      "method": "git_blob_sha1",
+      "local_blob": "974c0aee35502f5aaae1ccd751df39dd03fa45bd",
+      "remote": "974c0aee35502f5aaae1ccd751df39dd03fa45bd",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/fresh8_s3.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "cc9f45a3e8bcb0f0f2b725233233c7817c4a17fdc01ca67fd2a9fb95f6936433",
+      "method": "git_blob_sha1",
+      "local_blob": "03a3a6676f63d502f9b316f6d1f027f677987965",
+      "remote": "03a3a6676f63d502f9b316f6d1f027f677987965",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/resumed_s1.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "479382e78b552c630894cfce456d0fb08bc79446da567c41d93eb0896b0f05e9",
+      "method": "git_blob_sha1",
+      "local_blob": "b1c294222335679f7f165b3e901f695d90fbf27f",
+      "remote": "b1c294222335679f7f165b3e901f695d90fbf27f",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/resumed_s2.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "fa875b1e523efc9a1d01117b84cd96c837c0e34ebbaca7051da03515f140200a",
+      "method": "git_blob_sha1",
+      "local_blob": "b52ffba4eca8da1228068a6d7cc8537fa8bf4d2c",
+      "remote": "b52ffba4eca8da1228068a6d7cc8537fa8bf4d2c",
+      "match": true
+    },
+    {
+      "path": "sonapse/graftbrain/resumed_s3.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "ed10c9229fd3411490ca204085a1b45313b9747261296caeff94f86dad761817",
+      "method": "git_blob_sha1",
+      "local_blob": "6ae28a89e53259e4c4eab2d41f95621301a71ebd",
+      "remote": "6ae28a89e53259e4c4eab2d41f95621301a71ebd",
+      "match": true
+    },
+    {
       "path": "sonapse/labs/flydiamond_archived.json",
       "in_remote": true,
       "in_local": true,
@@ -18371,6 +18461,16 @@
       "path": "sonapse/labs/flydiamond_new_repo/malecns/tests/testthat/test-xyz.R",
       "in_remote": false,
       "in_local": true
+    },
+    {
+      "path": "sonapse/labs/fractal.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "2375ebe526049aa606b39d3e98e590bc546580db865756a2d3572e87cc088f72",
+      "method": "git_blob_sha1",
+      "local_blob": "ea94e6664fb4ecb774e307df67a4353875c909db",
+      "remote": "ea94e6664fb4ecb774e307df67a4353875c909db",
+      "match": true
     },
     {
       "path": "sonapse/labs/neuroweave_lab.json",
