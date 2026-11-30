@@ -70,8 +70,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "CORTEX-ECCNR",
@@ -142,8 +143,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "EcoSim",
@@ -152,23 +154,22 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "Python (9 files; classes: SimulationConfig, Traits, Agent, EcoSimulation)",
   "mechanisms_extracted": 3,
-  "audit_blocker": "native entry module exits without doing any work; correct experiment entry point still to be identified",
+  "audit_blocker": "",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 6,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 20.3,
+  "measured_seconds": 147.5,
   "independently_replicated": true,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "native entry module exits without doing any work; correct experiment entry point still to be identified"
+  "execution_status": "scientific_execution_complete",
+  "extended_status": "not_started"
  },
  {
   "repository": "EnviroGen",
@@ -191,8 +192,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "ecosystem simulator library (run_batch needs ScenarioConfig objects); no learning endpoint"
  },
  {
   "repository": "Envo-agent-os",
@@ -206,16 +208,16 @@
   "historical_records": 2,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 0.0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -239,8 +241,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); turtle GUI scripts plus a browser game"
  },
  {
   "repository": "EvolvedNeuralNetworks",
@@ -303,18 +306,17 @@
   "historical_records": 43,
   "checkpoints": 0,
   "scientific_eligibility": "not_eligible_or_unknown",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 0.0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "COBOL-first ecological evidence engine; no COBOL compiler installed"
+  "execution_status": "scientific_pilot_only",
+  "extended_status": "not_started"
  },
  {
   "repository": "File-SorterAgent",
@@ -510,8 +512,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "Interactive-heart",
@@ -709,8 +712,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "Neural-network-animation",
@@ -758,8 +762,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); runTests() is a software self-test"
  },
  {
   "repository": "Neuro-Visual-Synth-Lab",
@@ -782,8 +787,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "NeuroBoxingSimulator",
@@ -914,23 +920,22 @@
   "registry_disposition": "shared_research",
   "audited_architecture": "Python (75 files; classes: CognitivePipelineProtocol, CognitivePipeline, EventBus, GovernanceManager, CrosswireSafetyContractVerifier)",
   "mechanisms_extracted": 16,
-  "audit_blocker": "native entry module exits without doing any work; correct experiment entry point still to be identified",
+  "audit_blocker": "",
   "historical_status": "historical_research_recovered",
   "historical_records": 3,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 15.9,
+  "measured_seconds": 186.8,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "native entry module exits without doing any work; correct experiment entry point still to be identified"
+  "execution_status": "scientific_execution_complete",
+  "extended_status": "not_started"
  },
  {
   "repository": "OpenCad",
@@ -1078,8 +1083,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "Quantum-Nexus-Advanced-Neural-Interface-Simulation",
@@ -1201,8 +1207,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "scribble-diffusion",
@@ -1397,8 +1404,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); nexusmind framework with an API server; no experiment protocol"
  },
  {
   "repository": "UnityScripts",
@@ -1471,8 +1479,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "3d-animal-simulator-Hybrid-Agent",
@@ -1495,8 +1504,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); experimentEndpoint is a readout of the live world"
  },
  {
   "repository": "Adaptive-Brain-Stim-Lab",
@@ -1569,8 +1579,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); runLesionSignal is a single lesion toggle"
  },
  {
   "repository": "Bio-experiments",
@@ -1618,8 +1629,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); window.bioLab exposes section state only"
  },
  {
   "repository": "CausalTrace-Lab",
@@ -1633,16 +1645,16 @@
   "historical_records": 1,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 19.3,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -1652,23 +1664,22 @@
   "registry_disposition": "analysis_instrument",
   "audited_architecture": "Python (1 files; classes: CausewayHandler)",
   "mechanisms_extracted": 6,
-  "audit_blocker": "web-server workbench only (tools/serve.py); no batch experiment mode",
+  "audit_blocker": "",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 14.0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "web-server workbench only (tools/serve.py); no batch experiment mode"
+  "execution_status": "scientific_pilot_only",
+  "extended_status": "not_started"
  },
  {
   "repository": "Combined-Agents",
@@ -1691,8 +1702,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); evaluateWorldPressure is a live readout"
  },
  {
   "repository": "COUNTERFORM",
@@ -1730,7 +1742,7 @@
   "historical_records": 1,
   "checkpoints": 0,
   "scientific_eligibility": "not_eligible_or_unknown",
-  "genuine_runs": 1,
+  "genuine_runs": 2,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
@@ -1739,7 +1751,7 @@
   "verified_native_steps": 0,
   "measured_seconds": 8.0,
   "independently_replicated": false,
-  "execution_status": "scientific_pilot_only",
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -1754,16 +1766,16 @@
   "historical_records": 2,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
-  "failed_runs": 0,
+  "failed_runs": 3,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 46.9,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -1787,8 +1799,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "real-time TF.js artificial-life sandbox; runMetaEvolution drives the live canvas with no defined protocol, control arm or endpoint (source scan)"
  },
  {
   "repository": "Evo-OMEGA",
@@ -1931,8 +1944,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "Hyper-EvoBlob-Simulation",
@@ -1955,8 +1969,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "MEMORY-CARRIER-OBSERVATORY",
@@ -1970,18 +1985,17 @@
   "historical_records": 1,
   "checkpoints": 0,
   "scientific_eligibility": "not_eligible_or_unknown",
-  "genuine_runs": 0,
+  "genuine_runs": 2,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 9.9,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "browser JS research lab (trains toy cohort, carrier removals) with no exposed API; needs a headless bridge"
+  "execution_status": "scientific_execution_complete",
+  "extended_status": "not_started"
  },
  {
   "repository": "MindScapes",
@@ -2020,16 +2034,16 @@
   "historical_records": 14,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 10.3,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -2077,8 +2091,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "Neuraword",
@@ -2101,8 +2116,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "Neuro-Forge",
@@ -2224,8 +2240,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); window.__neurofusion exposes a live sim object only"
  },
  {
   "repository": "NEUROHIVE",
@@ -2234,23 +2251,22 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "Python (4 files; classes: Agent, Task, Hive, NeuroHiveSimulation, NeuroHiveApp)",
   "mechanisms_extracted": 2,
-  "audit_blocker": "GUI/web live twin with no batch arguments; needs a headless driver",
+  "audit_blocker": "",
   "historical_status": "historical_research_recovered",
   "historical_records": 1,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 1,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 16.4,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "GUI/web live twin with no batch arguments; needs a headless driver"
+  "execution_status": "scientific_execution_complete",
+  "extended_status": "not_started"
  },
  {
   "repository": "NeuroPulse-CableLab",
@@ -2298,7 +2314,7 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "training_not_applicable",
   "extended_status": "not_started",
   "disposition_reason": "documentation-only design programme (23 Markdown files, no implementation)"
  },
@@ -2701,16 +2717,16 @@
   "historical_records": 7,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 7.8,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -2783,8 +2799,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); runExperimentStep advances an open-ended generation loop"
  },
  {
   "repository": "ChatBot-Trainer",
@@ -2807,8 +2824,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "interactive sandbox: state can be stepped or read, but no defined protocol, control arm or endpoint to evaluate (source scan); evaluate() scores a user-built chatbot"
  },
  {
   "repository": "CIFAR-100",
@@ -2822,18 +2840,17 @@
   "historical_records": 4,
   "checkpoints": 22,
   "scientific_eligibility": "not_eligible_or_unknown",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 956.0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "browser ONNX demo plus hybrid_training/train_hybrid.py; repo commits a full venv (40k files); real training needs the CIFAR-100 dataset and a scheduled GPU/CPU budget"
+  "execution_status": "scientific_pilot_only",
+  "extended_status": "not_started"
  },
  {
   "repository": "Hybrid-Intel-Studio",
@@ -2872,16 +2889,16 @@
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 9.1,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -2905,8 +2922,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-page visual/animation with no experiment function, seeded protocol or measured endpoint (source scan)"
  },
  {
   "repository": "NexusSearch",
@@ -3160,23 +3178,22 @@
   "registry_disposition": "core_research",
   "audited_architecture": "Python (63 files; classes: Runner, _Storage, _Unpickler, BPETokenizer, V2Config)",
   "mechanisms_extracted": 10,
-  "audit_blocker": "not yet attempted; v1 checkpoint 599 MB on HF",
+  "audit_blocker": "",
   "historical_status": "historical_research_recovered",
   "historical_records": 6,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 1,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 0.0,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "not yet attempted; v1 checkpoint 599 MB on HF"
+  "execution_status": "scientific_pilot_only",
+  "extended_status": "not_started"
  },
  {
   "repository": "Supermix-Expanse-v2",
@@ -3190,14 +3207,14 @@
   "historical_records": 134,
   "checkpoints": 1,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 3,
+  "genuine_runs": 4,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 7,
   "pending_runs": 0,
   "verified_native_steps": 1500,
-  "measured_seconds": 6526.8,
+  "measured_seconds": 9013.8,
   "independently_replicated": true,
   "execution_status": "scientific_execution_complete",
   "extended_status": "extended_started"
@@ -3432,23 +3449,22 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "C++17 sandbox needs a C++ compiler; none installed (CMake only)",
+  "audit_blocker": "",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 14.2,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "C++17 sandbox needs a C++ compiler; none installed (CMake only)"
+  "execution_status": "scientific_pilot_only",
+  "extended_status": "not_started"
  },
  {
   "repository": "DNA-Helix",
@@ -3807,23 +3823,22 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "browser-only JS lab with no exposed experiment API; needs a click-driven bridge like SONAPSE-FRACTAL",
+  "audit_blocker": "",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 15.7,
   "independently_replicated": false,
-  "execution_status": "blocked_with_documented_reason",
-  "extended_status": "not_started",
-  "disposition_reason": "browser-only JS lab with no exposed experiment API; needs a click-driven bridge like SONAPSE-FRACTAL"
+  "execution_status": "scientific_execution_complete",
+  "extended_status": "not_started"
  },
  {
   "repository": "Multidisciplinary-Data-Analysis",

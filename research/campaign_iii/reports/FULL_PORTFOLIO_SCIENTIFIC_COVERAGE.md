@@ -1,16 +1,16 @@
-# Full portfolio scientific coverage — status 2026-11-30
+# Full portfolio scientific coverage — status 2026-11-30 (after blocked-repository pass)
 
 **Every one of the 173 non-unrelated repositories now has a source-based disposition** (file tree + README reviewed; reason recorded in `research/campaign_iii/portfolio_overrides.json`). Per-repository rows are in `REPOSITORY_EVIDENCE_COMPLETION.csv/.json`.
 
 | Status (173 repositories) | Count |
 |---|---|
-| Scientific execution complete (≥ 2 genuine native runs) | 25 |
-| Scientific pilot (1 genuine native run) | 18 |
-| Training not applicable (tools, games, UI, websites, documentation) | 69 |
-| Deterministic tool without a learning endpoint | 17 |
-| Blocked, precise reason recorded | 44 |
+| Scientific execution complete (≥ 2 genuine native runs) | 32 |
+| Scientific pilot (1 genuine native run) | 27 |
+| Training not applicable (tools, games, UI, websites, documentation, pure visualisation) | 83 |
+| Deterministic tool / interactive sandbox without a protocol or learning endpoint | 29 |
+| Blocked, precise reason recorded | 2 |
 
-43 repositories have genuine native scientific runs and 13 are independently replicated. The blocked list (missing data such as Archimedes' fly log; no compiler for didactic-lamp or FIELDLEDGER; interactive-only apps that need bridges such as MOLT, Causeway, NEUROHIVE and MEMORY-CARRIER; entry points that produce no output such as EcoSim and OMNIS-COGNITIVE) is the remaining work queue.
+59 repositories have genuine native scientific runs and 13 are independently replicated. The 2 remaining blocks are supermix-archimedes (its held-out split needs `fly_run/experience.jsonl`, which exists in no public or local copy) and Race-ai (a turtle-graphics GUI that would open windows on the user's desktop). Ecosystem-Simulator-Experiment was deleted from GitHub (HTTP 404).
 
 ---
 
