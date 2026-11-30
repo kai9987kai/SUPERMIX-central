@@ -87,3 +87,16 @@ Reclassified from source: 13 pure visual/animation pages → training not applic
 **Still blocked (2):** supermix-archimedes (its held-out split needs `fly_run/experience.jsonl`, absent everywhere) and Race-ai (a turtle-graphics GUI that would open windows on the desktop).
 
 **Infrastructure fix:** the worker's evidence sync now skips `*_repo/`, `*_state/` and `*_work/` scratch copies (it had re-uploaded a 599 MB checkpoint).
+
+## SONAPSE-LATTICE (new repository, created 2026-11-30) and the last two blocked repositories
+
+| Repository | Protocol | Result | Label |
+|---|---|---|---|
+| SONAPSE-LATTICE @ `97f802c` | `experiments/mechanisms.js` as shipped (seeds 1–5) | **Identical to the archived `research/mechanisms-*.json`** (timings excluded) | Exact reproduction |
+| SONAPSE-LATTICE | `cli.js benchmark experiments/smoke.json` (seeds 1–5) | 30/30 records (metrics + state hashes) identical to the latest archived smoke run; the earlier archive matches 10/30 because it predates a source change | Exact reproduction |
+| SONAPSE-LATTICE | same mechanism protocols on new seeds 6–25 (copy differing only in the seed list, hashed; repository untouched) | Graft reconstruction: the linear representation beats the spiking pulse code (MSE +0.038 [0.035, 0.041]) and the hybrid (+0.066 [0.062, 0.071]); pulse beats hybrid. **The learned planner is worse than the reactive agent** (reward −254 [−418, −117]; same arrival on 15/20). The regulated developmental network grows to 11 cells and spikes more (+22.6 [12.3, 33.2]). | Replicated (20 seeds) |
+| SONAPSE-LATTICE | smoke benchmark on seeds 6–25 | XOR SGD reaches 100 % on 18/20 seeds (75 % on 2); +0.46 accuracy over the untrained network [0.39, 0.51] | Replicated |
+| supermix-archimedes (workaround) | Its own dev split needs the missing `fly_run/experience.jsonl`. Instead: **600 provably held-out rows**, i.e. Expanse-v2 `fresh_{omni,code,math}` first committed 2026-09-24, after the final model was published on 2026-09-21; 0 exact overlaps with its training corpus. Graft ablation via the model's own `skip_grafts` / `use_fly` switches, paired per row. | Skipping all grafts raises held-out loss by **+0.0026 [0.0014, 0.0037]** (≈ 0.3 %); math +0.0041 [0.0022, 0.0062], code +0.0013 [0.0005, 0.0025], omni +0.0023 [−0.0007, +0.0050]. Fly core off: +0.0002 (no effect). Learned gate magnitudes are small (0.01–0.04). | Held-out; grafts give a tiny real gain, the fly core none |
+| Race-ai (workaround) | Headless driver: a no-op `turtle` stand-in and a simulated clock (60 frames = 1 s, 900 frames per generation) make it run without windows and deterministically (verified by an identical rerun); game, network, selection and mutation code unmodified. Mutation 0.1 (default) vs 0.0, 5 seeds × 30 generations. | Mean best fitness over the last 5 generations: mutation − none = +4.4, +1.2, +2.3, 0.0, −0.8 (mean +1.4 [−0.09, +3.08]). Fitness stays at 1–15: bots almost never reach the first checkpoint (worth 1,000). | Not significant; the task is barely solved |
+
+**No repository remains blocked.**

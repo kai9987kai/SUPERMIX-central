@@ -2,9 +2,9 @@
   "summary": {
     "repo": "Kai9987kai/NEXUS-CROSSRESEARCH",
     "remote_path": "campaign_iii",
-    "commit": "d7a2854cd3fc7ad4dd5d731b05c3bf4c25eeced7",
-    "compared": 972,
-    "matched": 972,
+    "commit": "d021c1259d8d016cb80a6ad6aa8af4fb48df30ba",
+    "compared": 993,
+    "matched": 993,
     "mismatched": [],
     "local_only": [
       "blocked/c3_blk_didacticlamp_repo/.gitignore",
@@ -1107,6 +1107,520 @@
       "blocked/envo/s5/os.iso",
       "blocked/envo/s5/telemetry.bin",
       "genesis/standby_artefact_89002.json.bak",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/.gitignore",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/CHANGELOG.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/LICENSE",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/README.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/cli.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/docs/upstreams.json",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/affine.json",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/affine.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/smoke.json",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/index.html",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/integrations/aether.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/integrations/nexus.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/integrations/scx.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/package-lock.json",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/package.json",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/audit.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/build.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/release.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/summarize.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/server.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/development.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/formula.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/lab.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/optimization.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/runtime.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/src/scenarios.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/style.css",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/tests/additional.test.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/tests/bridges.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/tests/browser.py",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_mechanisms_s1to5_repo/ui.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/.gitignore",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/CHANGELOG.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/LICENSE",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/README.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/cli.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/upstreams.json",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/affine.json",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/affine.slat",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/smoke.json",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/index.html",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/integrations/aether.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/integrations/nexus.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/integrations/scx.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/package-lock.json",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/package.json",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/audit.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/build.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/release.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/summarize.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/server.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/development.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/formula.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/lab.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/optimization.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/runtime.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/scenarios.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/style.css",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/additional.test.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/bridges.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/browser.py",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_mechanisms_s1to5_retry_repo/ui.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/.gitignore",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/CHANGELOG.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/LICENSE",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/README.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/cli.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/docs/upstreams.json",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/affine.json",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/affine.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/smoke.json",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/index.html",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/integrations/aether.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/integrations/nexus.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/integrations/scx.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/package-lock.json",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/package.json",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/audit.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/build.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/release.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/summarize.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/server.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/development.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/formula.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/lab.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/optimization.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/runtime.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/src/scenarios.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/style.css",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/tests/additional.test.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/tests/bridges.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/tests/browser.py",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_mechanisms_s6to25_repo/ui.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/.gitignore",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/CHANGELOG.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/LICENSE",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/README.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/cli.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/upstreams.json",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/affine.json",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/affine.slat",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/mechanisms_c3.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/smoke.json",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/index.html",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/integrations/aether.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/integrations/nexus.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/integrations/scx.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/package-lock.json",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/package.json",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/audit.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/build.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/release.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/summarize.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/server.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/development.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/formula.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/lab.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/optimization.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/runtime.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/scenarios.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/style.css",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/additional.test.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/bridges.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/browser.py",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_mechanisms_s6to25_retry_repo/ui.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/.gitignore",
+      "lattice/c3_lattice_smoke_s1to5_repo/CHANGELOG.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/LICENSE",
+      "lattice/c3_lattice_smoke_s1to5_repo/README.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/cli.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_smoke_s1to5_repo/docs/upstreams.json",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/experiments/affine.json",
+      "lattice/c3_lattice_smoke_s1to5_repo/experiments/affine.slat",
+      "lattice/c3_lattice_smoke_s1to5_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/experiments/smoke.json",
+      "lattice/c3_lattice_smoke_s1to5_repo/index.html",
+      "lattice/c3_lattice_smoke_s1to5_repo/integrations/aether.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/integrations/nexus.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/integrations/scx.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/package-lock.json",
+      "lattice/c3_lattice_smoke_s1to5_repo/package.json",
+      "lattice/c3_lattice_smoke_s1to5_repo/scripts/audit.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/scripts/build.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/scripts/release.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/scripts/summarize.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/server.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/development.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/formula.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/lab.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/optimization.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/runtime.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/src/scenarios.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/style.css",
+      "lattice/c3_lattice_smoke_s1to5_repo/tests/additional.test.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/tests/bridges.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/tests/browser.py",
+      "lattice/c3_lattice_smoke_s1to5_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_smoke_s1to5_repo/ui.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/.gitignore",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/CHANGELOG.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/LICENSE",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/README.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/cli.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/upstreams.json",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/affine.json",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/affine.slat",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/smoke.json",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/index.html",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/integrations/aether.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/integrations/nexus.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/integrations/scx.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/package-lock.json",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/package.json",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/audit.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/build.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/release.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/summarize.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/server.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/development.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/formula.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/lab.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/optimization.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/runtime.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/src/scenarios.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/style.css",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/additional.test.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/bridges.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/browser.py",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_smoke_s1to5_retry_repo/ui.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/.gitignore",
+      "lattice/c3_lattice_smoke_s6to25_repo/CHANGELOG.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/LICENSE",
+      "lattice/c3_lattice_smoke_s6to25_repo/README.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/cli.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_smoke_s6to25_repo/docs/upstreams.json",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/experiments/affine.json",
+      "lattice/c3_lattice_smoke_s6to25_repo/experiments/affine.slat",
+      "lattice/c3_lattice_smoke_s6to25_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/experiments/smoke.json",
+      "lattice/c3_lattice_smoke_s6to25_repo/index.html",
+      "lattice/c3_lattice_smoke_s6to25_repo/integrations/aether.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/integrations/nexus.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/integrations/scx.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/package-lock.json",
+      "lattice/c3_lattice_smoke_s6to25_repo/package.json",
+      "lattice/c3_lattice_smoke_s6to25_repo/scripts/audit.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/scripts/build.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/scripts/release.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/scripts/summarize.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/server.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/development.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/formula.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/lab.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/optimization.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/runtime.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/src/scenarios.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/style.css",
+      "lattice/c3_lattice_smoke_s6to25_repo/tests/additional.test.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/tests/bridges.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/tests/browser.py",
+      "lattice/c3_lattice_smoke_s6to25_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_smoke_s6to25_repo/ui.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/.gitignore",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/CHANGELOG.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/CODE_OF_CONDUCT.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/CONTRIBUTING.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/LICENSE",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/README.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/cli.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/DELIVERY.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/FILE_FORMAT.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/LIMITATIONS.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/PERFORMANCE.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/ROADMAP.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/SECURITY.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/SEED_RESULTS.md",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/upstreams.json",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/computational-imagination.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/developmental-network.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/formula-discovery.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/graft-laboratory.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/heterogeneous-agent.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/living-connectome.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/neural-time-machine.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/neural-xor.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/recursive-cell.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/transformer-transparency.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/affine.json",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/affine.slat",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/mechanisms.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/smoke.json",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/smoke_c3.json",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/index.html",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/integrations/aether.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/integrations/nexus.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/integrations/scx.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/package-lock.json",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/package.json",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/audit.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/build.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/release.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/summarize.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/server.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/development.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/formula.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/lab.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/optimization.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/runtime.d.ts",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/runtime.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/src/scenarios.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/style.css",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/additional.test.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/bridges.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/browser.py",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/runtime.test.js",
+      "lattice/c3_lattice_smoke_s6to25_retry_repo/ui.js",
       "repair/spectra_pilot_repo/.gitignore",
       "repair/spectra_pilot_repo/CODE_OF_CONDUCT.md",
       "repair/spectra_pilot_repo/LICENSE",
@@ -9802,10 +10316,10 @@
       "path": "BEST_SUPPORTED_MECHANISMS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "4c5bb29fd822161932ef6ca8b26417faf0690b41d83fa9a6121a59dd975ae23d",
+      "sha256": "d9aaedd206fe749ec50f98e6b55cd99d499ca9d8323415d2a9ed6c91ab0de550",
       "method": "git_blob_sha1",
-      "local_blob": "d261c04d73c3463b3249db55cc0501d8f4bed5dc",
-      "remote": "d261c04d73c3463b3249db55cc0501d8f4bed5dc",
+      "local_blob": "437206dd015cfaf92ad1a6a7d011d24799d2a1cb",
+      "remote": "437206dd015cfaf92ad1a6a7d011d24799d2a1cb",
       "match": true
     },
     {
@@ -9822,10 +10336,10 @@
       "path": "FULL_PORTFOLIO_SCIENTIFIC_COVERAGE.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "0a8da0b49da0b11169071f209742ab6721c6fb52956652bfcbeed7ef18d22091",
+      "sha256": "b86159a66a86481703fdf5b3d5fe88fa1d9d33fe845b806c5472a20b06272a97",
       "method": "git_blob_sha1",
-      "local_blob": "fae650027969985760320fa74c02d23c3df66884",
-      "remote": "fae650027969985760320fa74c02d23c3df66884",
+      "local_blob": "826440275e8be94ef480454e7d6d0ca01d17dac1",
+      "remote": "826440275e8be94ef480454e7d6d0ca01d17dac1",
       "match": true
     },
     {
@@ -9852,20 +10366,20 @@
       "path": "REMOTE_CRYPTOGRAPHIC_INTEGRITY.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "091c2fba9e36ccd55725a748b198eb8e49039cbb65c4cd9c3c6981bb7af6bc99",
+      "sha256": "3b3aa7438d62e68ec6368f7014c12d32b4fb1269e170e18e135eeb7edf5401e1",
       "method": "git_blob_sha1",
-      "local_blob": "94a434036798eedc7a90b97b00892b3099e90ce6",
-      "remote": "94a434036798eedc7a90b97b00892b3099e90ce6",
+      "local_blob": "68f193c0a17caa68414c12d550b55b57072d9937",
+      "remote": "68f193c0a17caa68414c12d550b55b57072d9937",
       "match": true
     },
     {
       "path": "SHARED_RESEARCH_RESULTS.md",
       "in_remote": true,
       "in_local": true,
-      "sha256": "a6bcf43a855317f551bd1cfb96d70118fa0f837c7253fb13d381915ff12c6297",
+      "sha256": "08755f83b53162d3cbaed4d542ac40ace04604e803593a0432f56d26ceab7166",
       "method": "git_blob_sha1",
-      "local_blob": "15c4e30a70b5419691626fcf7d6de5a92be07b18",
-      "remote": "15c4e30a70b5419691626fcf7d6de5a92be07b18",
+      "local_blob": "71f3c539b7fe13a90ef4d37bef288419f9689543",
+      "remote": "71f3c539b7fe13a90ef4d37bef288419f9689543",
       "match": true
     },
     {
@@ -9886,6 +10400,16 @@
       "method": "git_blob_sha1",
       "local_blob": "91db9d29609346faa9250728a2573c4dc36a4d5f",
       "remote": "91db9d29609346faa9250728a2573c4dc36a4d5f",
+      "match": true
+    },
+    {
+      "path": "blocked/c3_blk_archimedes_heldout.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "441a24a073ef774ad241ea9ffb37c7b705294dc0b85ea3f5960172884cb21e0b",
+      "method": "git_blob_sha1",
+      "local_blob": "5f798a8817c621fa8d7f7f30f2fb22f66a012cc7",
+      "remote": "5f798a8817c621fa8d7f7f30f2fb22f66a012cc7",
       "match": true
     },
     {
@@ -17014,6 +17538,106 @@
       "match": true
     },
     {
+      "path": "blocked/race_ai/c3_blk_raceai_s1_mu00.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "75b1735c2b4963b7e8054e8d65fa11fc102a96e9d6ee7a2726f65977b6c5363b",
+      "method": "git_blob_sha1",
+      "local_blob": "6be513ad1e0796ed76c2d92b97a3b43f2896d07a",
+      "remote": "6be513ad1e0796ed76c2d92b97a3b43f2896d07a",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s1_mu01.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "f60ff0f9fe8fd6bfecb7a66382dffd6e852a612bf1641696799581756b3b63d1",
+      "method": "git_blob_sha1",
+      "local_blob": "a590e8d0f90f6d1bf49d7047cb0077642f8ed9ea",
+      "remote": "a590e8d0f90f6d1bf49d7047cb0077642f8ed9ea",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s2_mu00.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d4575fbae37dddfaa1d98148b660875ab9299121f46b62897b8207572aff7533",
+      "method": "git_blob_sha1",
+      "local_blob": "b4dfc85ff37ae985178ff276f70ad18d5556e5c3",
+      "remote": "b4dfc85ff37ae985178ff276f70ad18d5556e5c3",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s2_mu01.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c2f3e7bed818fb09fda43cc231590b3b73d34ee35564e9fe57926486d7a17418",
+      "method": "git_blob_sha1",
+      "local_blob": "fb06e18400ea41bd62a999775bf74af3e7f07b57",
+      "remote": "fb06e18400ea41bd62a999775bf74af3e7f07b57",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s3_mu00.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "42791517945bce93e3cf342c968f8d9975b9b285ac0f684306b4674510e2c5b8",
+      "method": "git_blob_sha1",
+      "local_blob": "bde9d3b7aa6b17eac94c02fcf2da9951ff93bdd4",
+      "remote": "bde9d3b7aa6b17eac94c02fcf2da9951ff93bdd4",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s3_mu01.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "6461ed59ca60b7d714e740e7083492bb44166dcee96b1b5edf90f2afadbb030d",
+      "method": "git_blob_sha1",
+      "local_blob": "c106fc4b92bfed3aa68b2e1c01ad98f054baf1f9",
+      "remote": "c106fc4b92bfed3aa68b2e1c01ad98f054baf1f9",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s4_mu00.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "8aee37de9d5a0b81d2112f4bb0ee0587de502f6a5dd055030c4b7b547fa1a31e",
+      "method": "git_blob_sha1",
+      "local_blob": "24eaf7cb1388f00635fb4073e2cdbac404945c99",
+      "remote": "24eaf7cb1388f00635fb4073e2cdbac404945c99",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s4_mu01.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "9f7719e38ddb07582552d0e12f55a5826387c568bf2c319c471a9c910b31c88c",
+      "method": "git_blob_sha1",
+      "local_blob": "020a3f017fae382ac6097646565d4f1d3f2c285b",
+      "remote": "020a3f017fae382ac6097646565d4f1d3f2c285b",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s5_mu00.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "eb631d47c067c466128ae2abb650c5d59f96aa4a3b03fb04d887153dddb9f04b",
+      "method": "git_blob_sha1",
+      "local_blob": "c3344733302968c6becaffd34bb57867b3451aea",
+      "remote": "c3344733302968c6becaffd34bb57867b3451aea",
+      "match": true
+    },
+    {
+      "path": "blocked/race_ai/c3_blk_raceai_s5_mu01.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b04287859280d1ba8cbf0203ae4f098c0fb55b2fdda90f640c9b36b6ec98c867",
+      "method": "git_blob_sha1",
+      "local_blob": "4ba87abb55ec08ce9e501fbacd50b3e26d90fd0b",
+      "remote": "4ba87abb55ec08ce9e501fbacd50b3e26d90fd0b",
+      "match": true
+    },
+    {
       "path": "effects.json",
       "in_remote": true,
       "in_local": true,
@@ -17117,6 +17741,2676 @@
       "local_blob": "1da64c4758fa87fcc9d8d0ed1ffc438cc178c3b1",
       "remote": "1da64c4758fa87fcc9d8d0ed1ffc438cc178c3b1",
       "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/research/mechanisms-1796078014975.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "432241dadecb3c0cc9e0e7d0a37cebfa02101eab235712a5d2d78e6cc43547c9",
+      "method": "git_blob_sha1",
+      "local_blob": "abee18e8ddd5482c3b277a95c1e77c42bb595adb",
+      "remote": "abee18e8ddd5482c3b277a95c1e77c42bb595adb",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "b06c2cc57f91c28e8b4565836e6e295c44d26adb3d901d48814799ab2ed5b4ad",
+      "method": "git_blob_sha1",
+      "local_blob": "fe24727932f99c5e8067e89c571950ada6c19b48",
+      "remote": "fe24727932f99c5e8067e89c571950ada6c19b48",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/research/mechanisms-1796079189744.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "bd34bf8d0b1d9e3adc0e5294130481bbc849730a99cf909f4d265d88b0994b57",
+      "method": "git_blob_sha1",
+      "local_blob": "75384850874692ef8fb7fa801fd952aaf62ff403",
+      "remote": "75384850874692ef8fb7fa801fd952aaf62ff403",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s1to5_retry_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "102e37c116ef3c9ca563f0712a07929f08cabef1c7dbc05ba3b6131c23a62d47",
+      "method": "git_blob_sha1",
+      "local_blob": "a65bbbdef188170fbfd3f9fa44f62883e999779c",
+      "remote": "a65bbbdef188170fbfd3f9fa44f62883e999779c",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/mechanisms_c3.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/research/mechanisms-c3-seeds6to25.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "405ab71a3c783af5da8a61af28e1b0ecd51fb2864cdd35012e14d4d070e1853e",
+      "method": "git_blob_sha1",
+      "local_blob": "9b6c5d3e40b4f535947b638dc19316132f4c25de",
+      "remote": "9b6c5d3e40b4f535947b638dc19316132f4c25de",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_mechanisms_s6to25_retry_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/research/smoke-1796078031248.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "c8839dee34d9fa87ace39e7763624579f82b0087271d398b1c3a76e6562e3900",
+      "method": "git_blob_sha1",
+      "local_blob": "13788c7776197ea6da33b999fa1ff3059be38859",
+      "remote": "13788c7776197ea6da33b999fa1ff3059be38859",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "dfec5dca7b3262ffe2fe916ed2b875caa6b12ed2b052d9996dba3da53ccb6799",
+      "method": "git_blob_sha1",
+      "local_blob": "566b625130d742aaf773850110e718cd9c460358",
+      "remote": "566b625130d742aaf773850110e718cd9c460358",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/research/smoke-1796079207388.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "d49b73a3fc76fbcde9c914f746e27b29d3a41b8ecf742bf52e468c0793a0dcf9",
+      "method": "git_blob_sha1",
+      "local_blob": "bf06ff8630d6e66e5b8b371055bb7335a8e7e809",
+      "remote": "bf06ff8630d6e66e5b8b371055bb7335a8e7e809",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s1to5_retry_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "126de4ebbee59146f7f87ffc392e1e9b21a98fdd60dabfe6265747fadf277c5e",
+      "method": "git_blob_sha1",
+      "local_blob": "f09b859ba5dad39be76bc7d70fb17eb35338286c",
+      "remote": "f09b859ba5dad39be76bc7d70fb17eb35338286c",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/.gitignore",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/CHANGELOG.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/CODE_OF_CONDUCT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/CONTRIBUTING.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/LICENSE",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/README.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/cli.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/CELL_TYPE_REFERENCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/DELIVERY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/EXECUTION_SEMANTICS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/EXPERIMENTAL_PROTOCOLS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/FILE_FORMAT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/FORMULA_LANGUAGE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/GRAFT_ARCHITECTURE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/IMPLEMENTATION_STATUS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/INTEGRATION_AUDIT.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/LIMITATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/PERFORMANCE.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/RECURSIVE_COMPUTATION.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/RESEARCH_HYPOTHESES.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/ROADMAP.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/SCIENTIFIC_FOUNDATIONS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/SECURITY.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/SEED_RESULTS.md",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/docs/upstreams.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/computational-imagination.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/developmental-network.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/formula-discovery.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/graft-laboratory.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/heterogeneous-agent.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/living-connectome.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/neural-time-machine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/neural-xor.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/recursive-cell.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/examples/transformer-transparency.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/affine.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/affine.slat",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/mechanisms.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/smoke.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/experiments/smoke_c3.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/index.html",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/integrations/aether.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/integrations/nexus.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/integrations/scx.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/package-lock.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/package.json",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/research/smoke-1796079244194.json",
+      "in_remote": true,
+      "in_local": true,
+      "sha256": "1aada9d3f244ce40003d788e427b8e0233655a994ce4f90f6d8c54daea2697f5",
+      "method": "git_blob_sha1",
+      "local_blob": "c1f003652795f6a3013be434ab2959bd9171a48a",
+      "remote": "c1f003652795f6a3013be434ab2959bd9171a48a",
+      "match": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/audit.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/build.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/release.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/scripts/summarize.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/server.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/development.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/formula.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/lab.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/optimization.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/runtime.d.ts",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/runtime.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/src/scenarios.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/style.css",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/additional.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/bridges.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/browser.py",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/tests/runtime.test.js",
+      "in_remote": false,
+      "in_local": true
+    },
+    {
+      "path": "lattice/c3_lattice_smoke_s6to25_retry_repo/ui.js",
+      "in_remote": false,
+      "in_local": true
     },
     {
       "path": "native-step-accounting-pre-campaign-iii.csv",
@@ -17798,30 +21092,30 @@
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.csv",
       "in_remote": true,
       "in_local": true,
-      "sha256": "21fe879e8753c7dbedf5bc6acc2235df7d58325ecf060666fca88769a3c1ce0f",
+      "sha256": "6227f79220f455ff0cae006d0892e1185d0233f64344746f64b9a57f9dceaf2d",
       "method": "git_blob_sha1",
-      "local_blob": "335c77db6e05b74736242efc5e47d284dccd9d35",
-      "remote": "335c77db6e05b74736242efc5e47d284dccd9d35",
+      "local_blob": "8fb88a2300e27f8a6c3f0e584e0325fe987b6813",
+      "remote": "8fb88a2300e27f8a6c3f0e584e0325fe987b6813",
       "match": true
     },
     {
       "path": "portfolio/REPOSITORY_EVIDENCE_COMPLETION.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "3ae154ceb392005c636b4fee3fd9d23a40cc6cd24b315a1d2ee524adfd060aa6",
+      "sha256": "e02454b8c26195894c1ef8dc1bba25fef4cfdf1524b88a42548f2d945be96312",
       "method": "git_blob_sha1",
-      "local_blob": "0d653815e833c01556968ef492cf039b0894bf61",
-      "remote": "0d653815e833c01556968ef492cf039b0894bf61",
+      "local_blob": "c8dd1affce38f2315d2c6d72126505f5d3a1b585",
+      "remote": "c8dd1affce38f2315d2c6d72126505f5d3a1b585",
       "match": true
     },
     {
       "path": "portfolio/coverage-summary.json",
       "in_remote": true,
       "in_local": true,
-      "sha256": "e72cfaa60b113de6dd9d70cc6ea570fc8ee4d0c2059159816ecba1cd31a2df35",
+      "sha256": "7c82ec1d36aed147e5b8baa6b30f3f7b41c35770f64072e11c6b73e706aedc32",
       "method": "git_blob_sha1",
-      "local_blob": "d42a8c4e62152c756cebaf9310a4e310d78dd30e",
-      "remote": "d42a8c4e62152c756cebaf9310a4e310d78dd30e",
+      "local_blob": "e53c0b683af10d9009ab24d4b2a80358e3ac20a3",
+      "remote": "e53c0b683af10d9009ab24d4b2a80358e3ac20a3",
       "match": true
     },
     {

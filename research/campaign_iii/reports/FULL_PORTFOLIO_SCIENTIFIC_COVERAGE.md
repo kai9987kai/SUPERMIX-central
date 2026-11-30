@@ -1,16 +1,16 @@
-# Full portfolio scientific coverage — status 2026-11-30 (after blocked-repository pass)
+# Full portfolio scientific coverage — status 2026-11-30 (all repositories resolved)
 
 **Every one of the 173 non-unrelated repositories now has a source-based disposition** (file tree + README reviewed; reason recorded in `research/campaign_iii/portfolio_overrides.json`). Per-repository rows are in `REPOSITORY_EVIDENCE_COMPLETION.csv/.json`.
 
-| Status (173 repositories) | Count |
+| Status (174 repositories, including SONAPSE-LATTICE added 2026-11-30) | Count |
 |---|---|
-| Scientific execution complete (≥ 2 genuine native runs) | 32 |
-| Scientific pilot (1 genuine native run) | 27 |
+| Scientific execution complete (≥ 2 genuine native runs) | 34 |
+| Scientific pilot (1 genuine native run) | 28 |
 | Training not applicable (tools, games, UI, websites, documentation, pure visualisation) | 83 |
 | Deterministic tool / interactive sandbox without a protocol or learning endpoint | 29 |
-| Blocked, precise reason recorded | 2 |
+| Blocked | **0** |
 
-59 repositories have genuine native scientific runs and 13 are independently replicated. The 2 remaining blocks are supermix-archimedes (its held-out split needs `fly_run/experience.jsonl`, which exists in no public or local copy) and Race-ai (a turtle-graphics GUI that would open windows on the user's desktop). Ecosystem-Simulator-Experiment was deleted from GitHub (HTTP 404).
+62 repositories have genuine native scientific runs and 14 are independently replicated. The last two blocks were resolved with documented workarounds: supermix-archimedes was evaluated on provably held-out, later-created text, and Race-ai was run headless with a no-op turtle stand-in and a simulated clock. Ecosystem-Simulator-Experiment was deleted from GitHub (HTTP 404) and is recorded as such.
 
 ---
 
