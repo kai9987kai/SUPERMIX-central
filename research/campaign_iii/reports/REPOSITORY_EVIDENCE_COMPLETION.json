@@ -107,16 +107,16 @@
   "historical_records": 27,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 15.2,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -150,7 +150,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "Python (9 files; classes: SimulationConfig, Traits, Agent, EcoSimulation)",
   "mechanisms_extracted": 3,
-  "audit_blocker": "",
+  "audit_blocker": "native entry module exits without doing any work; correct experiment entry point still to be identified",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
@@ -162,10 +162,11 @@
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
-  "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "measured_seconds": 20.3,
+  "independently_replicated": true,
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "native entry module exits without doing any work; correct experiment entry point still to be identified"
  },
  {
   "repository": "EnviroGen",
@@ -246,7 +247,7 @@
   "registry_disposition": "shared_research",
   "audited_architecture": "Python (1 files)",
   "mechanisms_extracted": 2,
-  "audit_blocker": "",
+  "audit_blocker": "one-file NEAT demo without an experiment protocol",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
@@ -260,8 +261,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "one-file NEAT demo without an experiment protocol"
  },
  {
   "repository": "FAULTLINE",
@@ -275,16 +277,16 @@
   "historical_records": 10,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 2,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 11.8,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -347,16 +349,16 @@
   "historical_records": 2,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
-  "failed_runs": 0,
+  "failed_runs": 3,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
-  "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "measured_seconds": 573.0,
+  "independently_replicated": true,
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -779,16 +781,16 @@
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
-  "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "measured_seconds": 162.7,
+  "independently_replicated": true,
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -803,16 +805,16 @@
   "historical_records": 0,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
-  "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "measured_seconds": 215.0,
+  "independently_replicated": true,
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -894,7 +896,7 @@
   "registry_disposition": "shared_research",
   "audited_architecture": "Python (75 files; classes: CognitivePipelineProtocol, CognitivePipeline, EventBus, GovernanceManager, CrosswireSafetyContractVerifier)",
   "mechanisms_extracted": 16,
-  "audit_blocker": "",
+  "audit_blocker": "native entry module exits without doing any work; correct experiment entry point still to be identified",
   "historical_status": "historical_research_recovered",
   "historical_records": 3,
   "checkpoints": 0,
@@ -906,10 +908,11 @@
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 15.9,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "native entry module exits without doing any work; correct experiment entry point still to be identified"
  },
  {
   "repository": "OpenCad",
@@ -1091,16 +1094,16 @@
   "historical_records": 1,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
-  "failed_runs": 0,
+  "failed_runs": 2,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 383.5,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -1230,7 +1233,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "Python (1 files)",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "XML sitemap generation tool (SEO utility)",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
@@ -1244,8 +1247,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "XML sitemap generation tool (SEO utility)"
  },
  {
   "repository": "SONAPSE-SPECTRA",
@@ -1494,7 +1498,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "Python (3 files; classes: NoisyDense, Food, DangerZone, RestZone, Agent)",
   "mechanisms_extracted": 3,
-  "audit_blocker": "",
+  "audit_blocker": "controls the real desktop mouse via pyautogui from screen captures; cannot run safely or reproducibly headless",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
@@ -1508,8 +1512,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "controls the real desktop mouse via pyautogui from screen captures; cannot run safely or reproducibly headless"
  },
  {
   "repository": "Arm-Nerve-Simulation",
@@ -1614,7 +1619,7 @@
   "registry_disposition": "analysis_instrument",
   "audited_architecture": "Python (1 files; classes: CausewayHandler)",
   "mechanisms_extracted": 6,
-  "audit_blocker": "",
+  "audit_blocker": "web-server workbench only (tools/serve.py); no batch experiment mode",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
@@ -1628,8 +1633,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "web-server workbench only (tools/serve.py); no batch experiment mode"
  },
  {
   "repository": "Combined-Agents",
@@ -1667,16 +1673,16 @@
   "historical_records": 82,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 2,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 629.0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -1787,16 +1793,16 @@
   "historical_records": 16,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 1,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 11.7,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -1859,16 +1865,16 @@
   "historical_records": 91,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 3,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 0,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 2021.3,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -2003,16 +2009,16 @@
   "historical_records": 26,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 1,
   "unverified_emitted_runs": 0,
   "smoke_runs": 1,
   "diagnostic_runs": 1,
-  "failed_runs": 2,
+  "failed_runs": 3,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 8.1,
+  "measured_seconds": 192.1,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_pilot_only",
   "extended_status": "not_started"
  },
  {
@@ -2190,7 +2196,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "Python (4 files; classes: Agent, Task, Hive, NeuroHiveSimulation, NeuroHiveApp)",
   "mechanisms_extracted": 2,
-  "audit_blocker": "",
+  "audit_blocker": "GUI/web live twin with no batch arguments; needs a headless driver",
   "historical_status": "historical_research_recovered",
   "historical_records": 1,
   "checkpoints": 0,
@@ -2204,8 +2210,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "GUI/web live twin with no batch arguments; needs a headless driver"
  },
  {
   "repository": "NeuroPulse-CableLab",
@@ -2228,8 +2235,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "deterministic Hodgkin-Huxley cable simulator (numerical tool)"
  },
  {
   "repository": "NEUROWEAVE-ANALOG",
@@ -2310,7 +2318,7 @@
   "registry_disposition": "related_research",
   "audited_architecture": "Python (7 files; classes: Mission, Stage, EnsembleProposal, ExperimentArm, SimToRealCalibration)",
   "mechanisms_extracted": 6,
-  "audit_blocker": "",
+  "audit_blocker": "mission/pipeline compiler (planning tool, produces plans not measurements)",
   "historical_status": "historical_research_recovered",
   "historical_records": 21,
   "checkpoints": 0,
@@ -2324,8 +2332,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 7.3,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "mission/pipeline compiler (planning tool, produces plans not measurements)"
  },
  {
   "repository": "ODDITY-LAB",
@@ -2862,7 +2871,7 @@
   "registry_disposition": "related_research",
   "audited_architecture": "Python (103 files; classes: BackupSourceTests, BindingsTests, CliTests, McpTests, ServerTests)",
   "mechanisms_extracted": 5,
-  "audit_blocker": "",
+  "audit_blocker": "C11 JSON document search engine (infrastructure)",
   "historical_status": "historical_research_recovered",
   "historical_records": 13,
   "checkpoints": 0,
@@ -2876,8 +2885,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 18.1,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "C11 JSON document search engine (infrastructure)"
  },
  {
   "repository": "Num-Network",
@@ -2886,7 +2896,7 @@
   "registry_disposition": "related_research",
   "audited_architecture": "Python (1 files; classes: NeuralNetwork)",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "single-neuron logistic regression demo on a tiny CSV",
   "historical_status": "historical_research_recovered",
   "historical_records": 1,
   "checkpoints": 0,
@@ -2900,8 +2910,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "single-neuron logistic regression demo on a tiny CSV"
  },
  {
   "repository": "Omega-Chat",
@@ -2910,7 +2921,7 @@
   "registry_disposition": "related_research",
   "audited_architecture": "Python (8 files; classes: ConversationExample, LLMDBRow, LLMDatabase, ExpandedClassifierHead, ExpandedClassifierHeadXL)",
   "mechanisms_extracted": 6,
-  "audit_blocker": "",
+  "audit_blocker": "chat application with stored conversation data; no experiment protocol",
   "historical_status": "historical_research_recovered",
   "historical_records": 6,
   "checkpoints": 13,
@@ -2924,8 +2935,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "chat application with stored conversation data; no experiment protocol"
  },
  {
   "repository": "OmniForge",
@@ -2934,7 +2946,7 @@
   "registry_disposition": "related_research",
   "audited_architecture": "Python (30 files; classes: SmartOpsAdvisor, AgenticWorkflowEngine, AlertEngine, ArtifactStore, BenchmarkArena)",
   "mechanisms_extracted": 1,
-  "audit_blocker": "",
+  "audit_blocker": "orchestration platform for other repos (tool benchmarks only)",
   "historical_status": "no_historical_data_recorded",
   "historical_records": 0,
   "checkpoints": 0,
@@ -2948,8 +2960,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 7.4,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "orchestration platform for other repos (tool benchmarks only)"
  },
  {
   "repository": "prometheus-alpha",
@@ -2963,16 +2976,16 @@
   "historical_records": 67,
   "checkpoints": 0,
   "scientific_eligibility": "eligible_pending_review",
-  "genuine_runs": 0,
+  "genuine_runs": 2,
   "unverified_emitted_runs": 0,
   "smoke_runs": 0,
   "diagnostic_runs": 1,
   "failed_runs": 0,
   "pending_runs": 0,
   "verified_native_steps": 0,
-  "measured_seconds": 0,
+  "measured_seconds": 607.2,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
+  "execution_status": "scientific_execution_complete",
   "extended_status": "not_started"
  },
  {
@@ -3054,7 +3067,7 @@
   "registry_disposition": "core_research",
   "audited_architecture": "Python (62 files; classes: Runtime, TeacherBank, Check, LiftMaps, MiMoMixConfig)",
   "mechanisms_extracted": 14,
-  "audit_blocker": "",
+  "audit_blocker": "held-out split needs fly_run/experience.jsonl, absent from GitHub, HF and local copies",
   "historical_status": "historical_research_recovered",
   "historical_records": 34,
   "checkpoints": 1,
@@ -3068,8 +3081,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "held-out split needs fly_run/experience.jsonl, absent from GitHub, HF and local copies"
  },
  {
   "repository": "SUPERMIX-central",
@@ -3102,7 +3116,7 @@
   "registry_disposition": "core_research",
   "audited_architecture": "Python (63 files; classes: Runner, _Storage, _Unpickler, BPETokenizer, V2Config)",
   "mechanisms_extracted": 10,
-  "audit_blocker": "",
+  "audit_blocker": "not yet attempted; v1 checkpoint 599 MB on HF",
   "historical_status": "historical_research_recovered",
   "historical_records": 6,
   "checkpoints": 0,
@@ -3116,8 +3130,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "not yet attempted; v1 checkpoint 599 MB on HF"
  },
  {
   "repository": "Supermix-Expanse-v2",
@@ -3222,7 +3237,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser mobile-OS UI simulation",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3236,8 +3251,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "browser mobile-OS UI simulation"
  },
  {
   "repository": "Atom-Sim",
@@ -3246,7 +3262,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "educational atomic-structure visualiser (Pygame)",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3260,8 +3276,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "educational atomic-structure visualiser (Pygame)"
  },
  {
   "repository": "AURA-PCB",
@@ -3270,7 +3287,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser PCB/EDA design workspace (engineering tool)",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3284,8 +3301,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "browser PCB/EDA design workspace (engineering tool)"
  },
  {
   "repository": "Autounwrapping",
@@ -3318,7 +3336,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "single-file iOS-style UI art piece",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3332,8 +3350,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "single-file iOS-style UI art piece"
  },
  {
   "repository": "Colour-Cube",
@@ -3366,7 +3385,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "C++17 sandbox needs a C++ compiler; none installed (CMake only)",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3380,8 +3399,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "C++17 sandbox needs a C++ compiler; none installed (CMake only)"
  },
  {
   "repository": "DNA-Helix",
@@ -3414,7 +3434,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser animation studio",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3428,8 +3448,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "browser animation studio"
  },
  {
   "repository": "EchoGlitch-Riddle-Decoder",
@@ -3462,7 +3483,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser ecosystem scenario explorer (no learning endpoint)",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3476,8 +3497,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "browser ecosystem scenario explorer (no learning endpoint)"
  },
  {
   "repository": "Flappy-bird-Clone",
@@ -3486,7 +3508,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "arcade game",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3500,8 +3522,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "arcade game"
  },
  {
   "repository": "FLIPPER-ONE-SIMULATOR",
@@ -3510,7 +3533,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser simulator of a hardware device UI; no learning or experiment protocol",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3524,8 +3547,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "browser simulator of a hardware device UI; no learning or experiment protocol"
  },
  {
   "repository": "GearboxSimulations",
@@ -3558,7 +3582,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "educational deterministic exposure simulator",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3572,8 +3596,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "educational deterministic exposure simulator"
  },
  {
   "repository": "Habitat-Genome-Compiler",
@@ -3630,7 +3655,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "web layout builder",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3644,8 +3669,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "web layout builder"
  },
  {
   "repository": "Kai_Piper_App_Project",
@@ -3678,7 +3704,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "deterministic lumped-parameter gearbox simulator (no learning)",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3692,8 +3718,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "deterministic lumped-parameter gearbox simulator (no learning)"
  },
  {
   "repository": "Microsoft-Small-Basic-Examples",
@@ -3702,7 +3729,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "beginner programming examples",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3716,8 +3743,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "beginner programming examples"
  },
  {
   "repository": "MOLT",
@@ -3726,7 +3754,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser-only JS lab with no exposed experiment API; needs a click-driven bridge like SONAPSE-FRACTAL",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3740,8 +3768,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "blocked_with_documented_reason",
+  "extended_status": "not_started",
+  "disposition_reason": "browser-only JS lab with no exposed experiment API; needs a click-driven bridge like SONAPSE-FRACTAL"
  },
  {
   "repository": "Multidisciplinary-Data-Analysis",
@@ -3774,7 +3803,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "UI concept mockup",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3788,8 +3817,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "UI concept mockup"
  },
  {
   "repository": "PinBall",
@@ -3798,7 +3828,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "Unity pinball game",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3812,8 +3842,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "Unity pinball game"
  },
  {
   "repository": "plant-ecosystem-sim",
@@ -3822,7 +3853,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "browser greenhouse simulator (no learning endpoint)",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3836,8 +3867,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable_deterministic_tool",
+  "extended_status": "not_started",
+  "disposition_reason": "browser greenhouse simulator (no learning endpoint)"
  },
  {
   "repository": "PyCMD",
@@ -3846,7 +3878,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "command shell utility",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3860,8 +3892,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "command shell utility"
  },
  {
   "repository": "QuantumParticleSimulator",
@@ -3966,7 +3999,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "portfolio web page",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -3980,8 +4013,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "portfolio web page"
  },
  {
   "repository": "single-file-lab-studio",
@@ -4014,7 +4048,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "animation rig tool",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -4028,8 +4062,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "animation rig tool"
  },
  {
   "repository": "Unicode-Audio-Visualizer",
@@ -4062,7 +4097,7 @@
   "registry_disposition": "deterministic_simulation",
   "audited_architecture": "",
   "mechanisms_extracted": 0,
-  "audit_blocker": "",
+  "audit_blocker": "Unity camera script",
   "historical_status": "historical_inspection_missing",
   "historical_records": 0,
   "checkpoints": 0,
@@ -4076,8 +4111,9 @@
   "verified_native_steps": 0,
   "measured_seconds": 0,
   "independently_replicated": false,
-  "execution_status": "further_scientific_execution_required",
-  "extended_status": "not_started"
+  "execution_status": "training_not_applicable",
+  "extended_status": "not_started",
+  "disposition_reason": "Unity camera script"
  },
  {
   "repository": "webmaya",

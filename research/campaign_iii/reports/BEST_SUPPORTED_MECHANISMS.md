@@ -10,7 +10,8 @@ Ranked by measured benefit on fresh panels, replication, robustness to realistic
 | 4 | **Task-matched recurrent prediction** (RECURSION) | Historical 32-seed rollout RMSE 0.0022 vs 0.0171. | Regressions on spiking and closed-loop control. Not re-tested in Campaign III. | Keep; gate by dynamics class. Untested this campaign. |
 | 5 | **Supermix v93 neurogenesis release** | Fresh selection-free panel: +18.4 points over v89 (p < 0.0001). v100–v103 add nothing further (±0.5). | One benchmark family. The v93 change itself is not yet isolated by ablation. | **Investigate what changed in v93.** Freeze the line until a release beats v93 on a fresh panel. |
 | 6 | **Prioritized replay schedules** (NEUROGRAFT) | Archived 8 seeds and 8 new seeds: at 16 replay updates prioritized value MAE 0.059 vs uniform 0.245 (archived 0.145 vs 0.395); roughly 4× fewer updates for equal accuracy. | Aggregates only (no per-seed interval in the native report); tabular navigation task. | **Promote within model-based learners.** Next: per-seed paired intervals and transfer to the ONEIRIS world model. |
-| 7 | **Temporary teaching / distillation after disconnection** (SYMBIOSIS) | Repaired native pilot: transfer 0.52, distillation 0.53, graft 0.48 disconnected, vs live communication collapsing to 0.23. | Two seeds only; the primary panel is not yet rerun. Distillation matches transfer. | Preliminary. Run the native 5-seed primary. |
+| 7 | **Joint worst-condition ensemble selection** (FAULTLINE) | Two 8-seed panels: worst-group test error 0.18–0.20 vs ≈ 0.47 for accuracy-based selection. Complements Tether's correlated-failure result. | Higher mean error (0.12–0.14 vs 0.08–0.09); synthetic sensor conditions. | **Promote for robustness-critical ensembles.** Test the combination with Tether. |
+| 8 | **Temporary teaching / distillation after disconnection** (SYMBIOSIS) | Repaired native pilot: transfer 0.52, distillation 0.53, graft 0.48 disconnected, vs live communication collapsing to 0.23. | Two seeds only; the primary panel is not yet rerun. Distillation matches transfer. | Preliminary. Run the native 5-seed primary. |
 
 ## Demoted or rejected
 
@@ -27,4 +28,8 @@ Ranked by measured benefit on fresh panels, replication, robustness to realistic
 | Grafted agents (ODDITY-LAB) | −26 to −29 pp vs fixed agents on 3 batches (24 pairs). | **Reject.** Agrees with other grafting negatives. |
 | Dual-soma / open / DSAG neurons (Two-Soma lab) | No held-out or stress difference vs point neurons over 20 new seeds. | **Not supported.** |
 | Multi-connectome grafting (Graft-brain, 8 proxies vs 1) | Return Δ +0.22 with mixed sign over 3 seeds; success identical. Consistent with ODDITY and Expanse/Supermix connectome negatives. | **Not supported.** |
+| Variational quantum-circuit controllers (QuantumBot) | 93.9 vs linear 92.0 (CIs overlap); advantage only over random/MLP. | **Not supported** over a linear baseline. |
+| Per-cell self-model for regeneration (morpheus H1) | Author 0.00287 vs zeroed 0.00290 regen loss, CIs overlap (128 tissues). | **Not supported.** |
+| Conserving existing forms under shock (Evolution-Paradox) | Published primary reproduced exactly: −0.22 [−1.07, +0.80], p = 0.69. | **Not supported** (preregistered null, reproduced). |
+| Neuroevolved fluid controllers | Lose to a hand-coded direct-target controller on 3/3 seeds on held-out worlds. | **Not competitive** with a simple heuristic. |
 | SPECTRA phase-spectral / connectome claims under offline replication | 7 of 10 tests reproduce exactly; connectome and PDB tests depend on external data that offline mode replaces. | Archived results stand for the reproducible 7. H2, H3 and H7a need online data to re-verify. |
