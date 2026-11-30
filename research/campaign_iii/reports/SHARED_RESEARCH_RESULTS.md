@@ -33,3 +33,22 @@ The 47 repositories still listed as needing a scientific execution were each ins
 - Results folders are now created before the run, because tools that write into them failed.
 - Required output flags were added for morpheus (`--out`) and fluid-dynamics (`--evaluation-json`).
 - Every failed attempt is kept in the database with its reason and is superseded by a `_retry` record.
+
+## Triage of the 65 previously unverified repositories (2026-11-30)
+
+Every repository was reviewed from its file tree and README, and each disposition and reason is in `portfolio_overrides.json`. **All 173 non-unrelated repositories now carry a source-based disposition. None remains "unverified".**
+
+| Outcome | Count | Notes |
+|---|---|---|
+| Native experiment run | 2 | Evo-OMEGA, DIAMOND-SIM (below) |
+| Training not applicable | ≈ 46 | Visualisers, art/audio generators, CAD/UV/3D editors, notes, timeline and task-manager apps, a Gemini chat app, Scribble Diffusion, Unity/Roblox scripts, an Android app, a PyQt browser, File-Sorter, MalDuino HID scripts, the personal website hub, the NeuroDSL sandboxes, the Italtensor and SYNAPSE-ATLAS workbenches, two compilers/planners, and an analysis workflow |
+| Deterministic tool, no learning endpoint | 10 | Cardiovascular, protein-folding, respiratory-heuristic, gearbox/generator and particle simulators; Neuro-Forge morphology generator; Hybrid-Intel-Studio; brain-stim docs |
+| Blocked, reason recorded | 5 | MEMORY-CARRIER-OBSERVATORY (browser-only research, needs a bridge), CIFAR-100 (dataset + training budget; repo commits a full venv), FIELDLEDGER (no COBOL compiler), Race-ai (turtle GUI), NEUROWEAVE-ANALOG (documentation only) |
+
+| Repository | Protocol | Result | Label |
+|---|---|---|---|
+| DIAMOND-SIM | `compare-original.cjs`, fixed protocol (reads the original through `git show`, so run in the pinned clone) | **1,817/1,817 fields identical** to `docs/benchmarks/original-vs-v3.json`; favours the current core over the frozen original. | Exact reproduction |
+| DIAMOND-SIM | `benchmark.cjs`, default 5 seeds, beam planner vs baseline | Δ +2.03 extrinsic reward, 95 % CI [−4.46, +11.71] | No reliable difference |
+| Evo-OMEGA | `omega.py experiment`: baselines, ablation, gen_001, gen_002_topology, gen_003_lesion_repair; seeds 11, 29, 47 (default) + 101, 202 | The tool labels 18–43 metrics "supported" per protocol. **Every such label has perm p ≥ 0.0625**, the smallest p a 5-pair sign-flip test can reach, and each protocol tests 68–136 metrics without multiplicity correction. | **Descriptive only.** No result reaches α = 0.05. More seeds are needed (≥ 6 pairs to reach p < 0.05 at all, more after correction). |
+
+One driver error: `--output` was placed after the `--` separator in the first Evo-OMEGA submissions, so those jobs failed. They were requeued with the corrected order.

@@ -32,4 +32,5 @@ Ranked by measured benefit on fresh panels, replication, robustness to realistic
 | Per-cell self-model for regeneration (morpheus H1) | Author 0.00287 vs zeroed 0.00290 regen loss, CIs overlap (128 tissues). | **Not supported.** |
 | Conserving existing forms under shock (Evolution-Paradox) | Published primary reproduced exactly: −0.22 [−1.07, +0.80], p = 0.69. | **Not supported** (preregistered null, reproduced). |
 | Neuroevolved fluid controllers | Lose to a hand-coded direct-target controller on 3/3 seeds on held-out worlds. | **Not competitive** with a simple heuristic. |
+| Evo-OMEGA GENESIS "supported" metrics | n = 5 paired seeds: every tool-labelled "supported" metric has p ≥ 0.0625 (the test's floor), 68–136 uncorrected metrics per protocol. | **Unverified**: rerun with ≥ 12 seeds and a single prespecified endpoint. |
 | SPECTRA phase-spectral / connectome claims under offline replication | 7 of 10 tests reproduce exactly; connectome and PDB tests depend on external data that offline mode replaces. | Archived results stand for the reproducible 7. H2, H3 and H7a need online data to re-verify. |
