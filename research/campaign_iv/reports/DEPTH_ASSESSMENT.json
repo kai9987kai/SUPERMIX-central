@@ -22,10 +22,10 @@
  },
  {
   "repository": "CORTEX-ECCNR",
-  "genuine_completed_runs": 1,
-  "distinct_seeds": 1,
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
   "criteria": {
-   "independent_replication": false,
+   "independent_replication": true,
    "baseline": true,
    "extended_training": false,
    "longitudinal": false,
@@ -33,14 +33,11 @@
    "stopping_criterion": false
   },
   "missing": [
-   "independent_replication",
    "extended_training",
    "longitudinal",
    "stopping_criterion"
   ],
-  "queued_c4": [
-   "c4_rep_CORTEX-ECCNR"
-  ],
+  "queued_c4": [],
   "sufficient": false
  },
  {
@@ -508,9 +505,7 @@
    "longitudinal",
    "stopping_criterion"
   ],
-  "queued_c4": [
-   "c4_rep_NEUROGRAFT"
-  ],
+  "queued_c4": [],
   "sufficient": false
  },
  {
@@ -684,9 +679,7 @@
    "heldout",
    "stopping_criterion"
   ],
-  "queued_c4": [
-   "c4_rep_QuantumBot"
-  ],
+  "queued_c4": [],
   "sufficient": false
  },
  {
@@ -943,10 +936,10 @@
  },
  {
   "repository": "SUPERMIX-ANTIPODE",
-  "genuine_completed_runs": 1,
-  "distinct_seeds": 1,
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
   "criteria": {
-   "independent_replication": false,
+   "independent_replication": true,
    "baseline": true,
    "extended_training": false,
    "longitudinal": false,
@@ -954,7 +947,6 @@
    "stopping_criterion": true
   },
   "missing": [
-   "independent_replication",
    "extended_training",
    "longitudinal"
   ],
