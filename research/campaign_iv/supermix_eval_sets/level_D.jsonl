@@ -1,0 +1,140 @@
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 490 is divided by 8?", "answer": 2.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 309, 83, 42, 486, 323?", "answer": 486.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 309, 83, 42, 486, 323?", "answer": 42.0}
+{"level": "D", "task": "D_square", "prompt": "What is 48 squared?", "answer": 2304.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 90702?", "answer": 18.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 11 minutes?", "answer": 660.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 784 and 525 on the number line?", "answer": 259.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 443 is divided by 5?", "answer": 3.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 981, 657, 967, 967, 955?", "answer": 981.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 981, 657, 967, 967, 955?", "answer": 657.0}
+{"level": "D", "task": "D_square", "prompt": "What is 54 squared?", "answer": 2916.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 46757?", "answer": 29.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 62 minutes?", "answer": 3720.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 779 and 704 on the number line?", "answer": 75.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 253 is divided by 7?", "answer": 1.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 183, 87, 136, 258, 992?", "answer": 992.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 183, 87, 136, 258, 992?", "answer": 87.0}
+{"level": "D", "task": "D_square", "prompt": "What is 36 squared?", "answer": 1296.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 41299?", "answer": 25.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 37 minutes?", "answer": 2220.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 520 and 173 on the number line?", "answer": 347.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 123 is divided by 17?", "answer": 4.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 355, 293, 976, 6, 42?", "answer": 976.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 355, 293, 976, 6, 42?", "answer": 6.0}
+{"level": "D", "task": "D_square", "prompt": "What is 59 squared?", "answer": 3481.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 54071?", "answer": 17.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 78 minutes?", "answer": 4680.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 870 and 347 on the number line?", "answer": 523.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 105 is divided by 5?", "answer": 0.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 780, 539, 830, 424, 451?", "answer": 830.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 780, 539, 830, 424, 451?", "answer": 424.0}
+{"level": "D", "task": "D_square", "prompt": "What is 26 squared?", "answer": 676.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 16777?", "answer": 28.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 27 minutes?", "answer": 1620.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 687 and 676 on the number line?", "answer": 11.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 74 is divided by 14?", "answer": 4.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 810, 245, 148, 321, 105?", "answer": 810.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 810, 245, 148, 321, 105?", "answer": 105.0}
+{"level": "D", "task": "D_square", "prompt": "What is 29 squared?", "answer": 841.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 74410?", "answer": 16.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 42 minutes?", "answer": 2520.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 300 and 384 on the number line?", "answer": 84.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 191 is divided by 11?", "answer": 4.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 126, 131, 916, 754, 720?", "answer": 916.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 126, 131, 916, 754, 720?", "answer": 126.0}
+{"level": "D", "task": "D_square", "prompt": "What is 48 squared?", "answer": 2304.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 28003?", "answer": 13.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 23 minutes?", "answer": 1380.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 511 and 800 on the number line?", "answer": 289.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 59 is divided by 5?", "answer": 4.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 104, 318, 44, 617, 567?", "answer": 617.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 104, 318, 44, 617, 567?", "answer": 44.0}
+{"level": "D", "task": "D_square", "prompt": "What is 42 squared?", "answer": 1764.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 83664?", "answer": 27.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 42 minutes?", "answer": 2520.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 984 and 250 on the number line?", "answer": 734.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 145 is divided by 4?", "answer": 1.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 471, 556, 696, 640, 381?", "answer": 696.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 471, 556, 696, 640, 381?", "answer": 381.0}
+{"level": "D", "task": "D_square", "prompt": "What is 45 squared?", "answer": 2025.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 61710?", "answer": 15.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 65 minutes?", "answer": 3900.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 122 and 696 on the number line?", "answer": 574.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 237 is divided by 10?", "answer": 7.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 390, 204, 250, 760, 45?", "answer": 760.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 390, 204, 250, 760, 45?", "answer": 45.0}
+{"level": "D", "task": "D_square", "prompt": "What is 60 squared?", "answer": 3600.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 77991?", "answer": 33.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 67 minutes?", "answer": 4020.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 321 and 717 on the number line?", "answer": 396.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 139 is divided by 13?", "answer": 9.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 835, 658, 85, 177, 76?", "answer": 835.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 835, 658, 85, 177, 76?", "answer": 76.0}
+{"level": "D", "task": "D_square", "prompt": "What is 55 squared?", "answer": 3025.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 57859?", "answer": 34.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 22 minutes?", "answer": 1320.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 467 and 804 on the number line?", "answer": 337.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 459 is divided by 6?", "answer": 3.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 213, 233, 727, 737, 404?", "answer": 737.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 213, 233, 727, 737, 404?", "answer": 213.0}
+{"level": "D", "task": "D_square", "prompt": "What is 24 squared?", "answer": 576.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 28467?", "answer": 27.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 27 minutes?", "answer": 1620.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 585 and 115 on the number line?", "answer": 470.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 339 is divided by 14?", "answer": 3.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 195, 978, 101, 547, 460?", "answer": 978.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 195, 978, 101, 547, 460?", "answer": 101.0}
+{"level": "D", "task": "D_square", "prompt": "What is 46 squared?", "answer": 2116.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 29967?", "answer": 33.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 64 minutes?", "answer": 3840.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 292 and 646 on the number line?", "answer": 354.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 115 is divided by 6?", "answer": 1.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 602, 339, 328, 664, 262?", "answer": 664.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 602, 339, 328, 664, 262?", "answer": 262.0}
+{"level": "D", "task": "D_square", "prompt": "What is 28 squared?", "answer": 784.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 31646?", "answer": 20.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 45 minutes?", "answer": 2700.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 573 and 111 on the number line?", "answer": 462.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 487 is divided by 8?", "answer": 7.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 694, 873, 723, 236, 797?", "answer": 873.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 694, 873, 723, 236, 797?", "answer": 236.0}
+{"level": "D", "task": "D_square", "prompt": "What is 22 squared?", "answer": 484.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 62233?", "answer": 16.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 11 minutes?", "answer": 660.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 792 and 919 on the number line?", "answer": 127.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 33 is divided by 11?", "answer": 0.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 922, 240, 269, 733, 736?", "answer": 922.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 922, 240, 269, 733, 736?", "answer": 240.0}
+{"level": "D", "task": "D_square", "prompt": "What is 24 squared?", "answer": 576.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 74961?", "answer": 27.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 23 minutes?", "answer": 1380.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 313 and 510 on the number line?", "answer": 197.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 429 is divided by 15?", "answer": 9.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 186, 472, 314, 645, 189?", "answer": 645.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 186, 472, 314, 645, 189?", "answer": 186.0}
+{"level": "D", "task": "D_square", "prompt": "What is 29 squared?", "answer": 841.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 46732?", "answer": 22.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 76 minutes?", "answer": 4560.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 140 and 834 on the number line?", "answer": 694.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 166 is divided by 19?", "answer": 14.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 868, 963, 624, 783, 14?", "answer": 963.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 868, 963, 624, 783, 14?", "answer": 14.0}
+{"level": "D", "task": "D_square", "prompt": "What is 44 squared?", "answer": 1936.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 73716?", "answer": 24.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 64 minutes?", "answer": 3840.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 133 and 612 on the number line?", "answer": 479.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 91 is divided by 6?", "answer": 1.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 188, 187, 729, 322, 305?", "answer": 729.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 188, 187, 729, 322, 305?", "answer": 187.0}
+{"level": "D", "task": "D_square", "prompt": "What is 50 squared?", "answer": 2500.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 52885?", "answer": 28.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 55 minutes?", "answer": 3300.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 507 and 321 on the number line?", "answer": 186.0}
+{"level": "D", "task": "D_remainder", "prompt": "What is the remainder when 97 is divided by 6?", "answer": 1.0}
+{"level": "D", "task": "D_max_of_list", "prompt": "What is the largest number in this list: 659, 434, 20, 10, 346?", "answer": 659.0}
+{"level": "D", "task": "D_min_of_list", "prompt": "What is the smallest number in this list: 659, 434, 20, 10, 346?", "answer": 10.0}
+{"level": "D", "task": "D_square", "prompt": "What is 46 squared?", "answer": 2116.0}
+{"level": "D", "task": "D_digit_sum", "prompt": "What is the sum of the digits of 85084?", "answer": 25.0}
+{"level": "D", "task": "D_minutes_to_seconds", "prompt": "How many seconds are in 46 minutes?", "answer": 2760.0}
+{"level": "D", "task": "D_abs_difference", "prompt": "What is the distance between 621 and 203 on the number line?", "answer": 418.0}

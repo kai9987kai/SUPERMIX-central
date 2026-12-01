@@ -1,0 +1,205 @@
+{"level": "A", "task": "arithmetic", "prompt": "Solve this basic math problem: 275 + 692", "answer": 967.0}
+{"level": "A", "task": "percent", "prompt": "What is 25% of 32?", "answer": 8.0}
+{"level": "A", "task": "average", "prompt": "Find the average (mean) of these numbers: 50, 35, 29, 34, 77, 40", "answer": 44.166666666666664}
+{"level": "A", "task": "algebra_one_step", "prompt": "Solve for x: x + 28 = 35", "answer": 7.0}
+{"level": "A", "task": "word_problem", "prompt": "A student has 53 marbles. They get 41 more and then give away 14. How many marbles do they have now?", "answer": 80.0}
+{"level": "A", "task": "multiplication", "prompt": "Solve this basic math problem: 80 x 7", "answer": 560.0}
+{"level": "A", "task": "division", "prompt": "Solve this basic math problem: 192 / 8", "answer": 24.0}
+{"level": "A", "task": "sequence", "prompt": "What comes next in the sequence: 38, 41, 44, 47?", "answer": 50.0}
+{"level": "A", "task": "two_step", "prompt": "What is 50% of 694, then add 41?", "answer": 388.0}
+{"level": "A", "task": "force", "prompt": "Given mass 77 kg and acceleration 4 m/s^2, compute the force.", "answer": 308.0}
+{"level": "A", "task": "acceleration", "prompt": "Find the acceleration produced by 488 N on 122 kg.", "answer": 4.0}
+{"level": "A", "task": "momentum", "prompt": "A 85 kg object moves with velocity 3 m/s. What is its momentum?", "answer": 255.0}
+{"level": "A", "task": "kinetic_energy", "prompt": "A mass of 14 kg moves at velocity 3 m/s. Find the kinetic energy.", "answer": 63.0}
+{"level": "A", "task": "work", "prompt": "Find the work done by 11 N acting over 8 m.", "answer": 88.0}
+{"level": "A", "task": "power", "prompt": "3477 J of work is done in 19 s. What is the power?", "answer": 183.0}
+{"level": "A", "task": "voltage", "prompt": "current 16 A resistance 6 ohm find voltage", "answer": 96.0}
+{"level": "A", "task": "electrical_power", "prompt": "A device runs at 81 V drawing 7 A. What is the electrical power?", "answer": 567.0}
+{"level": "A", "task": "wave_speed", "prompt": "A wave has frequency 22 Hz and wavelength 2 m. What is its speed?", "answer": 44.0}
+{"level": "A", "task": "molarity", "prompt": "moles 76 mol volume 4 L molarity", "answer": 19.0}
+{"level": "A", "task": "combination", "prompt": "n choose k n = 57 k = 2", "answer": 1596.0}
+{"level": "A", "task": "arithmetic_series", "prompt": "sum of arithmetic series first term 18 common difference 3 n 6", "answer": 153.0}
+{"level": "A", "task": "code_loop_add", "prompt": "x = 5\nfor i in range(6): x = x + 8 Give the value of x.", "answer": 53.0}
+{"level": "A", "task": "code_loop_subtract", "prompt": "Python: x = 18\nfor i in range(4): x = x - 3 What is x?", "answer": 6.0}
+{"level": "A", "task": "code_list_sum", "prompt": "nums = [12, 4, 2]\nr = sum(nums) Final r?", "answer": 18.0}
+{"level": "A", "task": "code_list_extreme", "prompt": "nums = [12, 6, 9]\nr = min(nums) Final r?", "answer": 6.0}
+{"level": "A", "task": "code_index", "prompt": "Python: nums = [3, 12, 2]\nr = nums[0] + nums[2] r?", "answer": 5.0}
+{"level": "A", "task": "code_conditional", "prompt": "a = 48; b = 41\nr = a - b if a > b else b - a Final r?", "answer": 7.0}
+{"level": "A", "task": "code_divmod", "prompt": "a = 45; b = 7; r = a % b Final r?", "answer": 3.0}
+{"level": "A", "task": "code_nested_loop", "prompt": "c = 1\nfor i in range(9):\n    for j in range(7): c = c + 1 Give c.", "answer": 64.0}
+{"level": "A", "task": "code_while_accumulate", "prompt": "x = 0\nwhile x <= 37: x = x + 17 What is x after this runs?", "answer": 51.0}
+{"level": "A", "task": "impulse", "prompt": "Given force 18 N and time 9 s, compute the impulse.", "answer": 162.0}
+{"level": "A", "task": "ohms_current", "prompt": "What current flows through 3 ohm at 171 V?", "answer": 57.0}
+{"level": "A", "task": "spring_energy", "prompt": "A spring of constant 2 N/m is stretched 4 m. Find the spring energy.", "answer": 16.0}
+{"level": "A", "task": "permutations", "prompt": "Find the number of permutations of 4 things taken 2 at a time.", "answer": 12.0}
+{"level": "A", "task": "final_velocity", "prompt": "Find the final velocity from initial velocity 27 m/s, acceleration 6 m/s^2 and time 3 s.", "answer": 45.0}
+{"level": "A", "task": "code_range_sum", "prompt": "r = sum(range(3, 5)) Give the value of r.", "answer": 7.0}
+{"level": "A", "task": "code_list_count", "prompt": "nums = [5, 4, 3, 4]\nr = nums.count(4) Give r.", "answer": 2.0}
+{"level": "A", "task": "code_neg_index", "prompt": "nums = [8, 6, 9]\nr = nums[-3] Give r.", "answer": 8.0}
+{"level": "A", "task": "cns_type_count", "prompt": "How many Dm-DRA1 neurons does the male CNS contain?", "answer": 50.0}
+{"level": "A", "task": "cns_side_count", "prompt": "How many vDeltaK neurons are in the right hemisphere of the male CNS?", "answer": 24.0}
+{"level": "A", "task": "cns_pair_synapses", "prompt": "synapses from Y3 to Mi4 in the male CNS", "answer": 8215.0}
+{"level": "A", "task": "arithmetic", "prompt": "Solve this basic math problem: 439 - 12", "answer": 427.0}
+{"level": "A", "task": "percent", "prompt": "What is 20% of 980?", "answer": 196.0}
+{"level": "A", "task": "average", "prompt": "Find the average (mean) of these numbers: 89, 51, 84, 61, 94, 7", "answer": 64.33333333333333}
+{"level": "A", "task": "algebra_one_step", "prompt": "Solve for x: x + 0 = -21", "answer": -21.0}
+{"level": "A", "task": "word_problem", "prompt": "A student has 75 cookies. They get 47 more and then give away 49. How many cookies do they have now?", "answer": 73.0}
+{"level": "A", "task": "multiplication", "prompt": "Solve this basic math problem: 59 x 3", "answer": 177.0}
+{"level": "A", "task": "division", "prompt": "Solve this basic math problem: 344 / 8", "answer": 43.0}
+{"level": "A", "task": "sequence", "prompt": "What comes next in the sequence: 24, 31, 38, 45?", "answer": 52.0}
+{"level": "A", "task": "two_step", "prompt": "What is 20% of 75, then add 19?", "answer": 34.0}
+{"level": "A", "task": "force", "prompt": "A body of mass 44 kg has an acceleration of 8 m/s^2. What is the force?", "answer": 352.0}
+{"level": "A", "task": "acceleration", "prompt": "force 1386 N mass 33 kg find acceleration", "answer": 42.0}
+{"level": "A", "task": "momentum", "prompt": "mass 47 kg velocity 3 m/s find momentum", "answer": 141.0}
+{"level": "A", "task": "kinetic_energy", "prompt": "What is the kinetic energy of a 10 kg body at 4 m/s?", "answer": 80.0}
+{"level": "A", "task": "work", "prompt": "A force of 12 N moves an object 3 m. How much work is done?", "answer": 36.0}
+{"level": "A", "task": "power", "prompt": "1044 J of work is done in 29 s. What is the power?", "answer": 36.0}
+{"level": "A", "task": "voltage", "prompt": "A current of 32 A flows through 9 ohm. What is the voltage?", "answer": 288.0}
+{"level": "A", "task": "electrical_power", "prompt": "A device runs at 46 V drawing 3 A. What is the electrical power?", "answer": 138.0}
+{"level": "A", "task": "wave_speed", "prompt": "A wave has frequency 71 Hz and wavelength 3 m. What is its speed?", "answer": 213.0}
+{"level": "A", "task": "molarity", "prompt": "28 mol of solute is dissolved in 2 L. What is the molarity?", "answer": 14.0}
+{"level": "A", "task": "combination", "prompt": "Find the number of combinations of 52 things taken 2 at a time.", "answer": 1326.0}
+{"level": "A", "task": "arithmetic_series", "prompt": "An arithmetic series starts at 4 with common difference 5. What is the sum of the first 6 terms?", "answer": 99.0}
+{"level": "A", "task": "code_loop_add", "prompt": "x = 0\nfor i in range(6): x = x + 7 Give the value of x.", "answer": 42.0}
+{"level": "A", "task": "code_loop_subtract", "prompt": "x = 93\nfor i in range(7): x = x - 2 What is x after this runs?", "answer": 79.0}
+{"level": "A", "task": "code_list_sum", "prompt": "Python: nums = [5, 10, 6]\nr = sum(nums) r?", "answer": 21.0}
+{"level": "A", "task": "code_list_extreme", "prompt": "Trace this. nums = [6, 13, 2]\nr = min(nums) r?", "answer": 2.0}
+{"level": "A", "task": "code_index", "prompt": "Python: nums = [2, 8, 13]\nr = nums[0] + nums[1] r?", "answer": 10.0}
+{"level": "A", "task": "code_conditional", "prompt": "Python: a = 57; b = 26\nr = a - b if a > b else b - a r?", "answer": 31.0}
+{"level": "A", "task": "code_divmod", "prompt": "Python: a = 21; b = 3; r = a // b r?", "answer": 7.0}
+{"level": "A", "task": "code_nested_loop", "prompt": "Python: c = 9\nfor i in range(2):\n    for j in range(7): c = c + 1 c?", "answer": 23.0}
+{"level": "A", "task": "code_while_accumulate", "prompt": "What does x hold at the end? x = 0\nwhile x <= 21: x = x + 6", "answer": 24.0}
+{"level": "A", "task": "impulse", "prompt": "A force of 58 N acts for 4 s. What is the impulse?", "answer": 232.0}
+{"level": "A", "task": "ohms_current", "prompt": "A voltage of 33 V is applied across 3 ohm. What is the current?", "answer": 11.0}
+{"level": "A", "task": "spring_energy", "prompt": "What is the elastic potential energy of a 10 N/m spring extended 6 m?", "answer": 180.0}
+{"level": "A", "task": "permutations", "prompt": "In how many ways can 2 items be arranged in order from 7?", "answer": 42.0}
+{"level": "A", "task": "final_velocity", "prompt": "Starting at 57 m/s with acceleration 3 m/s^2, what is the velocity after 2 s?", "answer": 63.0}
+{"level": "A", "task": "code_range_sum", "prompt": "Python: r = sum(range(3, 8)) What is r?", "answer": 25.0}
+{"level": "A", "task": "code_list_count", "prompt": "nums = [2, 7, 5, 2]\nr = nums.count(2) What is r?", "answer": 2.0}
+{"level": "A", "task": "code_neg_index", "prompt": "nums = [11, 8, 6]\nr = nums[-3] Final r?", "answer": 11.0}
+{"level": "A", "task": "cns_type_count", "prompt": "Count the neurons of cell type SLP289 in the male CNS connectome.", "answer": 11.0}
+{"level": "A", "task": "cns_side_count", "prompt": "Count the left side neurons of cell type CB2558 in the male CNS.", "answer": 7.0}
+{"level": "A", "task": "cns_pair_synapses", "prompt": "Count the synapses from cell type L2 onto cell type L4 in the male CNS connectome.", "answer": 23022.0}
+{"level": "A", "task": "arithmetic", "prompt": "Solve this basic math problem: 710 + 249", "answer": 959.0}
+{"level": "A", "task": "percent", "prompt": "What is 15% of 742?", "answer": 111.3}
+{"level": "A", "task": "average", "prompt": "Find the average (mean) of these numbers: 93, 94, 94, 6, 29", "answer": 63.2}
+{"level": "A", "task": "algebra_one_step", "prompt": "Solve for x: x + 9 = 36", "answer": 27.0}
+{"level": "A", "task": "word_problem", "prompt": "A student has 45 cookies. They get 22 more and then give away 18. How many cookies do they have now?", "answer": 49.0}
+{"level": "A", "task": "multiplication", "prompt": "Solve this basic math problem: 16 x 4", "answer": 64.0}
+{"level": "A", "task": "division", "prompt": "Solve this basic math problem: 270 / 9", "answer": 30.0}
+{"level": "A", "task": "sequence", "prompt": "What comes next in the sequence: 16, 22, 28, 34?", "answer": 40.0}
+{"level": "A", "task": "two_step", "prompt": "What is 50% of 664, then subtract 17?", "answer": 315.0}
+{"level": "A", "task": "force", "prompt": "What force acts on mass 30 kg with acceleration 3 m/s^2?", "answer": 90.0}
+{"level": "A", "task": "acceleration", "prompt": "Find the acceleration produced by 1134 N on 63 kg.", "answer": 18.0}
+{"level": "A", "task": "momentum", "prompt": "What is the linear momentum for mass 52 kg and velocity 4 m/s?", "answer": 208.0}
+{"level": "A", "task": "kinetic_energy", "prompt": "mass 14 kg velocity 9 m/s kinetic energy", "answer": 567.0}
+{"level": "A", "task": "work", "prompt": "Find the work done by 59 N acting over 7 m.", "answer": 413.0}
+{"level": "A", "task": "power", "prompt": "3200 J of work is done in 32 s. What is the power?", "answer": 100.0}
+{"level": "A", "task": "voltage", "prompt": "current 13 A resistance 7 ohm find voltage", "answer": 91.0}
+{"level": "A", "task": "electrical_power", "prompt": "A device runs at 45 V drawing 2 A. What is the electrical power?", "answer": 90.0}
+{"level": "A", "task": "wave_speed", "prompt": "Find the speed of a wave of frequency 98 Hz and wavelength 2 m.", "answer": 196.0}
+{"level": "A", "task": "molarity", "prompt": "moles 1305 mol volume 29 L molarity", "answer": 45.0}
+{"level": "A", "task": "combination", "prompt": "In how many ways can 2 items be chosen from 24?", "answer": 276.0}
+{"level": "A", "task": "arithmetic_series", "prompt": "Find the sum of 8 terms of an arithmetic progression with first term 20 and difference 5.", "answer": 300.0}
+{"level": "A", "task": "code_loop_add", "prompt": "Trace this Python and give x. x = 1\nfor i in range(3): x = x + 2", "answer": 7.0}
+{"level": "A", "task": "code_loop_subtract", "prompt": "Python: x = 73\nfor i in range(3): x = x - 6 What is x?", "answer": 55.0}
+{"level": "A", "task": "code_list_sum", "prompt": "Trace this. nums = [8, 3, 16]\nr = sum(nums) r?", "answer": 27.0}
+{"level": "A", "task": "code_list_extreme", "prompt": "nums = [8, 15, 14]\nr = max(nums) What is r?", "answer": 15.0}
+{"level": "A", "task": "code_index", "prompt": "Trace this. nums = [2, 12, 13]\nr = nums[0] + nums[2] r?", "answer": 15.0}
+{"level": "A", "task": "code_conditional", "prompt": "a = 35; b = 31\nr = a - b if a > b else b - a Give r.", "answer": 4.0}
+{"level": "A", "task": "code_divmod", "prompt": "a = 24; b = 6; r = a % b Give r.", "answer": 0.0}
+{"level": "A", "task": "code_nested_loop", "prompt": "c = 7\nfor i in range(3):\n    for j in range(3): c = c + 1 Final c?", "answer": 16.0}
+{"level": "A", "task": "code_while_accumulate", "prompt": "x = 0\nwhile x <= 23: x = x + 8 What is x after this runs?", "answer": 24.0}
+{"level": "A", "task": "impulse", "prompt": "Given force 37 N and time 3 s, compute the impulse.", "answer": 111.0}
+{"level": "A", "task": "ohms_current", "prompt": "voltage 220 V resistance 5 ohm find the current", "answer": 44.0}
+{"level": "A", "task": "spring_energy", "prompt": "Compute the spring energy for spring constant 8 N/m and extension 7 m.", "answer": 196.0}
+{"level": "A", "task": "permutations", "prompt": "permutations n = 10 k = 2", "answer": 90.0}
+{"level": "A", "task": "final_velocity", "prompt": "initial velocity 51 m/s acceleration 4 m/s^2 time 5 s final velocity", "answer": 71.0}
+{"level": "A", "task": "code_range_sum", "prompt": "r = sum(range(2, 6)) What is r after this runs?", "answer": 14.0}
+{"level": "A", "task": "code_list_count", "prompt": "nums = [7, 4, 6, 3]\nr = nums.count(4) Give r.", "answer": 1.0}
+{"level": "A", "task": "code_neg_index", "prompt": "nums = [2, 6, 11]\nr = nums[-1] Final r?", "answer": 11.0}
+{"level": "A", "task": "cns_type_count", "prompt": "In the male CNS, how many neurons have the cell type MeLo6?", "answer": 62.0}
+{"level": "A", "task": "cns_side_count", "prompt": "type JO-B-unclear left side neuron count in the male CNS", "answer": 2.0}
+{"level": "A", "task": "cns_pair_synapses", "prompt": "How many synapses go from type Tm39 to type TmY17 in the male CNS?", "answer": 11525.0}
+{"level": "A", "task": "arithmetic", "prompt": "Solve this basic math problem: 609 + 488", "answer": 1097.0}
+{"level": "A", "task": "percent", "prompt": "What is 10% of 541?", "answer": 54.1}
+{"level": "A", "task": "average", "prompt": "Find the average (mean) of these numbers: 76, 34, 47, 77, 86", "answer": 64.0}
+{"level": "A", "task": "algebra_one_step", "prompt": "Solve for x: x + 26 = -1", "answer": -27.0}
+{"level": "A", "task": "word_problem", "prompt": "A student has 52 notebooks. They get 46 more and then give away 32. How many notebooks do they have now?", "answer": 66.0}
+{"level": "A", "task": "multiplication", "prompt": "Solve this basic math problem: 44 x 2", "answer": 88.0}
+{"level": "A", "task": "division", "prompt": "Solve this basic math problem: 224 / 7", "answer": 32.0}
+{"level": "A", "task": "sequence", "prompt": "What comes next in the sequence: 22, 33, 44, 55?", "answer": 66.0}
+{"level": "A", "task": "two_step", "prompt": "What is 50% of 872, then subtract 24?", "answer": 412.0}
+{"level": "A", "task": "force", "prompt": "Find the force on a 91 kg mass accelerating at 8 m/s^2.", "answer": 728.0}
+{"level": "A", "task": "acceleration", "prompt": "A force of 902 N acts on a mass of 41 kg. What is the acceleration?", "answer": 22.0}
+{"level": "A", "task": "momentum", "prompt": "mass 46 kg velocity 3 m/s find momentum", "answer": 138.0}
+{"level": "A", "task": "kinetic_energy", "prompt": "mass 2 kg velocity 6 m/s kinetic energy", "answer": 36.0}
+{"level": "A", "task": "work", "prompt": "A force of 64 N moves an object 2 m. How much work is done?", "answer": 128.0}
+{"level": "A", "task": "power", "prompt": "Find the power when 3774 J is delivered over 17 s.", "answer": 222.0}
+{"level": "A", "task": "voltage", "prompt": "current 86 A resistance 8 ohm find voltage", "answer": 688.0}
+{"level": "A", "task": "electrical_power", "prompt": "voltage 21 V current 6 A electrical power", "answer": 126.0}
+{"level": "A", "task": "wave_speed", "prompt": "Find the speed of a wave of frequency 89 Hz and wavelength 5 m.", "answer": 445.0}
+{"level": "A", "task": "molarity", "prompt": "Find the concentration of 663 moles in 39 litres.", "answer": 17.0}
+{"level": "A", "task": "combination", "prompt": "n choose k n = 10 k = 2", "answer": 45.0}
+{"level": "A", "task": "arithmetic_series", "prompt": "sum of arithmetic series first term 3 common difference 3 n 6", "answer": 63.0}
+{"level": "A", "task": "code_loop_add", "prompt": "What does x hold at the end? x = 8\nfor i in range(4): x = x + 9", "answer": 44.0}
+{"level": "A", "task": "code_loop_subtract", "prompt": "What does x hold at the end? x = 56\nfor i in range(6): x = x - 6", "answer": 20.0}
+{"level": "A", "task": "code_list_sum", "prompt": "nums = [16, 8, 7]\nr = sum(nums) What is r?", "answer": 31.0}
+{"level": "A", "task": "code_list_extreme", "prompt": "nums = [14, 5, 8]\nr = max(nums) Final r?", "answer": 14.0}
+{"level": "A", "task": "code_index", "prompt": "nums = [10, 2, 5]\nr = nums[0] + nums[2] Give r.", "answer": 15.0}
+{"level": "A", "task": "code_conditional", "prompt": "a = 54; b = 16\nr = a - b if a > b else b - a Final r?", "answer": 38.0}
+{"level": "A", "task": "code_divmod", "prompt": "a = 28; b = 4; r = a % b Final r?", "answer": 0.0}
+{"level": "A", "task": "code_nested_loop", "prompt": "c = 4\nfor i in range(7):\n    for j in range(2): c = c + 1 Final c?", "answer": 18.0}
+{"level": "A", "task": "code_while_accumulate", "prompt": "Python: x = 0\nwhile x <= 24: x = x + 8 What is x?", "answer": 32.0}
+{"level": "A", "task": "impulse", "prompt": "What impulse does a 92 N force give over 2 s?", "answer": 184.0}
+{"level": "A", "task": "ohms_current", "prompt": "A voltage of 24 V is applied across 2 ohm. What is the current?", "answer": 12.0}
+{"level": "A", "task": "spring_energy", "prompt": "A spring of constant 4 N/m is stretched 5 m. Find the spring energy.", "answer": 50.0}
+{"level": "A", "task": "permutations", "prompt": "How many ordered arrangements of 2 are there from 9 items?", "answer": 72.0}
+{"level": "A", "task": "final_velocity", "prompt": "initial velocity 31 m/s acceleration 3 m/s^2 time 8 s final velocity", "answer": 55.0}
+{"level": "A", "task": "code_range_sum", "prompt": "What does r hold at the end? r = sum(range(2, 8))", "answer": 27.0}
+{"level": "A", "task": "code_list_count", "prompt": "nums = [7, 5, 5, 4]\nr = nums.count(5) Give r.", "answer": 2.0}
+{"level": "A", "task": "code_neg_index", "prompt": "nums = [9, 10, 13]\nr = nums[-1] What is r?", "answer": 13.0}
+{"level": "A", "task": "cns_type_count", "prompt": "How many AN10B053 neurons does the male CNS contain?", "answer": 11.0}
+{"level": "A", "task": "cns_side_count", "prompt": "How many neurons of type SNxx20 are on the left side of the male CNS?", "answer": 15.0}
+{"level": "A", "task": "cns_pair_synapses", "prompt": "In the male CNS, how many synapses does type Y12 make onto type LPLC1?", "answer": 4129.0}
+{"level": "A", "task": "arithmetic", "prompt": "Solve this basic math problem: 944 + 399", "answer": 1343.0}
+{"level": "A", "task": "percent", "prompt": "What is 5% of 1509?", "answer": 75.45}
+{"level": "A", "task": "average", "prompt": "Find the average (mean) of these numbers: 62, 75, 18, 49, 6", "answer": 42.0}
+{"level": "A", "task": "algebra_one_step", "prompt": "Solve for x: x + -13 = 11", "answer": 24.0}
+{"level": "A", "task": "word_problem", "prompt": "A student has 70 notebooks. They get 58 more and then give away 35. How many notebooks do they have now?", "answer": 93.0}
+{"level": "A", "task": "multiplication", "prompt": "Solve this basic math problem: 37 x 6", "answer": 222.0}
+{"level": "A", "task": "division", "prompt": "Solve this basic math problem: 77 / 7", "answer": 11.0}
+{"level": "A", "task": "sequence", "prompt": "What comes next in the sequence: 35, 41, 47, 53?", "answer": 59.0}
+{"level": "A", "task": "two_step", "prompt": "What is 50% of 92, then add 37?", "answer": 83.0}
+{"level": "A", "task": "force", "prompt": "A body of mass 86 kg has an acceleration of 2 m/s^2. What is the force?", "answer": 172.0}
+{"level": "A", "task": "acceleration", "prompt": "What acceleration results from a 1700 N force on a 100 kg body?", "answer": 17.0}
+{"level": "A", "task": "momentum", "prompt": "mass 73 kg velocity 2 m/s find momentum", "answer": 146.0}
+{"level": "A", "task": "kinetic_energy", "prompt": "A mass of 14 kg moves at velocity 3 m/s. Find the kinetic energy.", "answer": 63.0}
+{"level": "A", "task": "work", "prompt": "What work is done when a 82 N force acts through 5 m?", "answer": 410.0}
+{"level": "A", "task": "power", "prompt": "What power corresponds to 2800 joules in 35 seconds?", "answer": 80.0}
+{"level": "A", "task": "voltage", "prompt": "Find the potential difference across 7 ohm carrying 14 A.", "answer": 98.0}
+{"level": "A", "task": "electrical_power", "prompt": "Find the power dissipated at 72 V and 9 A.", "answer": 648.0}
+{"level": "A", "task": "wave_speed", "prompt": "What is the wave speed at 22 Hz with a 7 m wavelength?", "answer": 154.0}
+{"level": "A", "task": "molarity", "prompt": "Find the concentration of 192 moles in 32 litres.", "answer": 6.0}
+{"level": "A", "task": "combination", "prompt": "Find the number of combinations of 59 things taken 2 at a time.", "answer": 1711.0}
+{"level": "A", "task": "arithmetic_series", "prompt": "sum of arithmetic series first term 10 common difference 5 n 10", "answer": 325.0}
+{"level": "A", "task": "code_loop_add", "prompt": "Python: x = 9\nfor i in range(4): x = x + 5 What is x?", "answer": 29.0}
+{"level": "A", "task": "code_loop_subtract", "prompt": "x = 16\nfor i in range(5): x = x - 3 What is x after this runs?", "answer": 1.0}
+{"level": "A", "task": "code_list_sum", "prompt": "nums = [7, 2, 13]\nr = sum(nums) What is r?", "answer": 22.0}
+{"level": "A", "task": "code_list_extreme", "prompt": "Trace this. nums = [14, 10, 2]\nr = min(nums) r?", "answer": 2.0}
+{"level": "A", "task": "code_index", "prompt": "Trace this. nums = [2, 5, 4]\nr = nums[0] + nums[1] r?", "answer": 7.0}
+{"level": "A", "task": "code_conditional", "prompt": "a = 43; b = 30\nr = a - b if a > b else b - a Give r.", "answer": 13.0}
+{"level": "A", "task": "code_divmod", "prompt": "a = 22; b = 3; r = a % b Give r.", "answer": 1.0}
+{"level": "A", "task": "code_nested_loop", "prompt": "c = 3\nfor i in range(8):\n    for j in range(6): c = c + 1 Give c.", "answer": 51.0}
+{"level": "A", "task": "code_while_accumulate", "prompt": "Trace this Python and give x. x = 0\nwhile x <= 52: x = x + 18", "answer": 54.0}
+{"level": "A", "task": "impulse", "prompt": "Find the impulse delivered by 61 N applied for 9 s.", "answer": 549.0}
+{"level": "A", "task": "ohms_current", "prompt": "What current flows through 4 ohm at 132 V?", "answer": 33.0}
+{"level": "A", "task": "spring_energy", "prompt": "A spring of constant 12 N/m is stretched 2 m. Find the spring energy.", "answer": 24.0}
+{"level": "A", "task": "permutations", "prompt": "Find the number of permutations of 10 things taken 2 at a time.", "answer": 90.0}
+{"level": "A", "task": "final_velocity", "prompt": "Starting at 18 m/s with acceleration 9 m/s^2, what is the velocity after 2 s?", "answer": 36.0}
+{"level": "A", "task": "code_range_sum", "prompt": "Python: r = sum(range(9)) What is r?", "answer": 36.0}
+{"level": "A", "task": "code_list_count", "prompt": "nums = [4, 4, 4, 6]\nr = nums.count(4) What is r?", "answer": 3.0}
+{"level": "A", "task": "code_neg_index", "prompt": "nums = [10, 2, 4]\nr = nums[-2] Final r?", "answer": 2.0}
+{"level": "A", "task": "cns_type_count", "prompt": "type vDeltaC neuron count in the male CNS", "answer": 27.0}
+{"level": "A", "task": "cns_side_count", "prompt": "Count the right side neurons of cell type INXXX287 in the male CNS.", "answer": 6.0}
+{"level": "A", "task": "cns_pair_synapses", "prompt": "How many synapses go from type Dm2 to type Cm9 in the male CNS?", "answer": 23229.0}

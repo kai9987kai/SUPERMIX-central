@@ -1,0 +1,120 @@
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 8295 - 5406", "answer": 2889.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 66 x 99", "answer": 6534.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 1800?", "answer": 810.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 87, 56, 50, 14, 13, 14, 10", "answer": 34.857142857142854}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -302 = -274", "answer": 28.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 167, 157, 147, 137?", "answer": 127.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 5638 + 9847", "answer": 15485.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 89 x 79", "answer": 7031.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 1720?", "answer": 774.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 69, 13, 96, 17, 67, 54, 53", "answer": 52.714285714285715}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 124 = -100", "answer": -224.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 125, 115, 105, 95?", "answer": 85.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 5717 - 6941", "answer": -1224.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 41 x 98", "answer": 4018.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 480?", "answer": 168.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 87, 43, 40, 20, 65, 31, 52", "answer": 48.285714285714285}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -84 = -578", "answer": -494.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 131, 128, 125, 122?", "answer": 119.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 5827 - 1794", "answer": 4033.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 76 x 93", "answer": 7068.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 800?", "answer": 280.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 35, 17, 26, 86, 84, 52, 47, 8", "answer": 44.375}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -272 = -726", "answer": -454.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 188, 181, 174, 167?", "answer": 160.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 8191 + 7632", "answer": 15823.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 84 x 25", "answer": 2100.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 1660?", "answer": 581.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 94, 55, 63, 43, 99, 19, 73", "answer": 63.714285714285715}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -341 = -539", "answer": -198.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 92, 89, 86, 83?", "answer": 80.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 6359 + 6510", "answer": 12869.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 38 x 68", "answer": 2584.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 80?", "answer": 28.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 98, 53, 39, 54, 62, 77, 30", "answer": 59.0}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 310 = 577", "answer": 267.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 152, 141, 130, 119?", "answer": 108.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 8047 + 7267", "answer": 15314.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 60 x 70", "answer": 4200.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 1800?", "answer": 630.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 55, 52, 25, 64, 93, 71, 13", "answer": 53.285714285714285}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 219 = 713", "answer": 494.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 109, 103, 97, 91?", "answer": 85.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 3488 - 2080", "answer": 1408.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 43 x 31", "answer": 1333.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 40?", "answer": 18.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 38, 91, 30, 95, 59, 46, 30", "answer": 55.57142857142857}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 416 = 81", "answer": -335.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 86, 76, 66, 56?", "answer": 46.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 7646 + 7011", "answer": 14657.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 79 x 63", "answer": 4977.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 40?", "answer": 18.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 44, 38, 92, 92, 98, 74, 99, 16", "answer": 69.125}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -14 = -9", "answer": 5.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 88, 79, 70, 61?", "answer": 52.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 8967 - 3203", "answer": 5764.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 90 x 53", "answer": 4770.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 7% of 1980?", "answer": 138.6}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 97, 75, 38, 26, 20, 28, 65, 73", "answer": 52.75}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -375 = -249", "answer": 126.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 177, 171, 165, 159?", "answer": 153.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 5661 + 3863", "answer": 9524.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 98 x 50", "answer": 4900.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 7% of 800?", "answer": 56.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 30, 31, 90, 91, 97, 33, 56", "answer": 61.142857142857146}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 450 = 141", "answer": -309.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 130, 119, 108, 97?", "answer": 86.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 6058 - 6290", "answer": -232.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 96 x 78", "answer": 7488.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 360?", "answer": 126.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 88, 38, 57, 13, 94, 14, 8, 63", "answer": 46.875}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 273 = 96", "answer": -177.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 138, 130, 122, 114?", "answer": 106.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 9674 - 3775", "answer": 5899.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 12 x 94", "answer": 1128.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 1860?", "answer": 651.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 67, 42, 97, 29, 72, 46, 20, 14", "answer": 48.375}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -451 = -875", "answer": -424.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 198, 191, 184, 177?", "answer": 170.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 7798 + 4765", "answer": 12563.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 92 x 99", "answer": 9108.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 920?", "answer": 414.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 22, 12, 89, 92, 42, 61, 69, 9", "answer": 49.5}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 444 = 926", "answer": 482.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 150, 146, 142, 138?", "answer": 134.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 7837 + 4901", "answer": 12738.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 68 x 28", "answer": 1904.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 1480?", "answer": 666.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 81, 36, 94, 70, 8, 74, 70, 16", "answer": 56.125}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 467 = 797", "answer": 330.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 198, 192, 186, 180?", "answer": 174.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 2510 - 9099", "answer": -6589.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 62 x 11", "answer": 682.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 1140?", "answer": 513.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 13, 14, 76, 68, 7, 21, 82, 17", "answer": 37.25}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -56 = 211", "answer": 267.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 81, 77, 73, 69?", "answer": 65.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 8080 + 6833", "answer": 14913.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 98 x 59", "answer": 5782.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 620?", "answer": 279.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 14, 14, 30, 23, 48, 82, 52, 46", "answer": 38.625}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -487 = -987", "answer": -500.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 115, 107, 99, 91?", "answer": 83.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 5148 - 1452", "answer": 3696.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 67 x 70", "answer": 4690.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 45% of 480?", "answer": 216.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 31, 73, 60, 50, 70, 57, 46", "answer": 55.285714285714285}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + -499 = -425", "answer": 74.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 158, 154, 150, 146?", "answer": 142.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 9298 - 4779", "answer": 4519.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 86 x 40", "answer": 3440.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 1660?", "answer": 581.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 46, 19, 83, 95, 37, 99, 89", "answer": 66.85714285714286}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 364 = 814", "answer": 450.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 66, 64, 62, 60?", "answer": 58.0}
+{"level": "B", "task": "B_arith_4digit", "prompt": "Solve this basic math problem: 8414 + 4329", "answer": 12743.0}
+{"level": "B", "task": "B_mult_2x2", "prompt": "Solve this basic math problem: 87 x 82", "answer": 7134.0}
+{"level": "B", "task": "B_percent_uncommon", "prompt": "What is 35% of 120?", "answer": 42.0}
+{"level": "B", "task": "B_mean_long", "prompt": "Find the average (mean) of these numbers: 90, 76, 84, 61, 23, 32, 35", "answer": 57.285714285714285}
+{"level": "B", "task": "B_algebra_large", "prompt": "Solve for x: x + 411 = 315", "answer": -96.0}
+{"level": "B", "task": "B_sequence_decreasing", "prompt": "What comes next in the sequence: 144, 139, 134, 129?", "answer": 124.0}

@@ -1,0 +1,26 @@
+{
+ "generator_sha256": "e773fb77b2086877ec9e75488e1acd0a8f6d126208a7b86a9dba916ca9becc80",
+ "supermix_revision": "C:\\Users\\kai99\\Desktop\\New folder (9)\\Supermix\\source\\eval_problem_solving.py",
+ "files": {
+  "level_A.jsonl": {
+   "n": 205,
+   "sha256": "0ddd867357fae6904aba5a7c2ee67d4424a5b6d5aef35426c40a0e3a41d01c21"
+  },
+  "level_B.jsonl": {
+   "n": 120,
+   "sha256": "918b8b77aa467a9ca658bf8940922cd047030071fbd0c2ef7c425770a97e3b88"
+  },
+  "level_C.jsonl": {
+   "n": 120,
+   "sha256": "648f02325768bc0fd994a41524dcb6b928fc10e0ba65a6b74fbe1f4f201a8742"
+  },
+  "level_D.jsonl": {
+   "n": 140,
+   "sha256": "a27ba536947b9edaf0668d56f7b62104f7f02b770b389f69503aa66e10a345e1"
+  },
+  "level_E.jsonl": {
+   "n": 100,
+   "sha256": "25bc94361919a8f9d20f08651bfc751ffad1d9eb0db38dd7969372a7817fe2ca"
+  }
+ }
+}

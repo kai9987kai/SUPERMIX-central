@@ -1,0 +1,100 @@
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 30, 5, 80, 77, then add 42.", "answer": 90.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -5 = -2, then multiply x by 7.", "answer": 21.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 176 and 42?", "answer": 43.6}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 20, 24, 28, 32? Multiply that term by 4.", "answer": 144.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 72 by 9 and then subtract 29.", "answer": 619.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 34, 66, 22, 91, then add 28.", "answer": 81.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -18 = -9, then multiply x by 5.", "answer": 45.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 50% of the sum of 394 and 294?", "answer": 344.0}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 3, 14, 25, 36? Multiply that term by 5.", "answer": 235.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 50 by 5 and then subtract 42.", "answer": 208.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 48, 67, 45, 97, then add 13.", "answer": 77.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 19 = 8, then multiply x by 8.", "answer": -88.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 50% of the sum of 329 and 83?", "answer": 206.0}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 24, 34, 44, 54? Multiply that term by 5.", "answer": 320.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 22 by 4 and then subtract 19.", "answer": 69.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 10, 7, 43, 84, then add 48.", "answer": 84.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -8 = -8, then multiply x by 5.", "answer": 0.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 10% of the sum of 13 and 154?", "answer": 16.7}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 5, 8, 11, 14? Multiply that term by 2.", "answer": 34.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 94 by 4 and then subtract 27.", "answer": 349.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 66, 80, 68, 44, then add 44.", "answer": 108.5}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 13 = 20, then multiply x by 5.", "answer": 35.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 197 and 216?", "answer": 82.6}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 20, 32, 44, 56? Multiply that term by 2.", "answer": 136.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 16 by 8 and then subtract 17.", "answer": 111.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 31, 61, 22, 41, then add 9.", "answer": 47.75}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -12 = -10, then multiply x by 5.", "answer": 10.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 189 and 304?", "answer": 98.6}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 21, 25, 29, 33? Multiply that term by 3.", "answer": 111.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 56 by 7 and then subtract 48.", "answer": 344.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 76, 14, 80, 7, then add 28.", "answer": 72.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 15 = 34, then multiply x by 4.", "answer": 76.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 170 and 247?", "answer": 83.4}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 15, 25, 35, 45? Multiply that term by 3.", "answer": 165.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 33 by 6 and then subtract 30.", "answer": 168.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 11, 24, 89, 5, then add 41.", "answer": 73.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -10 = 2, then multiply x by 7.", "answer": 84.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 338 and 88?", "answer": 85.2}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 4, 7, 10, 13? Multiply that term by 4.", "answer": 64.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 39 by 3 and then subtract 9.", "answer": 108.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 24, 20, 86, 81, then add 30.", "answer": 82.75}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -16 = -12, then multiply x by 2.", "answer": 8.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 166 and 233?", "answer": 79.8}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 34, 41, 48, 55? Multiply that term by 5.", "answer": 310.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 94 by 3 and then subtract 31.", "answer": 251.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 37, 86, 32, 83, then add 35.", "answer": 94.5}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -8 = -28, then multiply x by 8.", "answer": -160.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 118 and 87?", "answer": 41.0}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 38, 40, 42, 44? Multiply that term by 3.", "answer": 138.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 33 by 8 and then subtract 37.", "answer": 227.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 89, 8, 25, 66, then add 17.", "answer": 64.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -13 = -20, then multiply x by 8.", "answer": -56.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 50% of the sum of 183 and 45?", "answer": 114.0}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 6, 11, 16, 21? Multiply that term by 5.", "answer": 130.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 89 by 9 and then subtract 14.", "answer": 787.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 49, 74, 32, 91, then add 19.", "answer": 80.5}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 17 = 36, then multiply x by 4.", "answer": 76.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 25% of the sum of 50 and 343?", "answer": 98.25}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 39, 42, 45, 48? Multiply that term by 2.", "answer": 102.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 81 by 7 and then subtract 52.", "answer": 515.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 73, 23, 72, 84, then add 36.", "answer": 99.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -10 = 10, then multiply x by 7.", "answer": 140.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 25% of the sum of 146 and 331?", "answer": 119.25}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 7, 16, 25, 34? Multiply that term by 4.", "answer": 172.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 45 by 4 and then subtract 13.", "answer": 167.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 89, 72, 59, 56, then add 43.", "answer": 112.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 3 = 22, then multiply x by 7.", "answer": 133.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 50% of the sum of 148 and 379?", "answer": 263.5}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 29, 31, 33, 35? Multiply that term by 4.", "answer": 148.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 93 by 8 and then subtract 5.", "answer": 739.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 91, 19, 69, 30, then add 6.", "answer": 58.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + -9 = -4, then multiply x by 7.", "answer": 35.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 136 and 48?", "answer": 36.8}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 34, 44, 54, 64? Multiply that term by 2.", "answer": 148.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 23 by 4 and then subtract 8.", "answer": 84.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 46, 90, 56, 76, then add 39.", "answer": 106.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 17 = 7, then multiply x by 7.", "answer": -70.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 50% of the sum of 19 and 108?", "answer": 63.5}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 8, 20, 32, 44? Multiply that term by 3.", "answer": 168.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 72 by 8 and then subtract 6.", "answer": 570.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 40, 8, 38, 82, then add 22.", "answer": 64.0}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 20 = 27, then multiply x by 4.", "answer": 28.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 185 and 282?", "answer": 93.4}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 22, 24, 26, 28? Multiply that term by 5.", "answer": 150.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 53 by 2 and then subtract 58.", "answer": 48.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 40, 54, 22, 85, then add 20.", "answer": 70.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 13 = 3, then multiply x by 8.", "answer": -80.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 20% of the sum of 224 and 312?", "answer": 107.2}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 36, 45, 54, 63? Multiply that term by 3.", "answer": 216.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 35 by 8 and then subtract 41.", "answer": 239.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 81, 31, 17, 5, then add 40.", "answer": 73.5}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 11 = 28, then multiply x by 8.", "answer": 136.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 50% of the sum of 188 and 68?", "answer": 128.0}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 31, 34, 37, 40? Multiply that term by 4.", "answer": 172.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 36 by 5 and then subtract 58.", "answer": 122.0}
+{"level": "E", "task": "E_mean_then_add", "prompt": "Find the average (mean) of these numbers: 36, 85, 66, 82, then add 25.", "answer": 92.25}
+{"level": "E", "task": "E_solve_then_multiply", "prompt": "Solve for x: x + 0 = 17, then multiply x by 3.", "answer": 51.0}
+{"level": "E", "task": "E_percent_of_sum", "prompt": "What is 10% of the sum of 41 and 163?", "answer": 20.4}
+{"level": "E", "task": "E_next_term_times", "prompt": "What comes next in the sequence: 10, 14, 18, 22? Multiply that term by 5.", "answer": 130.0}
+{"level": "E", "task": "E_product_minus", "prompt": "Multiply 50 by 8 and then subtract 36.", "answer": 364.0}
