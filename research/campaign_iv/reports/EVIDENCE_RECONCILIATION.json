@@ -1,0 +1,4633 @@
+[
+ {
+  "repository": "AR-Fire-Lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "AUX-Generator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Chrono-Gravity",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "CORTEX-ECCNR",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 17,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "CROSSWIRE",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 29,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [
+   "spaces/Kai9987kai/CROSSWIRE"
+  ],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Doorbell-Simulator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "EcoSim",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "EnviroGen",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Envo-agent-os",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 2,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(1)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [
+   {
+    "location": "release:v1",
+    "assets": [
+     {
+      "name": "os.iso",
+      "bytes": 1517568,
+      "url": "https://github.com/kai9987kai/Envo-agent-os/releases/download/v1/os.iso"
+     }
+    ]
+   }
+  ],
+  "final_status": "complete_by_reference",
+  "note": "only release binaries (installers / OS image), not research evidence; recorded by immutable URL + size, not downloaded"
+ },
+ {
+  "repository": "evolution-simulator",
+  "pre_recovery_status": "complete",
+  "archived_files": 3,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "EvolvedNeuralNetworks",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "FAULTLINE",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 9,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "FIELDLEDGER",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 10,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "File-SorterAgent",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "fluid-dynamics-bot-evolution",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Font-Lab-2",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(2)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "FractalAgents",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "gemminispark",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Graft-brain",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 2,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "state/graftbrain.pt",
+    "bytes": 23494731
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Illusion-engine",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "interactive-agents",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Interactive-heart",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "invisible-zalgo",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Italtensor",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 15,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "kai9987kai.github.io",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 24,
+  "recovered_now": 24,
+  "excluded_non_evidence": [
+   "extrapong/output/web-game/hud/state-0.json",
+   "extrapong/output/web-game/match/state-0.json",
+   "extrapong/output/web-game/match/state-1.json",
+   "extrapong/output/web-game/tutorial-fixed/state-0.json",
+   "extrapong/output/web-game/tutorial/state-0.json",
+   "voinovichquest/output/web-game-iter2/state-0.json",
+   "voinovichquest/output/web-game-iter2/state-1.json",
+   "voinovichquest/output/web-game-iter2/state-2.json",
+   "voinovichquest/output/web-game-iter3/state-0.json",
+   "voinovichquest/output/web-game-iter3/state-1.json",
+   "voinovichquest/output/web-game-iter3/state-2.json",
+   "voinovichquest/output/web-game/state-0.json",
+   "voinovichquest/output/web-game/state-1.json",
+   "voinovichquest/output/web-game/state-2.json"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "github_pages_chat/champion_model_chat_supermix_v27_500k_ft.onnx",
+    "bytes": 14611467
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Labyrinth",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "MalDuinoScripts",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "MCPCMS",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Multi-Agent-Ontoverse",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Neural-network-animation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Neural-Network-Playground",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Neuro-Visual-Synth-Lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NeuroBoxingSimulator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NeuroEvolution-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NEUROGRAFT",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 101,
+  "recovered_now": 26,
+  "excluded_non_evidence": [
+   "reports/v05-build.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "data/live/checkpoints/ui-verified.pt",
+    "bytes": 331273
+   },
+   {
+    "path": "data/live/checkpoints/v0-2-release.pt",
+    "bytes": 337609
+   },
+   {
+    "path": "data/live/checkpoints/v03-labyrinth-19x19.pt",
+    "bytes": 336073
+   },
+   {
+    "path": "data/live/checkpoints/v03-latest-evolved.pt",
+    "bytes": 334281
+   },
+   {
+    "path": "data/live/checkpoints/v04-cognitive-cx-ring.pt",
+    "bytes": 337289
+   },
+   {
+    "path": "data/live/session.pt",
+    "bytes": 818981
+   },
+   {
+    "path": "reports/runs/navigation-v05-20261018/frozen-input.pt",
+    "bytes": 336137
+   },
+   {
+    "path": "reports/runs/navigation-v06-candidate/candidate.pt",
+    "bytes": 576557
+   },
+   {
+    "path": "reports/runs/navigation-v08-smoke-20261019/baseline.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v08-smoke-20261019/experiment/candidate.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v08-smoke-20261019/experiment/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v09-controller-study-20261019/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_plain/seed-0/candidate.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_plain/seed-0/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_plain/seed-1000/candidate.pt",
+    "bytes": 319521
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_plain/seed-1000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_plain/seed-2000/candidate.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_plain/seed-2000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_rotated/seed-0/candidate.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_rotated/seed-0/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_rotated/seed-1000/candidate.pt",
+    "bytes": 319521
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_rotated/seed-1000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_rotated/seed-2000/candidate.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/context_residual_rotated/seed-2000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_plain/seed-0/candidate.pt",
+    "bytes": 316141
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_plain/seed-0/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_plain/seed-1000/candidate.pt",
+    "bytes": 316141
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_plain/seed-1000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_plain/seed-2000/candidate.pt",
+    "bytes": 316205
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_plain/seed-2000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_rotated/seed-0/candidate.pt",
+    "bytes": 316141
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_rotated/seed-0/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_rotated/seed-1000/candidate.pt",
+    "bytes": 316141
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_rotated/seed-1000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_rotated/seed-2000/candidate.pt",
+    "bytes": 316205
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020-final/runs/human_rotated/seed-2000/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v10-readout-study-20261020/runs/human_plain/seed-0/frozen-input.pt",
+    "bytes": 315757
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux0/seed-0/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux0/seed-0/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux0/seed-1000/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux0/seed-1000/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux05/seed-0/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux05/seed-0/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux05/seed-1000/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/expert_aux05/seed-1000/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux0/seed-0/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux0/seed-0/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux0/seed-1000/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux0/seed-1000/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux05/seed-0/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux05/seed-0/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux05/seed-1000/candidate.pt",
+    "bytes": 328649
+   },
+   {
+    "path": "reports/runs/navigation-v11-predictive-recovery-20261021/runs/recovery_aux05/seed-1000/frozen-input.pt",
+    "bytes": 319585
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_0/grafted/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_0/no_graft/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_0/no_recurrence/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_0/rewired/checkpoint.pt",
+    "bytes": 104427
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_1/grafted/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_1/no_graft/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_1/no_recurrence/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_1/rewired/checkpoint.pt",
+    "bytes": 104427
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_2/grafted/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_2/no_graft/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_2/no_recurrence/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_2/rewired/checkpoint.pt",
+    "bytes": 104427
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_3/grafted/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_3/no_graft/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_3/no_recurrence/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_3/rewired/checkpoint.pt",
+    "bytes": 104427
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_4/grafted/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_4/no_graft/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_4/no_recurrence/checkpoint.pt",
+    "bytes": 102315
+   },
+   {
+    "path": "reports/runs/verified-five-seed/runs/seed_4/rewired/checkpoint.pt",
+    "bytes": 104427
+   },
+   {
+    "path": "reports/runs/worm-mixed-smoke/runs/seed_0/grafted/checkpoint.pt",
+    "bytes": 816171
+   },
+   {
+    "path": "reports/runs/worm-mixed-smoke/runs/seed_0/no_graft/checkpoint.pt",
+    "bytes": 816171
+   },
+   {
+    "path": "reports/runs/worm-mixed-smoke/runs/seed_0/no_recurrence/checkpoint.pt",
+    "bytes": 816171
+   },
+   {
+    "path": "reports/runs/worm-mixed-smoke/runs/seed_0/rewired/checkpoint.pt",
+    "bytes": 818347
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "NEXUS-Local-Workspace",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Octo-browse",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(6)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [
+   {
+    "location": "release:V3.7",
+    "assets": [
+     {
+      "name": "OctoBrowse-3.7-Setup.exe",
+      "bytes": 142631652,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/V3.7/OctoBrowse-3.7-Setup.exe"
+     },
+     {
+      "name": "OctoBrowse-3.7.exe",
+      "bytes": 197646013,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/V3.7/OctoBrowse-3.7.exe"
+     }
+    ]
+   },
+   {
+    "location": "release:v3.6",
+    "assets": [
+     {
+      "name": "OctoBrowse-3.6-Setup.exe",
+      "bytes": 142636047,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v3.6/OctoBrowse-3.6-Setup.exe"
+     },
+     {
+      "name": "OctoBrowse-3.6.exe",
+      "bytes": 197627251,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v3.6/OctoBrowse-3.6.exe"
+     }
+    ]
+   },
+   {
+    "location": "release:v3.4",
+    "assets": [
+     {
+      "name": "OctoBrowse-3.4-Setup.exe",
+      "bytes": 142605442,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v3.4/OctoBrowse-3.4-Setup.exe"
+     },
+     {
+      "name": "OctoBrowse-3.4.exe",
+      "bytes": 197591489,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v3.4/OctoBrowse-3.4.exe"
+     }
+    ]
+   },
+   {
+    "location": "release:v3.3",
+    "assets": [
+     {
+      "name": "OctoBrowse-3.3-Setup.exe",
+      "bytes": 142506596,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v3.3/OctoBrowse-3.3-Setup.exe"
+     },
+     {
+      "name": "OctoBrowse-3.3.exe",
+      "bytes": 197513170,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v3.3/OctoBrowse-3.3.exe"
+     }
+    ]
+   },
+   {
+    "location": "release:v2",
+    "assets": [
+     {
+      "name": "OctoBrowse-3.1-iexpress.sed",
+      "bytes": 768,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v2/OctoBrowse-3.1-iexpress.sed"
+     },
+     {
+      "name": "OctoBrowse-3.1-Setup.exe",
+      "bytes": 226784819,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v2/OctoBrowse-3.1-Setup.exe"
+     }
+    ]
+   },
+   {
+    "location": "release:v1",
+    "assets": [
+     {
+      "name": "OctoBrowse-3.0-iexpress.sed",
+      "bytes": 738,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v1/OctoBrowse-3.0-iexpress.sed"
+     },
+     {
+      "name": "OctoBrowse-3.0-Setup.exe",
+      "bytes": 291869696,
+      "url": "https://github.com/kai9987kai/Octo-browse/releases/download/v1/OctoBrowse-3.0-Setup.exe"
+     }
+    ]
+   }
+  ],
+  "final_status": "complete_by_reference",
+  "note": "only release binaries (installers / OS image), not research evidence; recorded by immutable URL + size, not downloaded"
+ },
+ {
+  "repository": "OMNIS-COGNITIVE",
+  "pre_recovery_status": "complete",
+  "archived_files": 3,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "OpenCad",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(1)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [
+   {
+    "location": "release:v0.3.0",
+    "assets": [
+     {
+      "name": "OpenCad-0.3.0-windows-x64-setup.exe",
+      "bytes": 142635362,
+      "url": "https://github.com/kai9987kai/OpenCad/releases/download/v0.3.0/OpenCad-0.3.0-windows-x64-setup.exe"
+     },
+     {
+      "name": "OpenCad-portable-windows-x64.zip",
+      "bytes": 222774549,
+      "url": "https://github.com/kai9987kai/OpenCad/releases/download/v0.3.0/OpenCad-portable-windows-x64.zip"
+     }
+    ]
+   }
+  ],
+  "final_status": "complete_by_reference",
+  "note": "only release binaries (installers / OS image), not research evidence; recorded by immutable URL + size, not downloaded"
+ },
+ {
+  "repository": "OpenSheets",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "OpenSkin",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 1,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "ProteinFoldingSimulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Quan-Dream-Weaver",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Quantum-Fractal-Nexus",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Quantum-Nexus-Advanced-Neural-Interface-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "QuantumBot",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Race-ai",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Rendering-experiments",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "RSI-Laboratory",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "scribble-diffusion",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 2,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SIGNALFORGE",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 1,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Sitmap-generator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "SONAPSE-SPECTRA",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 15,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "checkpoints/pilot_c6_seed101_base.pt",
+    "bytes": 227851
+   },
+   {
+    "path": "checkpoints/pilot_c6_seed101_post_ai_review.pt",
+    "bytes": 229739
+   },
+   {
+    "path": "checkpoints/primary_c5_adaptive_seed101.pt",
+    "bytes": 240911
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-SYMBIOSIS",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 54,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "checkpoints/pilot/pilot_c5_s11.pt",
+    "bytes": 108259
+   },
+   {
+    "path": "checkpoints/pilot/pilot_c5_s29.pt",
+    "bytes": 108259
+   },
+   {
+    "path": "checkpoints/pilot/pilot_c7_s11.pt",
+    "bytes": 133779
+   },
+   {
+    "path": "checkpoints/pilot/pilot_c7_s29.pt",
+    "bytes": 133779
+   },
+   {
+    "path": "checkpoints/pilot/pilot_society_post_review_s11.pt",
+    "bytes": 926251
+   },
+   {
+    "path": "checkpoints/pilot/pilot_society_post_review_s29.pt",
+    "bytes": 926251
+   },
+   {
+    "path": "checkpoints/pilot/pilot_society_s11.pt",
+    "bytes": 924299
+   },
+   {
+    "path": "checkpoints/pilot/pilot_society_s29.pt",
+    "bytes": 924299
+   },
+   {
+    "path": "checkpoints/primary/primary_c5_s101.pt",
+    "bytes": 108328
+   },
+   {
+    "path": "checkpoints/primary/primary_c5_s202.pt",
+    "bytes": 108328
+   },
+   {
+    "path": "checkpoints/primary/primary_c5_s303.pt",
+    "bytes": 108328
+   },
+   {
+    "path": "checkpoints/primary/primary_c5_s404.pt",
+    "bytes": 108328
+   },
+   {
+    "path": "checkpoints/primary/primary_c5_s505.pt",
+    "bytes": 108328
+   },
+   {
+    "path": "checkpoints/primary/primary_c7_s101.pt",
+    "bytes": 133920
+   },
+   {
+    "path": "checkpoints/primary/primary_c7_s202.pt",
+    "bytes": 133920
+   },
+   {
+    "path": "checkpoints/primary/primary_c7_s303.pt",
+    "bytes": 133920
+   },
+   {
+    "path": "checkpoints/primary/primary_c7_s404.pt",
+    "bytes": 133920
+   },
+   {
+    "path": "checkpoints/primary/primary_c7_s505.pt",
+    "bytes": 133920
+   },
+   {
+    "path": "checkpoints/smoke/smoke_c5_s7.pt",
+    "bytes": 59596
+   },
+   {
+    "path": "checkpoints/smoke/smoke_c7_s7.pt",
+    "bytes": 81828
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SYNAPSE-X",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 5,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "ThreeJSLab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "UnifiedThinkingEngine",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "UnityScripts",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Web-TaskManager",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(1)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Winclone",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "3d-animal-simulator-Hybrid-Agent",
+  "pre_recovery_status": "complete",
+  "archived_files": 2,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Adaptive-Brain-Stim-Lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Agent-Mouse-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Arm-Nerve-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Bio-experiments",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "BIOLAB",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "CausalTrace-Lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Causeway",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 1,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Combined-Agents",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "COUNTERFORM",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 22,
+  "recovered_now": 6,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "DIAMOND-SIM",
+  "pre_recovery_status": "complete",
+  "archived_files": 1,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Ecosim-Hivemind",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 1,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(2)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Ecosystem-Simulator-Experimental-Adaptive",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Evo-OMEGA",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Evolution-Paradox",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 18,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "FLY-DIAMOND-NEXUS",
+  "pre_recovery_status": "complete",
+  "archived_files": 6,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "GenesisEngine",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "GhostInTheMachine",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 39,
+  "recovered_now": 12,
+  "excluded_non_evidence": [
+   "results/v4/pipeline.log",
+   "results/v5/pipeline.log",
+   "results/v6/pipeline.log",
+   "results/v7/pipeline.log",
+   "results/v8/pipeline.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Hybrid-Super-Brain-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Hyper-EvoBlob-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "MEMORY-CARRIER-OBSERVATORY",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "MindScapes",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Mnemorph",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 10,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "morpheus",
+  "pre_recovery_status": "complete",
+  "archived_files": 23,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "MVM-Metabolic-Virtual-Machine",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Neuraword",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Neuro-Forge",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NEURO-VIRTUAL",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 44,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "NeuroDSL-Infinity-Studio",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NeuroDSL-Infinity-Studio2",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 9,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "full_stack_release_20260218_225140/gui/champion_model.pth",
+    "bytes": 3452469
+   },
+   {
+    "path": "full_stack_release_20260218_225140/model_server/champion_model.pth",
+    "bytes": 628165
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "NeuroFusion-Reactor",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NEUROHIVE",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 1,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NeuroPulse-CableLab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(3)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NEUROWEAVE-ANALOG",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NEUROWEAVE-LAB",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NEUROWEAVE-N1",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 18,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "NexusBioTwin",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 13,
+  "recovered_now": 29,
+  "excluded_non_evidence": [
+   ".codex_gui_stderr.log",
+   ".codex_gui_stdout.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "ODDITY-LAB",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Reflect-Cognitive-Studio",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "SONAPSE-central",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [
+   "research/campaign_iii/reports/NATIVE_COMPUTE_ACCOUNTING.json",
+   "research/campaign_iii/reports/REMOTE_CRYPTOGRAPHIC_INTEGRITY.json",
+   "research/campaign_iii/reports/REPOSITORY_EVIDENCE_COMPLETION.csv",
+   "research/campaign_iii/reports/REPOSITORY_EVIDENCE_COMPLETION.json",
+   "research/campaign_iii/reports/connectome_seed_robustness.json",
+   "research/campaign_iii/reports/effects.json",
+   "research/campaign_iii/reports/supermix_effects.json",
+   "research/campaign_iii/results/effects.json",
+   "research/campaign_iii/results/hf-verification-campaign_ii.json",
+   "research/campaign_iii/results/native-step-accounting-pre-campaign-iii.csv",
+   "research/campaign_iii/results/native-step-accounting-pre-campaign-iii.summary.json",
+   "research/campaign_iii/results/portfolio/REPOSITORY_EVIDENCE_COMPLETION.csv",
+   "research/campaign_iii/results/portfolio/REPOSITORY_EVIDENCE_COMPLETION.json",
+   "research/campaign_iii/results/portfolio/coverage-summary.json"
+  ],
+  "hf_references": [],
+  "final_status": "complete",
+  "note": "\"missing\" files are NEXUS Campaign III products already archived on HF NEXUS-CROSSRESEARCH (993/993 hash-verified)"
+ },
+ {
+  "repository": "SONAPSE-CONNECTOME",
+  "pre_recovery_status": "complete",
+  "archived_files": 38,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "sonapse-evo",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 49,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-FRACTAL",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Sonapse-LAB",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 112,
+  "recovered_now": 5,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "artifacts/tidal_core.pt",
+    "bytes": 1330983
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-LATTICE",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 2,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-MORPHOGENESIS",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 136,
+  "recovered_now": 5,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "artifacts/tidal_core.pt",
+    "bytes": 1330983
+   },
+   {
+    "path": "results/morphogenesis/max_mode_2h_campaign/checkpoints/omni_final.npz",
+    "bytes": 14859
+   },
+   {
+    "path": "results/morphogenesis/max_mode_2h_campaign/checkpoints/omni_latest.npz",
+    "bytes": 14862
+   },
+   {
+    "path": "results/morphogenesis/registry/checkpoints/ckpt-example-mixed-s7.pt",
+    "bytes": 152877
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-ONEIRIS",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 20,
+  "recovered_now": 3,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "models/pixel-encoder.npz",
+    "bytes": 50814
+   },
+   {
+    "path": "models/pixel-encoder.onnx",
+    "bytes": 50026
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-ORIGIN",
+  "pre_recovery_status": "complete",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [
+   "Kai9987kai/SONAPSE-ORIGIN"
+  ],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-RECURSION",
+  "pre_recovery_status": "complete",
+  "archived_files": 5,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SONAPSE-SCX",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 17,
+  "recovered_now": 0,
+  "excluded_non_evidence": [
+   "benchmarks/stdout.txt",
+   "results/experiments_HIJ_stdout.txt",
+   "results/experiments_stdout.txt"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "SYNAPSE-ATLAS",
+  "pre_recovery_status": "complete",
+  "archived_files": 45,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "TESSERA",
+  "pre_recovery_status": "complete",
+  "archived_files": 6,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Two-Soma-Neuron-Lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "AI-Dem-Lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Bot-research-lab",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "ChatBot-Trainer",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "CIFAR-100",
+  "pre_recovery_status": "complete",
+  "archived_files": 4,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "cifar100_model.onnx",
+    "bytes": 44815651
+   },
+   {
+    "path": "cifar100_model.pt",
+    "bytes": 45088744
+   },
+   {
+    "path": "hybrid_training/resnet18_teacher.onnx",
+    "bytes": 97888
+   },
+   {
+    "path": "hybrid_training/student_final.pth",
+    "bytes": 44805963
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Hybrid-Intel-Studio",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(1)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "HYPERION-20",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 1,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "MultiModalFusion",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "NexusSearch",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 14,
+  "recovered_now": 23,
+  "excluded_non_evidence": [
+   "build-portable/20261005T074812Z-c176ef10/build.log",
+   "build-portable/20261005T074812Z-c176ef10/configure.log",
+   "build-portable/20261005T074812Z-c176ef10/ctest.log",
+   "build-portable/20261005T081632Z-3f050851/build.log",
+   "build-portable/20261005T081632Z-3f050851/configure.log",
+   "build-portable/20261005T081632Z-3f050851/ctest.log",
+   "build-portable/20261005T082119Z-c7c6d442/build.log",
+   "build-portable/20261005T082119Z-c7c6d442/configure.log",
+   "build-portable/20261005T082119Z-c7c6d442/ctest.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Num-Network",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 1,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Omega-Chat",
+  "pre_recovery_status": "complete",
+  "archived_files": 6,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "champion_model.pth",
+    "bytes": 3452469
+   },
+   {
+    "path": "champion_model_chat_ft.pth",
+    "bytes": 3449973
+   },
+   {
+    "path": "champion_model_chat_large_ft.pth",
+    "bytes": 4268459
+   },
+   {
+    "path": "champion_model_chat_large_ft_v2.pth",
+    "bytes": 4268788
+   },
+   {
+    "path": "champion_model_chat_large_ft_v3.pth",
+    "bytes": 4268788
+   },
+   {
+    "path": "champion_model_chat_large_ft_v4.pth",
+    "bytes": 4268788
+   },
+   {
+    "path": "champion_model_chat_large_ft_v5.pth",
+    "bytes": 4268788
+   },
+   {
+    "path": "champion_model_chat_large_ft_v6.pth",
+    "bytes": 4268788
+   },
+   {
+    "path": "champion_model_chat_xxlarge_ft_v2_omega1m.pth",
+    "bytes": 9725512
+   },
+   {
+    "path": "champion_model_chat_xxlarge_ft_v3_omega1m.pth",
+    "bytes": 9725512
+   },
+   {
+    "path": "champion_model_chat_xxlarge_ft_v4_omega1p8m_epoch2.pth",
+    "bytes": 9726269
+   },
+   {
+    "path": "champion_model_chat_xxlarge_ft_v5_omega1p8m_trainall.pth",
+    "bytes": 9726423
+   },
+   {
+    "path": "champion_model_chat_xxlarge_smoke.pth",
+    "bytes": 9997280
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "OmniForge",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "prometheus-alpha",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 64,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Supermix",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 158,
+  "recovered_now": 92,
+  "excluded_non_evidence": [
+   "datasets/v91_malecns/build.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "artifacts/autoresearch/continue_verify_20260320/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/distill_rank_iter_20260321/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/paper_iter_20260321/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/pref_len_ctrl_iter_20260321/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/pref_stop_iter_20260321/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/scoped_token_budget_iter_20260321/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/self_play_iter_20260321/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/autoresearch/token_budget_iter_20260321_c/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "artifacts/qwen_supermix_auto_verify_20260320/adapter/adapter_model.safetensors",
+    "bytes": 133
+   },
+   {
+    "path": "github_pages_chat/champion_model_chat_supermix_v27_500k_ft.onnx",
+    "bytes": 133
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [
+   "datasets/Kai9987kai/supermix-model-zoo"
+  ],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Supermix-Aether",
+  "pre_recovery_status": "complete",
+  "archived_files": 8,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/attention-11.pt",
+    "bytes": 238973
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/attention-29.pt",
+    "bytes": 238973
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/attention-47.pt",
+    "bytes": 238781
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/modes-11.pt",
+    "bytes": 238765
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/modes-29.pt",
+    "bytes": 238893
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/modes-47.pt",
+    "bytes": 238637
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/phase-11.pt",
+    "bytes": 238765
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/phase-29.pt",
+    "bytes": 238829
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/phase-47.pt",
+    "bytes": 238637
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/scalar-11.pt",
+    "bytes": 209562
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/scalar-29.pt",
+    "bytes": 209690
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/scalar-47.pt",
+    "bytes": 209434
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/scalar_matched-11.pt",
+    "bytes": 239153
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/scalar_matched-29.pt",
+    "bytes": 239217
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/scalar_matched-47.pt",
+    "bytes": 238961
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/vector-11.pt",
+    "bytes": 238801
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/vector-29.pt",
+    "bytes": 238865
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/vector-47.pt",
+    "bytes": 238673
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/wave-11.pt",
+    "bytes": 247433
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/wave-29.pt",
+    "bytes": 248009
+   },
+   {
+    "path": "reports/pilot-2026-11-07/checkpoints/wave-47.pt",
+    "bytes": 246921
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SUPERMIX-ANTIPODE",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 123,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "checkpoints/pilot/pilot_G1_pos_ordinary_s11.pt",
+    "bytes": 2301866
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G1_pos_ordinary_s29.pt",
+    "bytes": 2301866
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G2_pos_extra_data_s11.pt",
+    "bytes": 2302024
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G2_pos_extra_data_s29.pt",
+    "bytes": 2302024
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G3_corrected_sft_s11.pt",
+    "bytes": 2301913
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G3_corrected_sft_s29.pt",
+    "bytes": 2301913
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G4_random_neg_ctrl_s11.pt",
+    "bytes": 2302071
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G4_random_neg_ctrl_s29.pt",
+    "bytes": 2302071
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G5_neg_contrastive_s11.pt",
+    "bytes": 2302071
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G5_neg_contrastive_s29.pt",
+    "bytes": 2302071
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G6_neg_curriculum_s11.pt",
+    "bytes": 2302024
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G6_neg_curriculum_s29.pt",
+    "bytes": 2302024
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G7_auto_verifier_s11.pt",
+    "bytes": 2301913
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G7_auto_verifier_s29.pt",
+    "bytes": 2301913
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G8_antigravity_assist_s11.pt",
+    "bytes": 2302212
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G8_antigravity_assist_s29.pt",
+    "bytes": 2302212
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G9_steering_distill_s11.pt",
+    "bytes": 2302950
+   },
+   {
+    "path": "checkpoints/pilot/pilot_G9_steering_distill_s29.pt",
+    "bytes": 2302950
+   },
+   {
+    "path": "checkpoints/pilot/warmup_s11.pt",
+    "bytes": 2301033
+   },
+   {
+    "path": "checkpoints/pilot/warmup_s29.pt",
+    "bytes": 2301033
+   },
+   {
+    "path": "checkpoints/primary/primary_G1_pos_ordinary_s101.pt",
+    "bytes": 2301943
+   },
+   {
+    "path": "checkpoints/primary/primary_G1_pos_ordinary_s202.pt",
+    "bytes": 2301943
+   },
+   {
+    "path": "checkpoints/primary/primary_G1_pos_ordinary_s303.pt",
+    "bytes": 2301943
+   },
+   {
+    "path": "checkpoints/primary/primary_G1_pos_ordinary_s404.pt",
+    "bytes": 2301943
+   },
+   {
+    "path": "checkpoints/primary/primary_G1_pos_ordinary_s505.pt",
+    "bytes": 2301943
+   },
+   {
+    "path": "checkpoints/primary/primary_G2_pos_extra_data_s101.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G2_pos_extra_data_s202.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G2_pos_extra_data_s303.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G2_pos_extra_data_s404.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G2_pos_extra_data_s505.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G3_corrected_sft_s101.pt",
+    "bytes": 2301990
+   },
+   {
+    "path": "checkpoints/primary/primary_G3_corrected_sft_s202.pt",
+    "bytes": 2301990
+   },
+   {
+    "path": "checkpoints/primary/primary_G3_corrected_sft_s303.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G3_corrected_sft_s404.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G3_corrected_sft_s505.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G4_random_neg_ctrl_s101.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G4_random_neg_ctrl_s202.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G4_random_neg_ctrl_s303.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G4_random_neg_ctrl_s404.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G4_random_neg_ctrl_s505.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G5_neg_contrastive_s101.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G5_neg_contrastive_s202.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G5_neg_contrastive_s303.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G5_neg_contrastive_s404.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G5_neg_contrastive_s505.pt",
+    "bytes": 2302148
+   },
+   {
+    "path": "checkpoints/primary/primary_G6_neg_curriculum_s101.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G6_neg_curriculum_s202.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G6_neg_curriculum_s303.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G6_neg_curriculum_s404.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G6_neg_curriculum_s505.pt",
+    "bytes": 2302101
+   },
+   {
+    "path": "checkpoints/primary/primary_G7_auto_verifier_s101.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G7_auto_verifier_s202.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G7_auto_verifier_s303.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G7_auto_verifier_s404.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G7_auto_verifier_s505.pt",
+    "bytes": 2302054
+   },
+   {
+    "path": "checkpoints/primary/primary_G8_antigravity_assist_s101.pt",
+    "bytes": 2302289
+   },
+   {
+    "path": "checkpoints/primary/primary_G8_antigravity_assist_s202.pt",
+    "bytes": 2302289
+   },
+   {
+    "path": "checkpoints/primary/primary_G8_antigravity_assist_s303.pt",
+    "bytes": 2302289
+   },
+   {
+    "path": "checkpoints/primary/primary_G8_antigravity_assist_s404.pt",
+    "bytes": 2302289
+   },
+   {
+    "path": "checkpoints/primary/primary_G8_antigravity_assist_s505.pt",
+    "bytes": 2302289
+   },
+   {
+    "path": "checkpoints/primary/primary_G9_steering_distill_s101.pt",
+    "bytes": 2303155
+   },
+   {
+    "path": "checkpoints/primary/primary_G9_steering_distill_s202.pt",
+    "bytes": 2303155
+   },
+   {
+    "path": "checkpoints/primary/primary_G9_steering_distill_s303.pt",
+    "bytes": 2303155
+   },
+   {
+    "path": "checkpoints/primary/primary_G9_steering_distill_s404.pt",
+    "bytes": 2303155
+   },
+   {
+    "path": "checkpoints/primary/primary_G9_steering_distill_s505.pt",
+    "bytes": 2303155
+   },
+   {
+    "path": "checkpoints/primary/warmup_s101.pt",
+    "bytes": 2301080
+   },
+   {
+    "path": "checkpoints/primary/warmup_s202.pt",
+    "bytes": 2301080
+   },
+   {
+    "path": "checkpoints/primary/warmup_s303.pt",
+    "bytes": 2301080
+   },
+   {
+    "path": "checkpoints/primary/warmup_s404.pt",
+    "bytes": 2301080
+   },
+   {
+    "path": "checkpoints/primary/warmup_s505.pt",
+    "bytes": 2301080
+   },
+   {
+    "path": "checkpoints/smoke/smoke_G1_pos_ordinary_s7.pt",
+    "bytes": 2301627
+   },
+   {
+    "path": "checkpoints/smoke/smoke_G5_neg_contrastive_s7.pt",
+    "bytes": 2301832
+   },
+   {
+    "path": "checkpoints/smoke/smoke_G6_neg_curriculum_s7.pt",
+    "bytes": 2301721
+   },
+   {
+    "path": "checkpoints/smoke/smoke_G9_steering_distill_s7.pt",
+    "bytes": 2302903
+   },
+   {
+    "path": "checkpoints/smoke/smoke_warmup_s7.pt",
+    "bytes": 2301076
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "supermix-archimedes",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 35,
+  "recovered_now": 4,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "models/supermix-v93/data/malecns_hemispheres_384.npz",
+    "bytes": 131
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [
+   "Kai9987kai/archimedes-final-model",
+   "Kai9987kai/omni-collective-v48-frontier",
+   "Kai9987kai/supermix-v38-native-image-xlite-fp16",
+   "Kai9987kai/supermix-v87",
+   "Kai9987kai/supermix-v93"
+  ],
+  "final_status": "complete"
+ },
+ {
+  "repository": "SUPERMIX-central",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [
+   "research/campaign_iii/reports/NATIVE_COMPUTE_ACCOUNTING.json",
+   "research/campaign_iii/reports/REMOTE_CRYPTOGRAPHIC_INTEGRITY.json",
+   "research/campaign_iii/reports/REPOSITORY_EVIDENCE_COMPLETION.csv",
+   "research/campaign_iii/reports/REPOSITORY_EVIDENCE_COMPLETION.json",
+   "research/campaign_iii/reports/effects.json",
+   "research/campaign_iii/reports/supermix_effects.json"
+  ],
+  "hf_references": [],
+  "final_status": "complete",
+  "note": "\"missing\" files are NEXUS Campaign III products already archived on HF NEXUS-CROSSRESEARCH (993/993 hash-verified)"
+ },
+ {
+  "repository": "Supermix-expanse",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 40,
+  "recovered_now": 16,
+  "excluded_non_evidence": [
+   "external/logs/build.log",
+   "external/logs/pipeline.log",
+   "external/logs/v3_pipeline.log",
+   "external/logs/v3_pipeline.stdout.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [
+   "Kai9987kai/archimedes-final-model",
+   "Kai9987kai/supermix-expanse",
+   "Kai9987kai/supermix-omni-collective-v7-frontier",
+   "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "stanford-crfm/BioMedLM"
+  ],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Supermix-Expanse-v2",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 116,
+  "recovered_now": 28,
+  "excluded_non_evidence": [
+   "external/logs/build.log",
+   "external/logs/pipeline.log",
+   "external/logs/v3_pipeline.log",
+   "external/logs/v3_pipeline.stdout.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [
+   "Kai9987kai/archimedes-final-model",
+   "Kai9987kai/supermix-expanse",
+   "Kai9987kai/supermix-omni-collective-v7-frontier",
+   "QuixiAI/FlyGPT",
+   "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "stanford-crfm/BioMedLM"
+  ],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Supermix-Poseidon",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 31,
+  "recovered_now": 5,
+  "excluded_non_evidence": [],
+  "reference_only": [
+   {
+    "path": "runs/nexus_omega/phaseworld_v2_storm5_h128_20261014.json",
+    "bytes": 29390859,
+    "archived": "data\\evidence\\raw\\github_kai9987kai_Supermix-Poseidon\\15acb9b849_phaseworld_v2_storm5_h128_20261014.json",
+    "sha256": "e872ddab4bfa8493bc2b614b2e6530ced1d26a724078db9476e6ba1c0d8fcf0f"
+   },
+   {
+    "path": "runs/nexus_omega/phaseworld_v2_storm5_h128_sourcebound_20261014.json",
+    "bytes": 29391032,
+    "archived": "data\\evidence\\raw\\github_kai9987kai_Supermix-Poseidon\\7a75c36363_phaseworld_v2_storm5_h128_sourcebound_20261014.json",
+    "sha256": "18e51a6e72f0d61970349bcd838e8278a338d729fbd0b111748503cd36d7ba6f"
+   },
+   {
+    "path": "runs/nexus_omega/phaseworld_v2_storm8_h128_adaptive_20261014.json",
+    "bytes": 31486028,
+    "archived": "data\\evidence\\raw\\github_kai9987kai_Supermix-Poseidon\\f951133f5c_phaseworld_v2_storm8_h128_adaptive_20261014.json",
+    "sha256": "a44188659d12af856359d02519d4408f2b28b23d62fee92d5f8f071c6430ba9f"
+   },
+   {
+    "path": "runs/nexus_omega/phaseworld_v2_storm8_h128_phaselearn_20261014.json",
+    "bytes": 32212364,
+    "archived": "data\\evidence\\raw\\github_kai9987kai_Supermix-Poseidon\\83688e29be_phaseworld_v2_storm8_h128_phaselearn_20261014.json",
+    "sha256": "1d9cb4bc0d5a3d43f7b6ff6cc703a9fd3efa01f05cacc99b80169eed716111a0"
+   }
+  ],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [
+   "Kai9987kai/Supermix-Poseidon"
+  ],
+  "final_status": "complete",
+  "note": "4 oversize raw results now archived in full"
+ },
+ {
+  "repository": "Supermix-Tether",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 77,
+  "recovered_now": 129,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-101-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-102-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-103-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-104-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-105-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-106-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-107-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-dropout.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-effect_only.pt",
+    "bytes": 74428
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-iit.pt",
+    "bytes": 74020
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-invariance_only.pt",
+    "bytes": 74568
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-passive.pt",
+    "bytes": 74160
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-tether.pt",
+    "bytes": 74125
+   },
+   {
+    "path": "outputs/confirmation/checkpoints/seed-108-unpaired.pt",
+    "bytes": 74195
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-11-dropout.pt",
+    "bytes": 73933
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-11-effect_only.pt",
+    "bytes": 74137
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-11-iit.pt",
+    "bytes": 73729
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-11-invariance_only.pt",
+    "bytes": 74341
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-11-passive.pt",
+    "bytes": 73933
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-11-tether.pt",
+    "bytes": 73898
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-12-dropout.pt",
+    "bytes": 73933
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-12-effect_only.pt",
+    "bytes": 74137
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-12-iit.pt",
+    "bytes": 73729
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-12-invariance_only.pt",
+    "bytes": 74341
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-12-passive.pt",
+    "bytes": 73933
+   },
+   {
+    "path": "outputs/development/checkpoints/seed-12-tether.pt",
+    "bytes": 73898
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-101-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-102-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-103-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-104-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-105-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-106-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-107-unpaired.pt",
+    "bytes": 74515
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-dropout.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-effect_only.pt",
+    "bytes": 74748
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-iit.pt",
+    "bytes": 74340
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-invariance_only.pt",
+    "bytes": 74888
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-passive.pt",
+    "bytes": 74480
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-tether.pt",
+    "bytes": 74445
+   },
+   {
+    "path": "outputs/v2-confirmation/checkpoints/seed-108-unpaired.pt",
+    "bytes": 74515
+   }
+  ],
+  "still_missing": [],
+  "hf_references": [
+   "Kai9987kai/Supermix-Tether"
+  ],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Visual-Sequence-Synthesizer",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "androidClone",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Atom-Sim",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "AURA-PCB",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 2,
+  "recovered_now": 2,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Autounwrapping",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "ClayOS",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Colour-Cube",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "didactic-lamp",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 3,
+  "recovered_now": 3,
+  "excluded_non_evidence": [
+   "build.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "DNA-Helix",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Drag-n-Drop-Animation-Builder",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "EchoGlitch-Riddle-Decoder",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "EcoWorld-Simulation",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Flappy-bird-Clone",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "FLIPPER-ONE-SIMULATOR",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "GearboxSimulations",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "GutLining-Sim",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Habitat-Genome-Compiler",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 3,
+  "recovered_now": 3,
+  "excluded_non_evidence": [
+   "build.log"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Historical-Timeline-Tool",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "HtmlGridLayout-Generator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Kai_Piper_App_Project",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Marsgearboxsim",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Microsoft-Small-Basic-Examples",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "MOLT",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 1,
+  "recovered_now": 1,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete"
+ },
+ {
+  "repository": "Multidisciplinary-Data-Analysis",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Neon-Bio-OS",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "PinBall",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "plant-ecosystem-sim",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "PyCMD",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(2)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "QuantumParticleSimulator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Roblox-Scripts",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Rotary-Generator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Scrollbar-Styler-CSS-Generator",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "SEO-optimisedpage",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "single-file-lab-studio",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Stick-Figure",
+  "pre_recovery_status": "incomplete_collection",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [
+   "output/web-game-adv/state-0.json",
+   "output/web-game-adv/state-1.json",
+   "output/web-game-adv/state-2.json",
+   "output/web-game-beat/state-0.json",
+   "output/web-game-beat/state-1.json",
+   "output/web-game-beat2/state-0.json",
+   "output/web-game-fix/state-0.json",
+   "output/web-game-fix/state-1.json",
+   "output/web-game/state-0.json",
+   "output/web-game/state-1.json"
+  ],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "final_status": "complete_with_exclusions"
+ },
+ {
+  "repository": "Unicode-Audio-Visualizer",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "Warcraft-camera-unity",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "webmaya",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "WebNotes",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ },
+ {
+  "repository": "website-compare",
+  "pre_recovery_status": "no_historical_data",
+  "archived_files": 0,
+  "recovered_now": 0,
+  "excluded_non_evidence": [],
+  "reference_only": [],
+  "checkpoint_refs": [],
+  "still_missing": [],
+  "hf_references": [],
+  "searched_locations": [
+   "default_branch_tree",
+   "branches(1)",
+   "releases(0)",
+   "huggingface_name_match"
+  ],
+  "evidence_elsewhere": [],
+  "final_status": "no_evidence_found_exhaustive"
+ }
+]

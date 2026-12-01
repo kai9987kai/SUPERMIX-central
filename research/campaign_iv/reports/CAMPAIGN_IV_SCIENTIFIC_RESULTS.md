@@ -56,3 +56,60 @@ Pool: 3 IIT + 3 Tether native receivers; FAULTLINE `select_panel` calibrated on 
   - RK4 empirical order 4.00 for dt 0.04 → 0.005 ms in the spiking regime, matching theory.
   - **Defect:** the dt slider quantises to 0.001 ms, and the built-in convergence check compares runs whose end times differ when 30 ms / dt is not an integer (dt 0.0025 → 0.003), inflating the reported error about 10⁴-fold.
 - The remaining 28 simulators and the 28 single-run seed panels have not been run yet.
+
+---
+
+# Update 2 (2026-12-01, continuation)
+
+## 2b. SUPERMIX v93: controlled ablations (all three outstanding scorings complete, plus two added)
+`SUPERMIX_V93_ATTRIBUTION.json`; raw replies, native receipts and checkpoint hashes in `data/workspaces/c4_v93/`.
+- **Partial ablation is not enough.** The repository's own `gate_off_checkpoint` zeroes only `cns_core.gate`. v93 also has `extra_gates.0/1` and a large `thinking_gate` (mean |g| 0.46). The full ablation zeroes all four, matching the trainer's own "every write site and the thinking bond shut".
+
+| Comparison | Panel | All | Old families (155) | New families (55) | Identical replies |
+|---|---|---|---|---|---|
+| v93 vs main-gate-off | 4242 | 0.890 vs 0.890 | 0.942 / 0.942 | 0.745 / 0.745 | 209/210 |
+| v93 vs **all CNS gates off** | 4242 | 0.890 vs 0.890 | 0.942 / 0.942 | 0.745 / 0.745 | 209/210 |
+| v93 vs **all CNS gates off** | 5151 | 0.871 vs 0.867 | 0.916 / 0.916 | 0.745 / 0.727 (1 discordant) | 209/210 |
+| v89 vs v93 | 5151 (independent) | 0.705 vs 0.871, p < 1e-9 | 0.935 vs 0.916 (5 vs 2, p = 0.45) | **0.055 vs 0.745** (0 vs 38) | — |
+
+- **Conclusion.** The fly-connectome hemispheres are inert at inference. The v89 → v93 gain replicates on an independent panel and is confined to the families newly added to the training data.
+- **Not yet tested** (so neurogenesis is not declared null):
+  - expert births and the appended 6th layer;
+  - the causal data-only control (v89 architecture warm-started on the v93 mix, about 19.5 h).
+- **Not an unseen-generator test.** All panel families come from generators used in training, which leaves an external-generator evaluation open.
+
+## 1b. Evidence reconciliation: all 174 repositories (`EVIDENCE_RECONCILIATION.json`)
+- **Final dispositions:**
+  - complete: 46
+  - complete with listed exclusions: 12
+  - complete by immutable reference: 3 (release binaries only: Envo-agent-os OS image, Octo-browse and OpenCad installers)
+  - no evidence found after an exhaustive search: 113 (default tree, every branch, every release, HF name match)
+  - incomplete: **0**
+- **Defect found and fixed.** 66 "recovered" Supermix files were Git LFS pointer stubs. All 66 were re-fetched through the LFS media endpoint, and each sha256 matched its pointer oid (45.8 MB).
+- **The four oversize Poseidon raw results (≈ 30 MB each)** are now archived in full, not only by reference.
+- **The 55 excluded files** are listed per repository: build/configure logs, agent GUI logs, and web-game UI state.
+- **Archived to programme banks, hash-verified:**
+  - SUPERMIX-EVIDENCE 305/305
+  - SONAPSE-EVIDENCE 75/75
+  - NEXUS-CROSSRESEARCH 82/82
+  - NEXUS-RESEARCH-PAPERS 99/99
+
+## 6b. NeuroPulse-CableLab timestep fix (verified, not yet published to the lab repository)
+- **Change.** `isolatedCableExperiment` now integrates to exactly `settle + measure` with `h = (settle+measure)/ceil((settle+measure)/h_requested)`, and reports `requestedDt` alongside `dt` (5 lines).
+- **No regression.** All 10 self-tests pass, with no console errors. At dt values that divide the horizon, results are bit-identical to the original.
+- **Previously broken case.** At slider dt 0.003, the error falls from 3.6e-4 to 2.0e-9 mV, in line with fourth-order RK4.
+
+## Completion gates (exact counts at 2026-12-01 ~10:00)
+
+| Gate | Completed | Running | Pending | Blocked | Inapplicable |
+|---|---|---|---|---|---|
+| 1 Evidence recovery (174) | 174 reconciled | 0 | 0 | 0 | — |
+| 2 SUPERMIX scorings (3 + 2 added) | 5 | 0 | 0 | 0 | — |
+| 3 Single-run replication panels (28) | 6 genuine | 1 | 9 queued + 12 not yet designed | 0 | — |
+| 4 Depth assessment (62) | 62 assessed; **0 meet all six criteria** | — | gaps: stopping rule 56, extended training 53, longitudinal 51, replication 39, held-out 39, baseline 10 | — | — |
+| 5 Deterministic simulators (29) | 2 studied (NeuroPulse, Interactive-heart); 2 documented inapplicable (Num-Network: 1 data row; Adaptive-Brain-Stim-Lab: docs only) | 25 (protocol sweep + EnviroGen study) | 0 | 0 | 2 |
+| 6 Extended/longitudinal | ONEIRIS 2400, memory frontier, real-digits CL, Tether+FAULTLINE | — | GenesisEngine, Evo-OMEGA ≥ 12 seeds, RECURSION, SYMBIOSIS, SPECTRA online, LATTICE | 0 | — |
+| 7 Remote integrity | all new uploads hash-verified (70 + 561) | — | — | 0 | — |
+| 8 Rankings | revised (`BEST_SUPPORTED_MECHANISMS.md`) | — | — | — | — |
+
+**Campaign IV is not complete.** Gates 3, 4, 5 and 6 have running or pending work.

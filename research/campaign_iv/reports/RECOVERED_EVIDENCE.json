@@ -1732,8 +1732,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\b6e02e654e_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1741,8 +1742,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\d79f7bb244_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1750,8 +1752,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\6a497526ae_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1759,8 +1762,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\8d92748f12_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1768,8 +1772,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\9e7bf61d1a_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1777,8 +1782,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\609a5a47d0_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1786,8 +1792,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\c154bd8e4e_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1795,8 +1802,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\891da11c26_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "6c5b833d4a4522da0092eebe5be06770eee1b81ca410b79a5e4873c8af299d06"
+  "bytes": 849,
+  "sha256": "e643d671e72e77d234f50a61a2edad049b93b1f24167966a88ab84303ad421c2",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1804,8 +1812,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\9518b376bb_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1813,8 +1822,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\99002016c3_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1822,8 +1832,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\bc3dc9b1d1_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1831,8 +1842,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\cb135f6f11_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1840,8 +1852,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\68d3d47277_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1849,8 +1862,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e7402d56fa_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1858,8 +1872,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\da05511832_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1867,8 +1882,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\ec45406f13_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1876,8 +1892,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\29581c669c_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1885,8 +1902,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\eee2958e98_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1894,8 +1912,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\5f0bb211a2_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1903,8 +1922,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\bc38530f66_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1912,8 +1932,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\548af8d1a1_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1921,8 +1942,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\7c23ba49d4_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1930,8 +1952,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\b8d60e5e15_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1939,8 +1962,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\376701c6b0_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1948,8 +1972,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\3f0f65d0a9_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1957,8 +1982,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\5ae955ff33_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1966,8 +1992,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\fff7f980ed_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1975,8 +2002,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\57c1b0fcac_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1984,8 +2012,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\7c5e01e0c5_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -1993,8 +2022,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\1644e7bceb_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2002,8 +2032,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\9d61837c5f_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2011,8 +2042,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\7364b32f05_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2020,8 +2052,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e7a1095b08_base_samples.jsonl",
-  "bytes": 130,
-  "sha256": "94327a65f22520c0642861cedf6eb804636ea6594870438aca55f0f23546523a"
+  "bytes": 36006,
+  "sha256": "0c5225b01c232ef30ec47fbaba8b90577883e3b281b61ac4c3d0b349418cbd9b",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2029,8 +2062,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\55adcc207b_eval_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "5bee202e1d73464d2a414ec4e091fd45b417968b3317ed7111dd1a97a8d03c0e"
+  "bytes": 25014,
+  "sha256": "ce00227c634bd7d5166a4855359ed038160b8da4520a5bb59eb319557aeaa423",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2038,8 +2072,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\af426018b2_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2047,8 +2082,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\c8e208563d_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2056,8 +2092,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\ba5442e4ca_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2065,8 +2102,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\dbade28a5b_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2074,8 +2112,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\94ec205b38_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2083,8 +2122,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\b84ed07aea_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2092,8 +2132,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\219a6ef1aa_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2101,8 +2142,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\2e0834dd2a_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2110,8 +2152,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\b199bdfcbf_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2119,8 +2162,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e7ef2b1344_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2128,8 +2172,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\6d56c2ea1f_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2137,8 +2182,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\8f5c58836b_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2146,8 +2192,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\6d11c0e5df_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2155,8 +2202,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e7295478ed_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2164,8 +2212,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\9fbbefbef1_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2173,8 +2222,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\8b71ed53a5_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2182,8 +2232,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\2f47454abc_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2191,8 +2242,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\09dd423dda_prepared_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2200,8 +2252,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e44d746c50_prepared_train_pairs.jsonl",
-  "bytes": 130,
-  "sha256": "d7c460272401e78e457e9964f3768d17506df6045f348341f388501bd2234b4c"
+  "bytes": 38363,
+  "sha256": "95d59e9c9332454e13eebd4da65fdce51a820cd58e83c78e1b802187916c3bda",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2209,8 +2262,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\caefe64579_teacher_distill_pairs.jsonl",
-  "bytes": 128,
-  "sha256": "1230661e3203277a40b46d7f4ec34743b914ce8236272179d53b59663ed06a81"
+  "bytes": 909,
+  "sha256": "8d880a8822f35eb0375a93ddad8bacd7d70963743005de08130d71363682bc10",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2218,8 +2272,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e2d894b44b_eval_pairs.jsonl",
-  "bytes": 131,
-  "sha256": "2543fb3b274aee1db24cca751b90875d8b3c1baa1ae32216025e798f88242786"
+  "bytes": 227888,
+  "sha256": "fa3fe04e6d402f00c9ed91df749dfb0d7cd29e324e44c349996c3222acfdb5fc",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2227,8 +2282,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\c16941544a_prepared_eval_pairs.jsonl",
-  "bytes": 131,
-  "sha256": "2543fb3b274aee1db24cca751b90875d8b3c1baa1ae32216025e798f88242786"
+  "bytes": 227888,
+  "sha256": "fa3fe04e6d402f00c9ed91df749dfb0d7cd29e324e44c349996c3222acfdb5fc",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2236,8 +2292,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\35741cdc46_prepared_train_pairs.jsonl",
-  "bytes": 133,
-  "sha256": "dbe444dfcbe945343fdd1e17693ab562f967da3862051eec983fb991f08c8ef5"
+  "bytes": 46192978,
+  "sha256": "e5d23507ab5639c3f5100d6d042caa48fd669d507b99f8d764e46b3b23c0be98",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2245,8 +2302,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\be7dc88657_teacher_distill_pairs.jsonl",
-  "bytes": 131,
-  "sha256": "2eb62ae7e07bc3efd5234237e0fd142792c757fb8755844e60975bb94c254b9e"
+  "bytes": 697381,
+  "sha256": "b0d24c59107095c8518cb2ec74aed3d5998e06fab2ec7518a29a87797ffc8063",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2254,8 +2312,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\8fb2d3871f_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2263,8 +2322,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\f03bca6c64_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2272,8 +2332,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\e7a19ead2b_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2281,8 +2342,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\55ee57407d_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2290,8 +2352,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\54fa88f07a_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2299,8 +2362,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\4c451521c8_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2308,8 +2372,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\2dbf777b94_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",
@@ -2317,8 +2382,9 @@
   "kind": "result",
   "action": "archived",
   "file": "data\\evidence\\raw\\github_kai9987kai_Supermix\\2cbaa13f4f_eval_pairs.jsonl",
-  "bytes": 129,
-  "sha256": "ce06dfd28c3d4f38ccba39ef59f9bc3dc1d44b4e967da1f817aa9f27ea67c15c"
+  "bytes": 4074,
+  "sha256": "9ed12aedb9fd19891d0efeea9d8a3150112959d9a7eaeffbe55f01520caf73e1",
+  "lfs_resolved": true
  },
  {
   "repository": "Supermix",

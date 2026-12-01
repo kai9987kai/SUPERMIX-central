@@ -1,0 +1,1322 @@
+[
+ {
+  "repository": "CIFAR-100",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "CORTEX-ECCNR",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_CORTEX-ECCNR"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "COUNTERFORM",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "CROSSWIRE",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "CausalTrace-Lab",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Causeway",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "DIAMOND-SIM",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "EcoSim",
+  "genuine_completed_runs": 6,
+  "distinct_seeds": 4,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Ecosim-Hivemind",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Envo-agent-os",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Evo-OMEGA",
+  "genuine_completed_runs": 5,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Evolution-Paradox",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": true
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "FAULTLINE",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "FIELDLEDGER",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "FLY-DIAMOND-NEXUS",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "GenesisEngine",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "GhostInTheMachine",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": true
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Graft-brain",
+  "genuine_completed_runs": 9,
+  "distinct_seeds": 3,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "HYPERION-20",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "MEMORY-CARRIER-OBSERVATORY",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": true
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "MOLT",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Mnemorph",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "NEURO-VIRTUAL",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "NEUROGRAFT",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_NEUROGRAFT"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "NEUROHIVE",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "NEUROWEAVE-LAB",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_NEUROWEAVE-LAB"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "NEUROWEAVE-N1",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "NeuroBoxingSimulator",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 3,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "NeuroEvolution-Simulation",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 3,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "ODDITY-LAB",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "OMNIS-COGNITIVE",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "QuantumBot",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_QuantumBot"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "Race-ai",
+  "genuine_completed_runs": 10,
+  "distinct_seeds": 5,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-CONNECTOME",
+  "genuine_completed_runs": 6,
+  "distinct_seeds": 6,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-FRACTAL",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-LATTICE",
+  "genuine_completed_runs": 4,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-MORPHOGENESIS",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 3,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-ONEIRIS",
+  "genuine_completed_runs": 7,
+  "distinct_seeds": 7,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-ORIGIN",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_SONAPSE-ORIGIN"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-RECURSION",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-SCX",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-SPECTRA",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": false,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "baseline",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-SYMBIOSIS",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 2,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SONAPSE-central",
+  "genuine_completed_runs": 115,
+  "distinct_seeds": 42,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": true,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SUPERMIX-ANTIPODE",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": true
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SUPERMIX-central",
+  "genuine_completed_runs": 90,
+  "distinct_seeds": 31,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": true,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "SYNAPSE-X",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Sonapse-LAB",
+  "genuine_completed_runs": 4,
+  "distinct_seeds": 3,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Supermix",
+  "genuine_completed_runs": 11,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Supermix-Aether",
+  "genuine_completed_runs": 4,
+  "distinct_seeds": 4,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Supermix-Expanse-v2",
+  "genuine_completed_runs": 4,
+  "distinct_seeds": 4,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": true
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Supermix-Poseidon",
+  "genuine_completed_runs": 4,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Supermix-Tether",
+  "genuine_completed_runs": 5,
+  "distinct_seeds": 5,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "baseline",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "Supermix-expanse",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "TESSERA",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_TESSERA"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "Two-Soma-Neuron-Lab",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_Two-Soma-Neuron-Lab"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "didactic-lamp",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [
+   "c4_rep_didactic-lamp"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "fluid-dynamics-bot-evolution",
+  "genuine_completed_runs": 3,
+  "distinct_seeds": 3,
+  "criteria": {
+   "independent_replication": true,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "morpheus",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": true
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal"
+  ],
+  "queued_c4": [
+   "c4_rep_morpheus"
+  ],
+  "sufficient": false
+ },
+ {
+  "repository": "prometheus-alpha",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "sonapse-evo",
+  "genuine_completed_runs": 2,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": false,
+   "extended_training": true,
+   "longitudinal": true,
+   "heldout": false,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "baseline",
+   "heldout",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ },
+ {
+  "repository": "supermix-archimedes",
+  "genuine_completed_runs": 1,
+  "distinct_seeds": 1,
+  "criteria": {
+   "independent_replication": false,
+   "baseline": true,
+   "extended_training": false,
+   "longitudinal": false,
+   "heldout": true,
+   "stopping_criterion": false
+  },
+  "missing": [
+   "independent_replication",
+   "extended_training",
+   "longitudinal",
+   "stopping_criterion"
+  ],
+  "queued_c4": [],
+  "sufficient": false
+ }
+]
