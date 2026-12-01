@@ -1,0 +1,320 @@
+{
+ "seed": 701,
+ "data_seed": 4271,
+ "tether_pin": "5edc921e94265dbb68d1a37bd989e3f45f01dbbd",
+ "tau_fallback": 0.6,
+ "tau_recompute": 0.5,
+ "raw_classifier_test_digit_acc": 0.9527777777777777,
+ "systems": {
+  "iit": {
+   "heldout_independent": {
+    "acc": 0.953125,
+    "ece": 0.042954984761308886,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.953125
+   },
+   "seen_independent": {
+    "acc": 0.95703125,
+    "ece": 0.04396505077602337,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.95703125
+   },
+   "heldout_reversed": {
+    "acc": 0.958984375,
+    "ece": 0.04384283546824011,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "damage_one": {
+    "acc": 0.955078125,
+    "ece": 0.038717306393664316,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "damage_two": {
+    "acc": 0.88671875,
+    "ece": 0.03583191247889771,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.88671875
+   },
+   "damage_common": {
+    "acc": 0.009765625,
+    "ece": 0.9357044538483024,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.009765625
+   }
+  },
+  "ens_iit3": {
+   "heldout_independent": {
+    "acc": 0.953125,
+    "ece": 0.05055106079089458,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.953125
+   },
+   "seen_independent": {
+    "acc": 0.955078125,
+    "ece": 0.05353888229001309,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "heldout_reversed": {
+    "acc": 0.958984375,
+    "ece": 0.05333894933573898,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "damage_one": {
+    "acc": 0.958984375,
+    "ece": 0.04184660734608769,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "damage_two": {
+    "acc": 0.931640625,
+    "ece": 0.04403585579711946,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.931640625
+   },
+   "damage_common": {
+    "acc": 0.009765625,
+    "ece": 0.9383671024115756,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.009765625
+   }
+  },
+  "tether": {
+   "heldout_independent": {
+    "acc": 0.958984375,
+    "ece": 0.04119311505928639,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "seen_independent": {
+    "acc": 0.953125,
+    "ece": 0.04048994637560102,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.953125
+   },
+   "heldout_reversed": {
+    "acc": 0.955078125,
+    "ece": 0.045585638668853824,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "damage_one": {
+    "acc": 0.958984375,
+    "ece": 0.036285340727772564,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "damage_two": {
+    "acc": 0.9609375,
+    "ece": 0.04495134775061161,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.9609375
+   },
+   "damage_common": {
+    "acc": 0.009765625,
+    "ece": 0.9544076691381633,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.009765625
+   }
+  },
+  "raw_only": {
+   "heldout_independent": {
+    "acc": 0.955078125,
+    "ece": 0.07407094787425095,
+    "raw_channel_use": 1.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "seen_independent": {
+    "acc": 0.955078125,
+    "ece": 0.06927352980033658,
+    "raw_channel_use": 1.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "heldout_reversed": {
+    "acc": 0.94921875,
+    "ece": 0.0663083631296731,
+    "raw_channel_use": 1.0,
+    "coverage": 1.0,
+    "selective_acc": 0.94921875
+   },
+   "damage_one": {
+    "acc": 0.955078125,
+    "ece": 0.07407094787425095,
+    "raw_channel_use": 1.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "damage_two": {
+    "acc": 0.955078125,
+    "ece": 0.07407094787425095,
+    "raw_channel_use": 1.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "damage_common": {
+    "acc": 0.955078125,
+    "ece": 0.07407094787425095,
+    "raw_channel_use": 1.0,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   }
+  },
+  "tether_fallback": {
+   "heldout_independent": {
+    "acc": 0.96484375,
+    "ece": 0.041448309690782156,
+    "raw_channel_use": 0.005859375,
+    "coverage": 1.0,
+    "selective_acc": 0.96484375
+   },
+   "seen_independent": {
+    "acc": 0.955078125,
+    "ece": 0.04003469452699564,
+    "raw_channel_use": 0.001953125,
+    "coverage": 1.0,
+    "selective_acc": 0.955078125
+   },
+   "heldout_reversed": {
+    "acc": 0.96484375,
+    "ece": 0.04322035360242756,
+    "raw_channel_use": 0.009765625,
+    "coverage": 1.0,
+    "selective_acc": 0.96484375
+   },
+   "damage_one": {
+    "acc": 0.962890625,
+    "ece": 0.036062451695928505,
+    "raw_channel_use": 0.00390625,
+    "coverage": 1.0,
+    "selective_acc": 0.962890625
+   },
+   "damage_two": {
+    "acc": 0.96484375,
+    "ece": 0.04196205430142416,
+    "raw_channel_use": 0.00390625,
+    "coverage": 1.0,
+    "selective_acc": 0.96484375
+   },
+   "damage_common": {
+    "acc": 0.90234375,
+    "ece": 0.0893863709326314,
+    "raw_channel_use": 0.916015625,
+    "coverage": 1.0,
+    "selective_acc": 0.90234375
+   }
+  },
+  "tether_recompute": {
+   "heldout_independent": {
+    "acc": 0.953125,
+    "ece": 0.04063127165636702,
+    "raw_channel_use": 0.0078125,
+    "coverage": 1.0,
+    "selective_acc": 0.953125
+   },
+   "seen_independent": {
+    "acc": 0.958984375,
+    "ece": 0.04595527880196565,
+    "raw_channel_use": 0.009765625,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "heldout_reversed": {
+    "acc": 0.953125,
+    "ece": 0.051190699971080375,
+    "raw_channel_use": 0.009765625,
+    "coverage": 1.0,
+    "selective_acc": 0.953125
+   },
+   "damage_one": {
+    "acc": 0.958984375,
+    "ece": 0.036285366921219954,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.958984375
+   },
+   "damage_two": {
+    "acc": 0.962890625,
+    "ece": 0.043449064030126605,
+    "raw_channel_use": 0.001953125,
+    "coverage": 1.0,
+    "selective_acc": 0.962890625
+   },
+   "damage_common": {
+    "acc": 0.009765625,
+    "ece": 0.9544077120954171,
+    "raw_channel_use": 0.0,
+    "coverage": 1.0,
+    "selective_acc": 0.009765625
+   }
+  },
+  "tether_abstain": {
+   "heldout_independent": {
+    "acc": 0.958984375,
+    "ece": 0.04119311505928639,
+    "raw_channel_use": 1.0,
+    "coverage": 0.974609375,
+    "selective_acc": 0.9739478957915831
+   },
+   "seen_independent": {
+    "acc": 0.953125,
+    "ece": 0.04048994637560102,
+    "raw_channel_use": 1.0,
+    "coverage": 0.974609375,
+    "selective_acc": 0.969939879759519
+   },
+   "heldout_reversed": {
+    "acc": 0.955078125,
+    "ece": 0.045585638668853824,
+    "raw_channel_use": 1.0,
+    "coverage": 0.95703125,
+    "selective_acc": 0.9775510204081632
+   },
+   "damage_one": {
+    "acc": 0.958984375,
+    "ece": 0.036285340727772564,
+    "raw_channel_use": 1.0,
+    "coverage": 0.98046875,
+    "selective_acc": 0.9701195219123506
+   },
+   "damage_two": {
+    "acc": 0.9609375,
+    "ece": 0.04495134775061161,
+    "raw_channel_use": 1.0,
+    "coverage": 0.978515625,
+    "selective_acc": 0.9720558882235529
+   },
+   "damage_common": {
+    "acc": 0.009765625,
+    "ece": 0.9544076691381633,
+    "raw_channel_use": 1.0,
+    "coverage": 0.0,
+    "selective_acc": null
+   }
+  }
+ },
+ "common_mode_detection_auroc": 0.9988594055175781,
+ "cost_note": "raw channel = 64x10 logistic regression per consulted row; ens_iit3 = 3 receivers"
+}
