@@ -46,3 +46,74 @@ Status words are exact:
 - LATTICE with stronger baselines.
 - NEUROGRAFT transfer to the ONEIRIS substrate.
 - Bit-exact verification that a resumed factorial leg matches an uninterrupted control (random-number and data-position state). **Not yet verified.**
+
+---
+
+# Update 2026-12-02 (completed panels)
+
+## TETHER-II: common-mode failure (8 seeds, partition 4271): **completed**
+| Contrast | Δ accuracy | 95 % CI | Seeds | p (sign) |
+|---|---|---|---|---|
+| Tether + independent raw-pixel fallback − Tether, common-mode | **+0.903** (0.007 → 0.910) | [0.895, 0.911] | 8/8 | 0.008 |
+| same, clean held-out | +0.001 | [0.000, 0.003] | — | — |
+| Fallback − 3-IIT ensemble, two-expert damage | +0.083 | [0.040, 0.125] | 8/8 | 0.008 |
+| Tether − raw-pixel classifier alone, clean | +0.006 | [0.003, 0.009] | 7/8 | 0.07 |
+| Confidence-gated recomputation − Tether, common-mode | 0.000 | [0, 0] | 0/8 | 1 |
+
+- Common-mode detection by Tether-vs-raw disagreement: AUROC 0.999.
+- The fallback consults the raw channel on 0.1 % of clean rows and 92 % of common-mode rows.
+- Calibration is unchanged (ECE 0.041).
+- Abstention: 97.6 % coverage on clean rows (selective accuracy 0.974); abstains on 100 % of common-mode rows.
+- **Conclusion:** common-mode failure is solvable only with an *independent* evidence channel. Confidence-based triggers cannot see confidently fabricated evidence.
+
+## Constrained-replay continual learning (9 seeds; seed 8 timed out, re-queue): **completed**
+| | Split (640 floats total) | Permuted (3,200 floats total) |
+|---|---|---|
+| none | 0.186 | 0.561 |
+| raw replay | 0.456 | **0.671** |
+| hard importance mask + raw replay | **0.553** | 0.621 |
+| soft anchor + raw replay | 0.512 | 0.583 |
+| compressed (2×2-pooled) | 0.409 | 0.634 |
+| loss-prioritised replay | 0.310 | 0.546 |
+
+- **Generative per-class Gaussian replay** (128 floats per class) matches or beats raw replay holding 10× the storage: split 0.559 vs 0.541, permuted 0.733 vs 0.751.
+- **Revision of Campaign IV:** under tight memory in the class-incremental setting, hard protection *plus* a small buffer beats replay alone (+0.10), and is the best overall at the largest budget (0.603). Replay alone remains best in the domain-incremental setting.
+- **Negative:** prioritising high-loss examples for replay is worse than random selection at every budget.
+
+## RECURSION across dynamics classes (20 seeds): **completed**
+- **Recurrent rollout helps** on oscillatory and plastic/associative dynamics: oscillator 0.068 vs linear 0.616; associative 0.048 vs 0.623.
+- **No gain on smooth/linear systems:** every model, linear included, is about 0.
+- **Catastrophic on discontinuous and spiking systems** for the free-running host: register 7.9, automaton 7.0, LIF 7.9 vs about 0.3 linear. Scheduled sampling removes the blow-up but adds no accuracy.
+- **Worse on chaotic** (0.709 vs AR(2) 0.503); **equal failure on non-stationary** dynamics.
+- **The validation gate** (choose host / linear / scheduled / AR(2) on an independent drive) avoids every blow-up and is within 0.03 of the best fixed model except on plastic (+0.108).
+- **Closed loop:** confidence gating ≈ hold on RMS (0.304 vs 0.295) with a lower peak (1.53 vs 1.78); pure prediction is worse (0.556).
+
+## SUPERMIX v93 on frozen unseen levels: **v93 completed; v89 re-queued** (a path bug overwrote its first output)
+| Level | A familiar generators | B new parameter ranges | C new phrasings | D new families | E compositional |
+|---|---|---|---|---|---|
+| v93 | 0.898 | **0.008** | **0.167** | **0.000** | **0.000** |
+
+- **v93's competence is confined to its training generators.** It does not transfer to new number ranges, wording, task families or compositions. This is memorisation-like within-generator skill, not general arithmetic.
+- The v89 comparison and the CNS-off scoring are pending.
+
+## SUPERMIX factorial: legs 1 partially succeeded
+- **Arms A and C crashed** on a v89 vocabulary mismatch. **Fixed:** vocabulary extension is now applied to all arms.
+- **B and D reached 250 steps,** then the continuation lookup failed (it opened the wrong database). **Fixed.**
+- **Interim, one seed:** dev loss at 250 steps is B (v89 architecture, v93 data) 1.007 vs D (v93 architecture, v93 data) 0.612. The architecture may matter during *training* even though CNS gates are inert at inference. Not a conclusion until A and C reach the same milestone.
+- Legs 2 of all arms are queued.
+
+## Simulators: generic diagnostic completed for 15 pages
+- **Numerical state evolves:** Bio-experiments, Bot-research-lab, Combined-Agents, Ecosystem-Simulator, plant-ecosystem-sim.
+- **Static readouts** (visual-only, or waiting for user input): 10 pages.
+- **No non-finite values** anywhere. NeuroFusion-Reactor logs 2 page errors.
+- **Same-seed irreproducibility** (wall-clock dependence) in Arm-Nerve, Bot-research-lab, Combined-Agents, Ecosystem-Simulator and ProteinFolding.
+
+**EnviroGen:**
+- The plant count is fixed by construction in every run.
+- "boom_bust_collapse" does not collapse (29.9 ± 2.3 bots on 20 seeds).
+- "stable" saturates at about 280–300 bots, stable to 10× the horizon.
+- dt convergence is about first order for bots, but plant biomass is not converged at dt = 1 (≈ 4 % change per halving).
+
+## Infrastructure incidents (recorded)
+- **Silent worker death at 23:32 on 1 December.** The likely cause is a launch tied to a terminal session. It is now launched via the scheduled task.
+- **PC shutdown 15:10–18:32 on 2 December.** The logon-start instance hung and blocked the watchdog (no time limit). **Fixed:** task ExecutionTimeLimit set to 5 minutes; a 30-minute duplicate-safe watchdog trigger was added.
