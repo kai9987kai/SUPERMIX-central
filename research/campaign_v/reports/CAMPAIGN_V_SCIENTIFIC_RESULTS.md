@@ -117,3 +117,37 @@ Status words are exact:
 ## Infrastructure incidents (recorded)
 - **Silent worker death at 23:32 on 1 December.** The likely cause is a launch tied to a terminal session. It is now launched via the scheduled task.
 - **PC shutdown 15:10–18:32 on 2 December.** The logon-start instance hung and blocked the watchdog (no time limit). **Fixed:** task ExecutionTimeLimit set to 5 minutes; a 30-minute duplicate-safe watchdog trigger was added.
+
+---
+
+# Update 2026-12-02 evening
+
+## Evo-OMEGA confirmatory (preregistered, 16 seed pairs, 0 failed runs): **completed, null**
+| Primary contrast (adaptation_recovery_ratio) | Δ | 95 % CI | + / n | Holm p |
+|---|---|---|---|---|
+| gen_001: evolution+learning − evolution only | −0.0005 | [−0.014, +0.012] | 6/16 | 1 |
+| gen_002: modular − random connectome | −0.0019 | [−0.015, +0.010] | 5/16 | 1 |
+| gen_003: lesion+repair − lesion, no repair | −0.0035 | [−0.008, +0.001] | 1/16 | 1 |
+
+- Secondary endpoint (survival fraction): all n.s.
+- The Campaign III "supported" tool labels are **not confirmed**. `EVO_OMEGA_CONFIRMATORY.json`.
+
+## ONEIRIS: prediction vs decision utility: **completed**
+- **Training longer doesn't help decisions.** 15 checkpoints (5 seeds × 600/1200/2400 updates), 8 unseen arenas: imagined planning succeeds 64.5 / 71.0 / 68.8 %; the reactive greedy policy succeeds **100 %** at every stage; the oracle (true dynamics, same lookahead) 93 %.
+- **The planner itself is the bottleneck.** Even with perfect dynamics, the native 3-step hold-action lookahead loses to reactive control.
+- **Training horizon** (matched 1,200 updates, 5 seeds), comparing horizon 1 / 4 / 8:
+  - final drift 1.43 / 0.58 / **0.39**;
+  - last-step error 1.21 / 0.23 / **0.10**;
+  - one-step error 0.0014 / 0.0019 / 0.0034;
+  - planning success 10 / 72 / **90 %** (reactive 100 %).
+
+  Multi-step training objectives fix long-horizon drift, which was Campaign IV's open problem, at about 4× the training time. Planning still does not beat reactive control.
+
+## Replications: **completed**
+| Repository | Result |
+|---|---|
+| CausalTrace-Lab (seed 7777) | Guard − composer +3.92 [2.60, 4.85], 9/10 (C-III: +2.41 [0.73, 3.99], 6/10). **Replicated, stronger.** |
+| supermix-archimedes (sample seed 3030) | All grafts off +0.0030 [0.0016, 0.0044]; fly core off 0.000. **Replicated.** |
+| SONAPSE-FRACTAL (worlds 10–19) | Gathered 0 in every arm; default ≈ random topology ≈ no plasticity on reward/survival. **Null replicated.** |
+| HYPERION-20 | Byte-identical to Campaign III. **Deterministic reproduction** (independent panel impossible: hard-coded seed). |
+| SUPERMIX v93 CNS-off on unseen levels | A 0.898, B 0.008, C 0.150, D 0, E 0: identical to v93. CNS hemispheres inert out-of-distribution too. |

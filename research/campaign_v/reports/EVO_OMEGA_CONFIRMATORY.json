@@ -1,0 +1,89 @@
+[
+ {
+  "protocol": "gen_001",
+  "endpoint": "adaptation_recovery_ratio",
+  "a": "evolution_and_learning",
+  "b": "evolution_only",
+  "n": 16,
+  "mean": -0.0005187499999999984,
+  "ci": [
+   -0.0137,
+   0.0117
+  ],
+  "pos": 6,
+  "p": 1,
+  "holm": 1
+ },
+ {
+  "protocol": "gen_001",
+  "endpoint": "survival_fraction",
+  "a": "evolution_and_learning",
+  "b": "evolution_only",
+  "n": 16,
+  "mean": 0.00345624999999998,
+  "ci": [
+   -0.0093,
+   0.015
+  ],
+  "pos": 6,
+  "p": 0.75390625
+ },
+ {
+  "protocol": "gen_002_topology",
+  "endpoint": "adaptation_recovery_ratio",
+  "a": "modular",
+  "b": "random_erdos",
+  "n": 16,
+  "mean": -0.0018937499999999996,
+  "ci": [
+   -0.0149,
+   0.0102
+  ],
+  "pos": 5,
+  "p": 1,
+  "holm": 1
+ },
+ {
+  "protocol": "gen_002_topology",
+  "endpoint": "survival_fraction",
+  "a": "modular",
+  "b": "random_erdos",
+  "n": 16,
+  "mean": 0.0034624999999999934,
+  "ci": [
+   -0.0139,
+   0.0185
+  ],
+  "pos": 7,
+  "p": 0.34375
+ },
+ {
+  "protocol": "gen_003_lesion_repair",
+  "endpoint": "adaptation_recovery_ratio",
+  "a": "lesioned_autonomous_repair",
+  "b": "lesioned_no_repair",
+  "n": 16,
+  "mean": -0.0035499999999999907,
+  "ci": [
+   -0.0084,
+   0.0013
+  ],
+  "pos": 1,
+  "p": 0.375,
+  "holm": 1
+ },
+ {
+  "protocol": "gen_003_lesion_repair",
+  "endpoint": "survival_fraction",
+  "a": "lesioned_autonomous_repair",
+  "b": "lesioned_no_repair",
+  "n": 16,
+  "mean": -0.003474999999999999,
+  "ci": [
+   -0.0081,
+   0.0012
+  ],
+  "pos": 1,
+  "p": 0.375
+ }
+]
