@@ -20,7 +20,8 @@ from pathlib import Path
 
 ROOT = Path(r"C:\Users\kai99\Desktop\kjk")
 SUPERMIX = Path(r"C:\Users\kai99\Desktop\New folder (9)\Supermix")
-COMMON = ["--lr", "0.0003", "--new_param_lr_mult", "10", "--eval_every", "250", "--accuracy_every", "1000",
+COMMON = ["--extend_vocab", "--max_new_tokens_vocab", "4000",  # all arms load v89's own vocabulary (A/C failed without it)
+          "--lr", "0.0003", "--new_param_lr_mult", "10", "--eval_every", "250", "--accuracy_every", "1000",
           "--dev_fraction", "0.003", "--test_fraction", "0.01", "--ablation_rows", "4000",
           "--hidden_size", "320", "--n_layers", "5", "--n_heads", "8", "--n_kv_heads", "2", "--n_routed_experts", "64",
           "--init_from", "output/v89_corpus/v89_corpus.pt", "--min_response_characters", "1", "--digit_tokens",
@@ -32,7 +33,7 @@ V93_ARCH = ["--grow_every", "1000", "--moe_spare_experts", "8", "--grow_layers",
             "--cns_write_layers", "2", "3", "4", "--cns_to_thinking", "--grow_modules", "6", "--grow_edges", "32", "--grow_taps", "6",
             "--grow_experts", "--prune_threshold", "0.0001", "--witness_rows", "8"]
 V89_DATA = ["--corpus_jsonl", "datasets/v89/v89_combined.jsonl"]
-V93_DATA = ["--extend_vocab", "--max_new_tokens_vocab", "4000", "--corpus_jsonl", "datasets/v93/v93_train_mix.jsonl"]
+V93_DATA = ["--corpus_jsonl", "datasets/v93/v93_train_mix.jsonl"]
 ARMS = {"A": [], "B": V93_DATA, "C": V93_ARCH, "D": V93_ARCH + V93_DATA}
 
 
@@ -95,7 +96,7 @@ def main():
     from nexus_research.config import NexusConfig
     from nexus_research.storage import NexusStore
     from nexus_research.schemas import ExperimentStatus
-    store = NexusStore(NexusConfig.load())
+    store = NexusStore(NexusConfig.load(ROOT / "nexus.yaml"))
     waiting = [e for e in store.list_experiments(status=ExperimentStatus.QUEUED.value) if not e.experiment_id.startswith("c4_fact_")]
     budget = a.max_seconds or factorial_budget(len(waiting))
     if budget < 1800:
