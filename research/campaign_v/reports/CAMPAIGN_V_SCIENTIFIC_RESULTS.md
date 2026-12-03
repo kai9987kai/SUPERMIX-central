@@ -151,3 +151,32 @@ Status words are exact:
 | SONAPSE-FRACTAL (worlds 10–19) | Gathered 0 in every arm; default ≈ random topology ≈ no plasticity on reward/survival. **Null replicated.** |
 | HYPERION-20 | Byte-identical to Campaign III. **Deterministic reproduction** (independent panel impossible: hard-coded seed). |
 | SUPERMIX v93 CNS-off on unseen levels | A 0.898, B 0.008, C 0.150, D 0, E 0: identical to v93. CNS hemispheres inert out-of-distribution too. |
+
+## GenesisEngine multi-generation (6 seeds × 3 arms, 20 generations, frozen held-out foraging): **completed, selection not supported**
+Mean food eaten on two frozen held-out worlds (generation 1 → 20): genetic 21.6 → 59.9; plastic 24.3 → 75.8; **shuffled reward 25.1 → 75.4**.
+- Every arm improves on all 6 seeds (sign test p = 0.031 each), but shuffled reward improves as much as true-reward selection: genetic beats shuffled on only 1/6 seeds (p = 0.22) and plastic on 2/6 (p = 0.69).
+- The gain is therefore not driven by reward-based selection; it is consistent with a generic effect of the reproduction/mutation process or of lineage turnover in this engine. Survival stays ≈ 0.93–0.97 in all arms; no extinctions.
+
+## SONAPSE-SYMBIOSIS native primary (5 seeds, Holm across 9 preregistered tests): **completed**
+- Supported: teacher transfer and permanent graft keep the gain after disconnection, where a temporary tool does not (H1a +0.34, p_holm 0.002; H1b +0.30, p_holm 0.029); teacher transfer beats isolated training (H1c +0.13, p_holm 0.038); learned router beats a hand-written rule router (H4b +0.14, p_holm 0.017).
+- Not supported: learned latent vs text communication (H2), synergy over standalone distillation (H3a/H3b), six cooperating mini-brains vs a matched monolith (H4a, diff −0.002), shared vs independent plasticity (H4c).
+
+## SONAPSE-SPECTRA primary with the original external datasets (5 seeds, 315 runs, Holm across 10 tests): **completed, accuracy claims null**
+- 2 of 10 tests are nominally significant, neither an accuracy gain: H5 (learned routing sends ~49 % fewer bits/step, p_holm 0.0003) is a bandwidth property by construction, with no matching accuracy gain (H1 adaptive mixer is *worse* than matched vector, −0.021 MSE); H3 (real larval connectome vs degree-preserving rewired null) is significant but the difference is 0.0001 MSE in favour of the *null*.
+- Phase-spectral vs scalar on held-out PDB proteins (H7a) and 3-D meshes (H7b), magnetic signed Laplacian (H2), compartmented 3-D/4-D (H4a/H4b) and causal rewiring (H6): all null.
+
+## SUPERMIX v89 vs v93 on the frozen unseen levels (685 problems, paired McNemar): **completed**
+| Level | v89 | v93 | only v93 right | only v89 right | p |
+|---|---|---|---|---|---|
+| A (in-family, new numbers) | 0.707 | 0.898 | 42 | 3 | < 1e-9 |
+| B | 0.008 | 0.008 | 0 | 0 | 1 |
+| C | 0.125 | 0.167 | 6 | 1 | 0.125 |
+| D | 0.014 | 0.000 | 0 | 2 | 0.5 |
+| E | 0 | 0 | 0 | 0 | 1 |
+v93's advantage is real but confined to Level A; neither model generalises to unseen generators or compositions (B–E). Attribution to architecture vs corpus waits for the factorial.
+
+## Constrained-replay continual learning: seed 8 completed (now 10/10 seeds)
+Ordering unchanged with 10 seeds (mean over budgets): split: hard mask + raw 0.566 > soft anchor + raw 0.548 > raw 0.496 > generative 0.429 > compressed 0.411 > prioritised 0.362 > none 0.185; permuted: raw 0.708 > generative 0.676 > hard mask + raw 0.649. Prioritised replay is still worse than random replay in both settings.
+
+## SUPERMIX factorial: 250-step milestone reached by all four arms (one seed; direction only)
+Dev loss at step 250 (dev split of each arm's own corpus, so compare within corpus only): v89 corpus: A (v89 arch) 0.409 vs C (v93 arch) 0.332; v93 corpus: B (v89 arch) 1.007 vs D (v93 arch) 0.612. The v93 architecture fits faster on both corpora. B and D have also reached 500 steps (0.338, 0.258). No accuracy evaluation yet (first at step 1000). The third legs stopped by the 4 h/day factorial share and resume tomorrow.
