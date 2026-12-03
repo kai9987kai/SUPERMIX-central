@@ -147,6 +147,8 @@ def main():
         nxt = me.model_copy(deep=True)
         nxt.experiment_id = f"c4_fact_{a.arm}_leg{a.leg + 1}"
         cli = list(me.training_config["cli_args"]); cli[cli.index("--leg") + 1] = str(a.leg + 1)
+        if "--max_seconds" in cli:  # a one-off budget override never carries into the next leg
+            i = cli.index("--max_seconds"); del cli[i:i + 2]
         nxt.training_config["cli_args"] = cli
         nxt.status = ExperimentStatus.QUEUED
         from datetime import datetime, timezone
