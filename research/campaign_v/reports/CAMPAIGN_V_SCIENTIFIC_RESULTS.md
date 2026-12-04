@@ -180,3 +180,13 @@ Ordering unchanged with 10 seeds (mean over budgets): split: hard mask + raw 0.5
 
 ## SUPERMIX factorial: 250-step milestone reached by all four arms (one seed; direction only)
 Dev loss at step 250 (dev split of each arm's own corpus, so compare within corpus only): v89 corpus: A (v89 arch) 0.409 vs C (v93 arch) 0.332; v93 corpus: B (v89 arch) 1.007 vs D (v93 arch) 0.612. The v93 architecture fits faster on both corpora. B and D have also reached 500 steps (0.338, 0.258). No accuracy evaluation yet (first at step 1000). The third legs stopped by the 4 h/day factorial share and resume tomorrow.
+
+## SUPERMIX factorial: first accuracy milestone (step 1000, all four arms; one seed, 205 held-out problems)
+| | v89 corpus | v93 corpus | corpus effect |
+|---|---|---|---|
+| v89 architecture | A 0.67 | B 0.82 | +0.15 |
+| v93 architecture | C 0.69 | D 0.80 | +0.11 |
+| architecture effect | +0.02 | −0.02 | |
+- **At matched training (1000 steps), the v89→v93 accuracy gain comes from the v93 training corpus, not from the v93 architecture** (born experts, connectome core, neurogenesis). The architecture effect is within ±0.02, inside the ~±0.03 sampling error for 205 problems; the corpus effect is ~5× that.
+- Step 2000 (A, B, C so far): A 0.63, B 0.81, C 0.61: same pattern; the v89-corpus arms do not improve between 1000 and 2000 steps.
+- Caveats: one seed; selection-set accuracy, not the frozen Level A–E sets (those are scored when arms finish); D has not reached 2000 yet.
