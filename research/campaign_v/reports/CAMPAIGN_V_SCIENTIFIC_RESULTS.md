@@ -190,3 +190,8 @@ Dev loss at step 250 (dev split of each arm's own corpus, so compare within corp
 - **At matched training (1000 steps), the v89→v93 accuracy gain comes from the v93 training corpus, not from the v93 architecture** (born experts, connectome core, neurogenesis). The architecture effect is within ±0.02, inside the ~±0.03 sampling error for 205 problems; the corpus effect is ~5× that.
 - Step 2000 (A, B, C so far): A 0.63, B 0.81, C 0.61: same pattern; the v89-corpus arms do not improve between 1000 and 2000 steps.
 - Caveats: one seed; selection-set accuracy, not the frozen Level A–E sets (those are scored when arms finish); D has not reached 2000 yet.
+
+### Factorial update (5 Dec): v93 architecture degrades on the v89 corpus
+Accuracy by step (205 problems): A (v89 arch, v89 corpus) 0.67 → 0.63 (1000 → 2000; stopped at 2500); **C (v93 arch, v89 corpus) 0.69 → 0.61 → 0.40 → 0.23** (1000 → 4000) while its dev loss keeps falling (0.236 → 0.208); B (v89 arch, v93 corpus) 0.82 → 0.81 → 0.86 at 4000; D 0.80 at 1000.
+- In C, generation accuracy and likelihood diverge: the model fits the text better while answering worse. The drops coincide with the v93 growth events every 1000 steps (neurogenesis log), so the growth mechanism is the leading suspect; checking it needs D's 2000–4000 points (same architecture, v93 corpus) and a frozen-set rescoring of C's selected vs latest checkpoint.
+- Paused 5 Dec: free disk 12.2 GiB < 15 GiB floor (Windows Update cache 7.8 GB), all four next legs deferred.
