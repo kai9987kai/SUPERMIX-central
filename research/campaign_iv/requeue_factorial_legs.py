@@ -11,7 +11,7 @@ done = []
 for eid, p in db.execute("select experiment_id,payload from experiments where status in ('failed','deferred') and experiment_id like 'c4_fact_%'").fetchall():
     d = json.loads(p)
     last = d.get("known_limitations", [])[-1:]
-    if not any("leg not started" in x or "Deferred due to resource" in x for x in last):
+    if not any("leg not started" in x or "Deferred due to resource" in x or ("Selective acquisition failed" in x and ("resolve host" in x or "unable to access" in x)) for x in last):
         continue
     d["status"] = "queued"
     d["start_timestamp"] = datetime.now(timezone.utc).isoformat()
