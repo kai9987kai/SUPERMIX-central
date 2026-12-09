@@ -195,3 +195,18 @@ Dev loss at step 250 (dev split of each arm's own corpus, so compare within corp
 Accuracy by step (205 problems): A (v89 arch, v89 corpus) 0.67 → 0.63 (1000 → 2000; stopped at 2500); **C (v93 arch, v89 corpus) 0.69 → 0.61 → 0.40 → 0.23** (1000 → 4000) while its dev loss keeps falling (0.236 → 0.208); B (v89 arch, v93 corpus) 0.82 → 0.81 → 0.86 at 4000; D 0.80 at 1000.
 - In C, generation accuracy and likelihood diverge: the model fits the text better while answering worse. The drops coincide with the v93 growth events every 1000 steps (neurogenesis log), so the growth mechanism is the leading suspect; checking it needs D's 2000–4000 points (same architecture, v93 corpus) and a frozen-set rescoring of C's selected vs latest checkpoint.
 - Paused 5 Dec: free disk 12.2 GiB < 15 GiB floor (Windows Update cache 7.8 GB), all four next legs deferred.
+
+## Factorial update, 9 Dec 2026: C complete; A also declines
+
+Probe accuracy (205 problems) by step:
+
+| Arm | Arch / corpus | 1000 | 2000 | 3000 | 4000 | 5000 | 6000 | 7000 | 8000 |
+|---|---|---|---|---|---|---|---|---|---|
+| A | v89 / v89 | 0.67 | 0.63 | 0.52 | | | | | |
+| B | v89 / v93 | 0.82 | 0.81 | 0.85 | 0.86 | 0.86 | 0.87 | | |
+| C | v93 / v89 | 0.69 | 0.61 | 0.40 | 0.23 | 0.17 | 0.13 | 0.10 | 0.12 |
+| D | v93 / v93 | 0.80 | 0.78 | | | | | | |
+
+C finished at step 8000. Its selected checkpoint is step 1000 (0.69), chosen on accuracy; dev loss kept improving throughout, so loss-based selection would have picked the collapsed model.
+
+A, which has the v89 architecture, now also declines on the v89 corpus (0.67 to 0.52 by step 3000). The collapse therefore tracks the **v89 corpus**, not v93 growth events as suggested on 5 Dec; the v93 architecture appears to make it faster. Both v93-corpus arms are stable. Interim: the corpus effect grows with training; the architecture effect is a corpus × architecture interaction on decline speed. Confirmation waits on A and D reaching step 8000.
